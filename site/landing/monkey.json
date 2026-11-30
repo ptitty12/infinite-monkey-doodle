@@ -1,0 +1,31 @@
+{
+ "pen": "rorschach_lift",
+ "index": 58657339,
+ "seed": 17652249190000161484,
+ "config": {
+  "name": "rorschach_lift",
+  "kind": "curlwalk",
+  "canvas": 128.0,
+  "min_steps": 50,
+  "max_steps": 400,
+  "step_len": 3.0,
+  "curl_std_deg": 4.0,
+  "curl_decay": 0.97,
+  "p_lift": 0.01,
+  "mirror": true,
+  "sprout": false,
+  "master_seed": 20261129
+ },
+ "regenerate": "drawwalk.pens.generate_one(PENS['rorschach_lift'], 58657339)",
+ "display": "smooth Catmull-Rom curve through the pen's exact points",
+ "cnn_p": 0.9972582459449768,
+ "clip_rank": 1,
+ "clip_p": 0.9773837327957153,
+ "clip_top1": "monkey",
+ "stability": 0.982905221482118,
+ "cnn_top1": "monkey",
+ "searched": 100000000,
+ "joint": 0.974703986983009,
+ "verdict": "monkey, clearly: face, ears, snout, sitting",
+ "label": "monkey"
+}

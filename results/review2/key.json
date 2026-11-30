@@ -1,0 +1,562 @@
+[
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 885322,
+  "label": "lightning",
+  "prob": 0.9543591604286291,
+  "tile": 1
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 820334,
+  "label": "lightning",
+  "prob": 0.9736222954693603,
+  "tile": 2
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 688351,
+  "label": "camouflage",
+  "prob": 0.9172819921787068,
+  "tile": 3
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 585227,
+  "label": "lightning",
+  "prob": 0.9234131226193644,
+  "tile": 4
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 402214,
+  "label": "dragon",
+  "prob": 0.9281476811501653,
+  "tile": 5
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 14085,
+  "label": "lightning",
+  "prob": 0.9463060971941348,
+  "tile": 6
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 689277,
+  "label": "camouflage",
+  "prob": 0.9020019242365939,
+  "tile": 7
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 128619,
+  "label": "camouflage",
+  "prob": 0.9783997870509843,
+  "tile": 8
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 383522,
+  "label": "dragon",
+  "prob": 0.9177179179830449,
+  "tile": 9
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 694560,
+  "label": "campfire",
+  "prob": 0.9232364895620019,
+  "tile": 10
+ },
+ {
+  "kind": "random_walk",
+  "run": "short",
+  "index": 274571,
+  "label": "dragon",
+  "prob": 0.7755293666781029,
+  "tile": 11
+ },
+ {
+  "kind": "random_walk",
+  "run": "short",
+  "index": 829478,
+  "label": "squiggle",
+  "prob": 0.29668556432002385,
+  "tile": 12
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 502057,
+  "label": "camouflage",
+  "prob": 0.9618185260128858,
+  "tile": 13
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 974003,
+  "label": "camouflage",
+  "prob": 0.9193560302558385,
+  "tile": 14
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 947226,
+  "label": "dragon",
+  "prob": 0.9226000420240004,
+  "tile": 15
+ },
+ {
+  "kind": "real_sketch",
+  "cal_idx": 286658,
+  "label": "helmet",
+  "tile": 16
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 790163,
+  "label": "camouflage",
+  "prob": 0.9585896004441977,
+  "tile": 17
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 910298,
+  "label": "camouflage",
+  "prob": 0.9300034680718777,
+  "tile": 18
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 982192,
+  "label": "camouflage",
+  "prob": 0.9673117746565068,
+  "tile": 19
+ },
+ {
+  "kind": "real_sketch",
+  "cal_idx": 321750,
+  "label": "key",
+  "tile": 20
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 226815,
+  "label": "lightning",
+  "prob": 0.9492373626342638,
+  "tile": 21
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 144728,
+  "label": "snowflake",
+  "prob": 0.9566552987224609,
+  "tile": 22
+ },
+ {
+  "kind": "real_sketch",
+  "cal_idx": 305046,
+  "label": "hourglass",
+  "tile": 23
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 125597,
+  "label": "microphone",
+  "prob": 0.9720853951769843,
+  "tile": 24
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 321858,
+  "label": "shark",
+  "prob": 0.9274261974625833,
+  "tile": 25
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 955664,
+  "label": "dragon",
+  "prob": 0.934461748920378,
+  "tile": 26
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 867005,
+  "label": "campfire",
+  "prob": 0.9039541773076986,
+  "tile": 27
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 924419,
+  "label": "star",
+  "prob": 0.966379615825841,
+  "tile": 28
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 477257,
+  "label": "lightning",
+  "prob": 0.962370793593975,
+  "tile": 29
+ },
+ {
+  "kind": "random_walk",
+  "run": "short",
+  "index": 82400,
+  "label": "candle",
+  "prob": 0.09757186647218322,
+  "tile": 30
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 410040,
+  "label": "campfire",
+  "prob": 0.9006527847669928,
+  "tile": 31
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 624292,
+  "label": "campfire",
+  "prob": 0.9741006471592186,
+  "tile": 32
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 814177,
+  "label": "stairs",
+  "prob": 0.922395827134293,
+  "tile": 33
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 568318,
+  "label": "campfire",
+  "prob": 0.9652950490394338,
+  "tile": 34
+ },
+ {
+  "kind": "real_sketch",
+  "cal_idx": 643302,
+  "label": "train",
+  "tile": 35
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 996220,
+  "label": "windmill",
+  "prob": 0.9759749327506084,
+  "tile": 36
+ },
+ {
+  "kind": "real_sketch",
+  "cal_idx": 630566,
+  "label": "tooth",
+  "tile": 37
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 95303,
+  "label": "dragon",
+  "prob": 0.9879752064013617,
+  "tile": 38
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 594782,
+  "label": "camouflage",
+  "prob": 0.9428152317196584,
+  "tile": 39
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 189919,
+  "label": "camouflage",
+  "prob": 0.9539919864334886,
+  "tile": 40
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 569927,
+  "label": "camouflage",
+  "prob": 0.9213692316442306,
+  "tile": 41
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 284025,
+  "label": "camouflage",
+  "prob": 0.9242490241881423,
+  "tile": 42
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 598939,
+  "label": "campfire",
+  "prob": 0.9147570008264723,
+  "tile": 43
+ },
+ {
+  "kind": "random_walk",
+  "run": "short",
+  "index": 179580,
+  "label": "lightning",
+  "prob": 0.3869153140783968,
+  "tile": 44
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 720670,
+  "label": "camouflage",
+  "prob": 0.9170491435303019,
+  "tile": 45
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 833488,
+  "label": "windmill",
+  "prob": 0.9099734031834121,
+  "tile": 46
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 522748,
+  "label": "star",
+  "prob": 0.9893067562232797,
+  "tile": 47
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 578547,
+  "label": "camouflage",
+  "prob": 0.931832840707328,
+  "tile": 48
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 776369,
+  "label": "beard",
+  "prob": 0.9267640958480303,
+  "tile": 49
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 955658,
+  "label": "camouflage",
+  "prob": 0.9112357942435686,
+  "tile": 50
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 654617,
+  "label": "scorpion",
+  "prob": 0.975581754021165,
+  "tile": 51
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 409951,
+  "label": "camouflage",
+  "prob": 0.951978503737617,
+  "tile": 52
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 44240,
+  "label": "camouflage",
+  "prob": 0.9293245012934809,
+  "tile": 53
+ },
+ {
+  "kind": "real_sketch",
+  "cal_idx": 93661,
+  "label": "bulldozer",
+  "tile": 54
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 229432,
+  "label": "dragon",
+  "prob": 0.9119799809390892,
+  "tile": 55
+ },
+ {
+  "kind": "real_sketch",
+  "cal_idx": 50848,
+  "label": "bed",
+  "tile": 56
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 532029,
+  "label": "camouflage",
+  "prob": 0.9286225752563454,
+  "tile": 57
+ },
+ {
+  "kind": "random_walk",
+  "run": "baseline",
+  "index": 834978,
+  "label": "blackberry",
+  "prob": 0.4591658812617359,
+  "tile": 58
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 339336,
+  "label": "chair",
+  "prob": 0.924124599077467,
+  "tile": 59
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 725690,
+  "label": "camouflage",
+  "prob": 0.9238754480513804,
+  "tile": 60
+ },
+ {
+  "kind": "random_walk",
+  "run": "baseline",
+  "index": 596558,
+  "label": "train",
+  "prob": 0.11986868888593126,
+  "tile": 61
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 279932,
+  "label": "dragon",
+  "prob": 0.9516319456069859,
+  "tile": 62
+ },
+ {
+  "kind": "real_sketch",
+  "cal_idx": 154224,
+  "label": "computer",
+  "tile": 63
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 3779,
+  "label": "campfire",
+  "prob": 0.91642459489138,
+  "tile": 64
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "baseline",
+  "index": 628205,
+  "label": "scorpion",
+  "prob": 0.9446272143176796,
+  "tile": 65
+ },
+ {
+  "kind": "random_walk",
+  "run": "baseline",
+  "index": 766881,
+  "label": "camouflage",
+  "prob": 0.5336999327423682,
+  "tile": 66
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 70931,
+  "label": "dragon",
+  "prob": 0.99355173861869,
+  "tile": 67
+ },
+ {
+  "kind": "random_walk",
+  "run": "baseline",
+  "index": 124177,
+  "label": "camouflage",
+  "prob": 0.371480578907179,
+  "tile": 68
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 967615,
+  "label": "dragon",
+  "prob": 0.972630010180361,
+  "tile": 69
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 503036,
+  "label": "grass",
+  "prob": 0.9641161686079761,
+  "tile": 70
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 142201,
+  "label": "snowflake",
+  "prob": 0.9223052604260955,
+  "tile": 71
+ },
+ {
+  "kind": "stratum_p90",
+  "run": "short",
+  "index": 545270,
+  "label": "camouflage",
+  "prob": 0.9156783368282291,
+  "tile": 72
+ }
+]

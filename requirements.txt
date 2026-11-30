@@ -1,0 +1,9 @@
+# Install PyTorch with CUDA first, e.g.:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+# Tested with: Python 3.12.10, torch 2.11.0+cu128, numba 0.68.1, numpy 2.5.4, open_clip_torch 4.2.2, pillow
+torch>=2.4
+numpy>=1.26
+numba>=0.60
+pillow>=10.1
+open_clip_torch>=2.24
+pytest

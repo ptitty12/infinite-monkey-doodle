@@ -1,0 +1,21 @@
+[strokes_smooth]    50,000/1,000,000  gen 0.02s render 0.22s score 3.37s  best p=0.999362 best monkey p=0.994369
+[strokes_smooth]   100,000/1,000,000  gen 0.04s render 0.22s score 1.58s  best p=0.999428 best monkey p=0.986465
+[strokes_smooth]   150,000/1,000,000  gen 0.03s render 0.21s score 1.58s  best p=0.999420 best monkey p=0.998541
+[strokes_smooth]   200,000/1,000,000  gen 0.03s render 0.17s score 1.58s  best p=0.999588 best monkey p=0.994252
+[strokes_smooth]   250,000/1,000,000  gen 0.02s render 0.23s score 1.58s  best p=0.999510 best monkey p=0.984796
+[strokes_smooth]   300,000/1,000,000  gen 0.04s render 0.21s score 1.58s  best p=0.999375 best monkey p=0.988429
+[strokes_smooth]   350,000/1,000,000  gen 0.03s render 0.20s score 1.58s  best p=0.999820 best monkey p=0.991130
+[strokes_smooth]   400,000/1,000,000  gen 0.04s render 0.19s score 1.58s  best p=0.999391 best monkey p=0.979479
+[strokes_smooth]   450,000/1,000,000  gen 0.03s render 0.20s score 1.58s  best p=0.999658 best monkey p=0.971746
+[strokes_smooth]   500,000/1,000,000  gen 0.03s render 0.22s score 1.58s  best p=0.999606 best monkey p=0.996107
+[strokes_smooth]   550,000/1,000,000  gen 0.04s render 0.21s score 1.58s  best p=0.999504 best monkey p=0.985878
+[strokes_smooth]   600,000/1,000,000  gen 0.04s render 0.21s score 1.58s  best p=0.999775 best monkey p=0.992461
+[strokes_smooth]   650,000/1,000,000  gen 0.03s render 0.21s score 1.58s  best p=0.999832 best monkey p=0.994949
+[strokes_smooth]   700,000/1,000,000  gen 0.03s render 0.23s score 1.58s  best p=0.999634 best monkey p=0.987391
+[strokes_smooth]   750,000/1,000,000  gen 0.04s render 0.21s score 1.58s  best p=0.999545 best monkey p=0.978651
+[strokes_smooth]   800,000/1,000,000  gen 0.04s render 0.19s score 1.58s  best p=0.999125 best monkey p=0.992799
+[strokes_smooth]   850,000/1,000,000  gen 0.04s render 0.18s score 1.59s  best p=0.999864 best monkey p=0.968804
+[strokes_smooth]   900,000/1,000,000  gen 0.04s render 0.21s score 1.58s  best p=0.999578 best monkey p=0.986973
+[strokes_smooth]   950,000/1,000,000  gen 0.04s render 0.21s score 1.59s  best p=0.999534 best monkey p=0.991431
+[strokes_smooth] 1,000,000/1,000,000  gen 0.03s render 0.18s score 1.58s  best p=0.999452 best monkey p=0.992564
+{"gen_s": 0.6479034423828125, "render_s": 4.089267253875732, "score_s": 33.43851280212402, "total_pipeline": 38.17568349838257, "walks_per_s": 26194.684897845196}

@@ -1,0 +1,415 @@
+{
+ "run": "strokes_smooth",
+ "config": {
+  "name": "strokes_smooth",
+  "kind": "strokes",
+  "canvas": 128.0,
+  "style": "smooth",
+  "min_strokes": 1,
+  "max_strokes": 6,
+  "min_len": 8,
+  "max_len": 60,
+  "step_len": 3.0,
+  "turn_std_deg": 25.0,
+  "master_seed": 20261129
+ },
+ "n_walks": 1000000,
+ "counts": {
+  "generated": 1000000,
+  "scored": 1000000,
+  "rejected": 0
+ },
+ "timing_s": {
+  "gen_s": 0.6479034423828125,
+  "render_s": 4.089267253875732,
+  "score_s": 33.43851280212402,
+  "total_pipeline": 38.17568349838257,
+  "walks_per_s": 26194.684897845196
+ },
+ "hardware": {
+  "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "os": "Windows-11-10.0.26200-SP0"
+ },
+ "versions": {
+  "python": "3.12.10",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.5.4",
+  "numba": "0.68.1"
+ },
+ "p1_quantiles": {
+  "0.5": 0.4460877125078332,
+  "0.9": 0.8580927536358712,
+  "0.99": 0.9816014904837781,
+  "0.999": 0.9962087920153959,
+  "0.9999": 0.9989200609712257
+ },
+ "p1_max": 0.9998638815258633,
+ "thresholds": {
+  "0.5": {
+   "any_class": {
+    "count": 426751,
+    "per_million": 426751.0,
+    "ci95_per_million": [
+     425781.8564664602,
+     427720.7063180945
+    ]
+   },
+   "concrete_only": {
+    "count": 379614,
+    "per_million": 379614.0,
+    "ci95_per_million": [
+     378663.29411779466,
+     380565.63082836726
+    ]
+   }
+  },
+  "0.9": {
+   "any_class": {
+    "count": 69757,
+    "per_million": 69757.0,
+    "ci95_per_million": [
+     69259.36643467486,
+     70257.9391956438
+    ]
+   },
+   "concrete_only": {
+    "count": 64953,
+    "per_million": 64953.0,
+    "ci95_per_million": [
+     64471.64120344137,
+     65437.7013368283
+    ]
+   }
+  },
+  "0.99": {
+   "any_class": {
+    "count": 4433,
+    "per_million": 4433.0,
+    "ci95_per_million": [
+     4304.6813422946325,
+     4565.126183452778
+    ]
+   },
+   "concrete_only": {
+    "count": 4389,
+    "per_million": 4389.0,
+    "ci95_per_million": [
+     4261.326384099479,
+     4520.48147970743
+    ]
+   }
+  },
+  "0.999": {
+   "any_class": {
+    "count": 88,
+    "per_million": 88.0,
+    "ci95_per_million": [
+     71.43484129619061,
+     108.40606782697287
+    ]
+   },
+   "concrete_only": {
+    "count": 88,
+    "per_million": 88.0,
+    "ci95_per_million": [
+     71.43484129619061,
+     108.40606782697287
+    ]
+   }
+  },
+  "real_pctl>=0.5 & concrete": {
+   "count": 128797,
+   "per_million": 128797.0,
+   "ci95_per_million": [
+    128141.87448005987,
+    129454.97753587338
+   ]
+  },
+  "p>=0.9 & real_pctl>=0.5 & concrete": {
+   "count": 43120,
+   "per_million": 43120.0,
+   "ci95_per_million": [
+    42723.62269743837,
+    43519.88758949249
+   ]
+  }
+ },
+ "n_classes_ever_top1": 302,
+ "top_predicted_classes": [
+  [
+   "camouflage",
+   167613
+  ],
+  [
+   "squiggle",
+   112207
+  ],
+  [
+   "animal migration",
+   100759
+  ],
+  [
+   "scorpion",
+   75706
+  ],
+  [
+   "dragon",
+   54808
+  ],
+  [
+   "kangaroo",
+   36541
+  ],
+  [
+   "garden hose",
+   28366
+  ],
+  [
+   "snake",
+   22933
+  ],
+  [
+   "lobster",
+   21497
+  ],
+  [
+   "stethoscope",
+   20923
+  ],
+  [
+   "river",
+   19165
+  ],
+  [
+   "mermaid",
+   16473
+  ],
+  [
+   "bush",
+   14764
+  ],
+  [
+   "nose",
+   14720
+  ],
+  [
+   "beach",
+   13721
+  ],
+  [
+   "waterslide",
+   13159
+  ],
+  [
+   "frog",
+   12313
+  ],
+  [
+   "squirrel",
+   11073
+  ],
+  [
+   "mouse",
+   10373
+  ],
+  [
+   "knee",
+   10174
+  ]
+ ],
+ "top_classes_at_p>=0.9": [
+  [
+   "camouflage",
+   23260
+  ],
+  [
+   "animal migration",
+   8487
+  ],
+  [
+   "scorpion",
+   7338
+  ],
+  [
+   "squiggle",
+   4743
+  ],
+  [
+   "dragon",
+   4108
+  ],
+  [
+   "kangaroo",
+   3257
+  ],
+  [
+   "mermaid",
+   1608
+  ],
+  [
+   "river",
+   1268
+  ],
+  [
+   "nose",
+   1156
+  ],
+  [
+   "knee",
+   1027
+  ],
+  [
+   "bush",
+   912
+  ],
+  [
+   "stethoscope",
+   870
+  ],
+  [
+   "waterslide",
+   747
+  ],
+  [
+   "moustache",
+   707
+  ],
+  [
+   "campfire",
+   694
+  ],
+  [
+   "squirrel",
+   630
+  ],
+  [
+   "ear",
+   610
+  ],
+  [
+   "sheep",
+   574
+  ],
+  [
+   "ocean",
+   446
+  ],
+  [
+   "lobster",
+   419
+  ]
+ ],
+ "by_steps": [
+  {
+   "steps": [
+    1,
+    1
+   ],
+   "bin_by": "strokes",
+   "n": 166443,
+   "mean_p1": 0.48206590973958124,
+   "rate_p>=0.9_per_million": 56217.44380959248,
+   "rate_concrete_p>=0.9_per_million": 52252.122348191275,
+   "mean_ink": 0.07745960667594819
+  },
+  {
+   "steps": [
+    2,
+    2
+   ],
+   "bin_by": "strokes",
+   "n": 167153,
+   "mean_p1": 0.4511770700989929,
+   "rate_p>=0.9_per_million": 47004.83987723822,
+   "rate_concrete_p>=0.9_per_million": 30875.904111801763,
+   "mean_ink": 0.08694807132499281
+  },
+  {
+   "steps": [
+    3,
+    3
+   ],
+   "bin_by": "strokes",
+   "n": 166053,
+   "mean_p1": 0.47132293629565836,
+   "rate_p>=0.9_per_million": 58758.348238213104,
+   "rate_concrete_p>=0.9_per_million": 51525.71769254394,
+   "mean_ink": 0.10899732032092163
+  },
+  {
+   "steps": [
+    4,
+    4
+   ],
+   "bin_by": "strokes",
+   "n": 167354,
+   "mean_p1": 0.488602819037632,
+   "rate_p>=0.9_per_million": 70963.3471563273,
+   "rate_concrete_p>=0.9_per_million": 69672.66990929408,
+   "mean_ink": 0.13361965232189094
+  },
+  {
+   "steps": [
+    5,
+    5
+   ],
+   "bin_by": "strokes",
+   "n": 166701,
+   "mean_p1": 0.5111040853837336,
+   "rate_p>=0.9_per_million": 85854.31401131368,
+   "rate_concrete_p>=0.9_per_million": 85686.34861218589,
+   "mean_ink": 0.158866223509129
+  },
+  {
+   "steps": [
+    6,
+    6
+   ],
+   "bin_by": "strokes",
+   "n": 166296,
+   "mean_p1": 0.5313257486524592,
+   "rate_p>=0.9_per_million": 99809.97738971472,
+   "rate_concrete_p>=0.9_per_million": 99791.93726848511,
+   "mean_ink": 0.18385145521647958
+  }
+ ],
+ "targets": {
+  "monkey": {
+   "max": 0.9985409836195561,
+   "argmax": 113164,
+   "rate_per_million": {
+    "0.5": 2963.0,
+    "0.9": 345.0,
+    "0.99": 13.0,
+    "0.999": 0.0
+   },
+   "top1_rate_per_million": 8038.999999999999,
+   "real_pctl_of_best": 0.9915
+  }
+ },
+ "winner_overall": {
+  "index": 816600,
+  "label": "camouflage",
+  "prob": 0.9998638815258633,
+  "real_sketch_percentile": 0.9985,
+  "steps": 142,
+  "seed64": "942174894145778080"
+ },
+ "winner_concrete": {
+  "index": 816600,
+  "label": "camouflage",
+  "prob": 0.9998638815258633,
+  "real_sketch_percentile": 0.9985,
+  "steps": 142,
+  "seed64": "942174894145778080"
+ },
+ "winner_concrete_by_real_pctl": {
+  "index": 471817,
+  "label": "scorpion",
+  "prob": 0.999605811119357,
+  "real_sketch_percentile": 1.0,
+  "steps": 195,
+  "seed64": "1341919231268709531"
+ }
+}

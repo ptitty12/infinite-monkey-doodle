@@ -1,0 +1,21 @@
+[primitives]    50,000/1,000,000  gen 0.02s render 0.27s score 1.64s  best p=0.999061 best monkey p=0.973230
+[primitives]   100,000/1,000,000  gen 0.02s render 0.27s score 1.57s  best p=0.999368 best monkey p=0.969135
+[primitives]   150,000/1,000,000  gen 0.03s render 0.27s score 1.58s  best p=0.999139 best monkey p=0.974352
+[primitives]   200,000/1,000,000  gen 0.03s render 0.26s score 1.58s  best p=0.998691 best monkey p=0.973543
+[primitives]   250,000/1,000,000  gen 0.03s render 0.27s score 1.57s  best p=0.998827 best monkey p=0.972187
+[primitives]   300,000/1,000,000  gen 0.03s render 0.27s score 1.58s  best p=0.999291 best monkey p=0.991562
+[primitives]   350,000/1,000,000  gen 0.02s render 0.27s score 1.58s  best p=0.999592 best monkey p=0.982967
+[primitives]   400,000/1,000,000  gen 0.03s render 0.26s score 1.58s  best p=0.999046 best monkey p=0.941432
+[primitives]   450,000/1,000,000  gen 0.03s render 0.27s score 1.58s  best p=0.998456 best monkey p=0.957336
+[primitives]   500,000/1,000,000  gen 0.02s render 0.26s score 1.58s  best p=0.998324 best monkey p=0.972182
+[primitives]   550,000/1,000,000  gen 0.03s render 0.27s score 1.58s  best p=0.999414 best monkey p=0.992076
+[primitives]   600,000/1,000,000  gen 0.03s render 0.27s score 1.58s  best p=0.999131 best monkey p=0.970115
+[primitives]   650,000/1,000,000  gen 0.03s render 0.27s score 1.58s  best p=0.998004 best monkey p=0.930288
+[primitives]   700,000/1,000,000  gen 0.03s render 0.27s score 1.58s  best p=0.998993 best monkey p=0.947774
+[primitives]   750,000/1,000,000  gen 0.03s render 0.27s score 1.57s  best p=0.999388 best monkey p=0.980940
+[primitives]   800,000/1,000,000  gen 0.03s render 0.27s score 1.58s  best p=0.998841 best monkey p=0.990889
+[primitives]   850,000/1,000,000  gen 0.02s render 0.27s score 1.58s  best p=0.999282 best monkey p=0.964965
+[primitives]   900,000/1,000,000  gen 0.03s render 0.28s score 1.58s  best p=0.999472 best monkey p=0.988054
+[primitives]   950,000/1,000,000  gen 0.03s render 0.27s score 1.58s  best p=0.998816 best monkey p=0.998233
+[primitives] 1,000,000/1,000,000  gen 0.03s render 0.27s score 1.58s  best p=0.998992 best monkey p=0.973204
+{"gen_s": 0.5447907447814941, "render_s": 5.396192789077759, "score_s": 31.597578763961792, "total_pipeline": 37.538562297821045, "walks_per_s": 26639.272758137722}

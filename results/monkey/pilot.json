@@ -1,0 +1,132 @@
+[
+ {
+  "pen": "rorschach_lift",
+  "searched": 1000000,
+  "best_p": 0.998903,
+  "p>=0.9": 955,
+  "p>=0.99": 61,
+  "top1_monkey": 11014,
+  "clip_rank1_in_top2000": 106,
+  "shapes": false
+ },
+ {
+  "pen": "rorschach",
+  "searched": 1000000,
+  "best_p": 0.99922,
+  "p>=0.9": 1389,
+  "p>=0.99": 96,
+  "top1_monkey": 14173,
+  "clip_rank1_in_top2000": 100,
+  "shapes": false
+ },
+ {
+  "pen": "curl_lift",
+  "searched": 1000000,
+  "best_p": 0.996633,
+  "p>=0.9": 1234,
+  "p>=0.99": 51,
+  "top1_monkey": 24994,
+  "clip_rank1_in_top2000": 77,
+  "shapes": false
+ },
+ {
+  "pen": "curl",
+  "searched": 1000000,
+  "best_p": 0.997979,
+  "p>=0.9": 767,
+  "p>=0.99": 30,
+  "top1_monkey": 18856,
+  "clip_rank1_in_top2000": 53,
+  "shapes": false
+ },
+ {
+  "pen": "smooth",
+  "searched": 1000000,
+  "best_p": 0.9989462286037764,
+  "p>=0.9": 814,
+  "p>=0.99": 26,
+  "top1_monkey": 16392,
+  "clip_rank1_in_top2000": 2,
+  "shapes": false
+ },
+ {
+  "pen": "lift",
+  "searched": 1000000,
+  "best_p": 0.9939993477792561,
+  "p>=0.9": 1,
+  "p>=0.99": 1,
+  "top1_monkey": 134,
+  "clip_rank1_in_top2000": 1,
+  "shapes": false
+ },
+ {
+  "pen": "short",
+  "searched": 1000000,
+  "best_p": 0.9646260430040142,
+  "p>=0.9": 5,
+  "p>=0.99": 0,
+  "top1_monkey": 719,
+  "clip_rank1_in_top2000": 1,
+  "shapes": false
+ },
+ {
+  "pen": "strokes_smooth",
+  "searched": 1000000,
+  "best_p": 0.9985409836195561,
+  "p>=0.9": 345,
+  "p>=0.99": 13,
+  "top1_monkey": 8039,
+  "clip_rank1_in_top2000": 1,
+  "shapes": false
+ },
+ {
+  "pen": "baseline",
+  "searched": 1000000,
+  "best_p": 0.8998718399860257,
+  "p>=0.9": 0,
+  "p>=0.99": 0,
+  "top1_monkey": 279,
+  "clip_rank1_in_top2000": null,
+  "shapes": false
+ },
+ {
+  "pen": "persistent",
+  "searched": 1000000,
+  "best_p": 0.8457783403801024,
+  "p>=0.9": 0,
+  "p>=0.99": 0,
+  "top1_monkey": 74,
+  "clip_rank1_in_top2000": null,
+  "shapes": false
+ },
+ {
+  "pen": "strokes_straight",
+  "searched": 1000000,
+  "best_p": 0.010111210816358407,
+  "p>=0.9": 0,
+  "p>=0.99": 0,
+  "top1_monkey": 0,
+  "clip_rank1_in_top2000": null,
+  "shapes": false
+ },
+ {
+  "pen": "primitives_mirror",
+  "searched": 1000000,
+  "best_p": 0.9986,
+  "p>=0.9": 298,
+  "p>=0.99": 25,
+  "top1_monkey": 5386,
+  "clip_rank1_in_top2000": 62,
+  "shapes": true
+ },
+ {
+  "pen": "primitives",
+  "searched": 1000000,
+  "best_p": 0.9982328703532262,
+  "p>=0.9": 109,
+  "p>=0.99": 4,
+  "top1_monkey": 4022,
+  "clip_rank1_in_top2000": 17,
+  "shapes": true
+ }
+]

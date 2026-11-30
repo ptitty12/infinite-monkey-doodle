@@ -1,0 +1,21 @@
+[persistent]    50,000/1,000,000  gen 0.02s render 0.30s score 1.65s  best so far p=0.999366
+[persistent]   100,000/1,000,000  gen 0.03s render 0.31s score 1.59s  best so far p=0.999605
+[persistent]   150,000/1,000,000  gen 0.04s render 0.31s score 1.59s  best so far p=0.999753
+[persistent]   200,000/1,000,000  gen 0.03s render 0.31s score 1.59s  best so far p=0.999739
+[persistent]   250,000/1,000,000  gen 0.04s render 0.30s score 1.59s  best so far p=0.999209
+[persistent]   300,000/1,000,000  gen 0.04s render 0.30s score 1.59s  best so far p=0.999593
+[persistent]   350,000/1,000,000  gen 0.03s render 0.30s score 1.59s  best so far p=0.999043
+[persistent]   400,000/1,000,000  gen 0.03s render 0.31s score 1.59s  best so far p=0.999707
+[persistent]   450,000/1,000,000  gen 0.03s render 0.32s score 1.59s  best so far p=0.999601
+[persistent]   500,000/1,000,000  gen 0.03s render 0.33s score 1.59s  best so far p=0.999412
+[persistent]   550,000/1,000,000  gen 0.03s render 0.31s score 1.59s  best so far p=0.999452
+[persistent]   600,000/1,000,000  gen 0.03s render 0.33s score 1.59s  best so far p=0.999298
+[persistent]   650,000/1,000,000  gen 0.03s render 0.31s score 1.59s  best so far p=0.999715
+[persistent]   700,000/1,000,000  gen 0.03s render 0.33s score 1.59s  best so far p=0.999628
+[persistent]   750,000/1,000,000  gen 0.02s render 0.33s score 1.59s  best so far p=0.999435
+[persistent]   800,000/1,000,000  gen 0.04s render 0.30s score 1.59s  best so far p=0.999393
+[persistent]   850,000/1,000,000  gen 0.04s render 0.30s score 1.59s  best so far p=0.999566
+[persistent]   900,000/1,000,000  gen 0.03s render 0.30s score 1.59s  best so far p=0.999620
+[persistent]   950,000/1,000,000  gen 0.03s render 0.33s score 1.59s  best so far p=0.999719
+[persistent] 1,000,000/1,000,000  gen 0.03s render 0.32s score 1.59s  best so far p=0.999534
+{"gen_s": 0.6382081508636475, "render_s": 6.257758617401123, "score_s": 31.9089195728302, "total_pipeline": 38.80488634109497, "walks_per_s": 25769.95049566695}

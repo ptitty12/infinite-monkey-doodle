@@ -1,0 +1,10 @@
+{
+ "baseline": {
+  "n_walks": 1000000,
+  "n_p90_concrete": 38243
+ },
+ "short": {
+  "n_walks": 1000000,
+  "n_p90_concrete": 82642
+ }
+}

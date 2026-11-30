@@ -1,0 +1,645 @@
+<title>Draw Walk</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a single-column lab notebook. Plotter-pen blue on cool paper; drawings are the only imagery. */
+:root {
+  --paper: #f6f7f9;
+  --sheet: #ffffff;
+  --ink: #161b26;
+  --muted: #5b6475;
+  --rule: #dde1e8;
+  --pen: #2547c4;
+  --pen-soft: #e6ebfb;
+  --hit: #17794e;
+  --miss: #a8432d;
+  --tile-filter: none;
+  --font-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-data: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0e1219; --sheet: #151a24; --ink: #e5e8ee; --muted: #98a1b3; --rule: #273041;
+    --pen: #8aa2ff; --pen-soft: #1c2540; --hit: #4fc58e; --miss: #e58367;
+    --tile-filter: invert(0.92) hue-rotate(180deg); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0e1219; --sheet: #151a24; --ink: #e5e8ee; --muted: #98a1b3; --rule: #273041;
+  --pen: #8aa2ff; --pen-soft: #1c2540; --hit: #4fc58e; --miss: #e58367;
+  --tile-filter: invert(0.92) hue-rotate(180deg); color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--paper); color: var(--ink); font: 15px/1.6 var(--font-body); }
+.wrap { max-width: 980px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 64px; }
+header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--paper); border-bottom: 1px solid var(--rule); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--paper); }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 12px; flex-wrap: wrap; }
+.brand { font: 700 19px/1 var(--font-display); letter-spacing: -0.01em; display: flex; align-items: center; gap: 10px; }
+.brand svg { width: 26px; height: 26px; }
+nav { display: flex; gap: 4px; }
+nav a { font: 500 14px var(--font-body); color: var(--muted); text-decoration: none; padding: 6px 12px; border-radius: 6px; }
+nav a[aria-current="page"] { color: var(--ink); background: var(--pen-soft); }
+nav a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--pen); outline-offset: 2px; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; letter-spacing: -0.015em; }
+h1 { font-size: clamp(28px, 5vw, 42px); line-height: 1.1; margin: 40px 0 12px; }
+h2 { font-size: 24px; line-height: 1.2; margin: 56px 0 10px; }
+h3 { font-size: 17px; margin: 24px 0 6px; }
+p { max-width: 66ch; margin: 0 0 12px; }
+.lede { font-size: 17px; color: var(--muted); }
+.eyebrow { font: 500 12px var(--font-data); letter-spacing: 0.08em; text-transform: uppercase; color: var(--pen); }
+.mono, .num { font-family: var(--font-data); font-variant-numeric: tabular-nums; }
+.muted { color: var(--muted); }
+.tile { background: #fff; filter: var(--tile-filter); border-radius: 4px; display: block; width: 100%; height: auto; aspect-ratio: 1; image-rendering: auto; }
+button { font: 600 14px var(--font-body); border-radius: 8px; padding: 10px 16px; border: 1px solid var(--rule); background: var(--sheet); color: var(--ink); cursor: pointer; }
+button.primary { background: var(--pen); border-color: var(--pen); color: var(--sheet); }
+button:disabled { opacity: 0.45; cursor: default; }
+.linklike { background: none; border: none; padding: 0; color: var(--pen); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
+
+/* test */
+.test-card { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 32px; align-items: start; margin-top: 32px; }
+.test-card .stage { border: 1px solid var(--rule); border-radius: 8px; padding: 10px; background: var(--sheet); }
+.answer { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.answer label { font: 600 15px var(--font-display); }
+.answer input[type=text] { font: 16px var(--font-body); padding: 11px 12px; border: 1px solid var(--rule); border-radius: 8px; background: var(--sheet); color: var(--ink); width: 100%; }
+.btnrow { display: flex; gap: 8px; flex-wrap: wrap; }
+.progress { height: 4px; background: var(--rule); border-radius: 2px; overflow: hidden; margin-top: 8px; }
+.progress > i { display: block; height: 100%; background: var(--pen); width: 0; transition: width .2s; }
+.note { font-size: 13px; color: var(--muted); }
+.reveal-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; margin-top: 16px; }
+.reveal-list figure { margin: 0; font-size: 13px; line-height: 1.35; }
+.reveal-list figcaption { margin-top: 6px; display: grid; gap: 2px; }
+.tag { display: inline-block; font: 500 11px var(--font-data); text-transform: uppercase; letter-spacing: 0.05em; padding: 1px 6px; border-radius: 4px; border: 1px solid var(--rule); color: var(--muted); }
+.tag.hit { color: var(--hit); border-color: currentColor; }
+.tag.miss { color: var(--miss); border-color: currentColor; }
+
+/* results */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0; border: 1px solid var(--rule); border-radius: 8px; background: var(--sheet); margin: 24px 0; }
+.stat { padding: 16px 18px; border-right: 1px solid var(--rule); min-width: 0; }
+.stat:last-child { border-right: none; }
+.stat b { display: block; font: 600 26px/1.15 var(--font-display); font-variant-numeric: tabular-nums; }
+.stat span { font-size: 13px; color: var(--muted); }
+.winner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+.winner figure { margin: 0; }
+.winner figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; }
+.facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 16px; font-size: 14px; margin-top: 12px; }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; font-family: var(--font-data); font-variant-numeric: tabular-nums; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px; margin-top: 14px; }
+.gallery figure { margin: 0; min-width: 0; }
+.gallery figcaption { font-size: 12.5px; line-height: 1.35; margin-top: 5px; }
+.gallery figcaption b { font-weight: 600; }
+.atlas { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 10px; }
+.atlas figcaption { font-size: 11.5px; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font: 500 12px var(--font-data); text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+td.n { font-family: var(--font-data); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+th.n { text-align: right; }
+.bars { display: grid; gap: 6px; margin-top: 10px; }
+.bar { display: grid; grid-template-columns: 150px minmax(0, 1fr) 80px; gap: 10px; align-items: center; font-size: 13.5px; }
+.bar i { display: block; height: 12px; background: var(--pen); border-radius: 2px; min-width: 1px; }
+.bar .v { font-family: var(--font-data); text-align: right; font-variant-numeric: tabular-nums; }
+.callout { border-left: 3px solid var(--pen); padding: 6px 0 6px 16px; margin: 20px 0; }
+.callout p { margin-bottom: 6px; }
+.filter { font: 15px var(--font-body); padding: 9px 12px; border: 1px solid var(--rule); border-radius: 8px; background: var(--sheet); color: var(--ink); width: min(320px, 100%); margin-top: 8px; }
+pre { font: 13px/1.5 var(--font-data); background: var(--sheet); border: 1px solid var(--rule); border-radius: 8px; padding: 12px 14px; overflow-x: auto; }
+.loading { padding: 48px 0; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 8px; }
+.chip { font: 500 13px var(--font-body); padding: 6px 11px; border-radius: 999px; border: 1px solid var(--rule); background: var(--sheet); color: var(--ink); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--pen); border-color: var(--pen); color: var(--sheet); }
+.gtools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.gtools select { font: 14px var(--font-body); padding: 8px 10px; border: 1px solid var(--rule); border-radius: 8px; background: var(--sheet); color: var(--ink); }
+.vote { display: flex; gap: 4px; margin-top: 4px; }
+.vote button { padding: 3px 8px; font-size: 12px; border-radius: 6px; }
+.vote button[aria-pressed="true"].yes { background: var(--hit); border-color: var(--hit); color: var(--sheet); }
+.vote button[aria-pressed="true"].no { background: var(--miss); border-color: var(--miss); color: var(--sheet); }
+.tier-note { font-size: 13.5px; color: var(--muted); max-width: 70ch; }
+@media (max-width: 680px) {
+  .test-card, .winner { grid-template-columns: minmax(0, 1fr); }
+  .test-card .stage { max-width: 360px; }
+  .stat { border-right: none; border-bottom: 1px solid var(--rule); }
+  .bar { grid-template-columns: 110px minmax(0, 1fr) 64px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand" aria-label="Draw Walk">
+      <svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><polyline points="5,19 8,16 8,12 12,12 15,9 15,13 18,10 21,13 21,7" fill="none" stroke="var(--pen)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      Draw Walk
+    </div>
+    <nav>
+      <a href="#test" id="nav-test">Blind test</a>
+      <a href="#results" id="nav-results">Results</a>
+      <a href="#gallery" id="nav-gallery">Gallery</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="loading" class="loading">Loading drawings…</div>
+
+  <section id="view-test" hidden>
+    <div id="test-intro">
+      <p class="eyebrow">Before you see any results</p>
+      <h1>What do you see?</h1>
+      <p class="lede">You'll see <span id="t-count">40</span> small line drawings, one at a time. Some were made by a pen moving completely at random inside a square. Some were drawn by people. For each one, type the object you see, or say you see nothing.</p>
+      <p>Answer quickly; first impressions are the data. You can stop and come back later.</p>
+      <div class="btnrow" style="margin-top:20px">
+        <button class="primary" id="t-start">Start the test</button>
+        <button class="linklike" id="t-skip">Skip to results (spoils the test)</button>
+      </div>
+      <p class="note" id="t-save-note" style="margin-top:16px"></p>
+    </div>
+
+    <div id="test-run" hidden>
+      <div class="test-card">
+        <div class="stage"><img id="t-img" class="tile" alt="A line drawing to identify" width="240" height="240"></div>
+        <form class="answer" id="t-form" autocomplete="off">
+          <div class="mono muted" id="t-pos">Drawing 1 of 40</div>
+          <div class="progress"><i id="t-bar"></i></div>
+          <label for="t-text">What does this look like?</label>
+          <input type="text" id="t-text" placeholder="e.g. a cat, a tree, a bicycle" maxlength="60">
+          <div class="btnrow">
+            <button type="submit" class="primary" id="t-clear" data-conf="2">Clearly that</button>
+            <button type="button" id="t-maybe" data-conf="1">Maybe that</button>
+            <button type="button" id="t-nothing" data-conf="0">Nothing</button>
+          </div>
+          <div class="btnrow"><button type="button" class="linklike" id="t-back">Back</button></div>
+          <p class="note" id="t-status"></p>
+        </form>
+      </div>
+    </div>
+
+    <div id="test-done" hidden>
+      <p class="eyebrow">Your answers, revealed</p>
+      <h1 id="d-head">Here's what each drawing was</h1>
+      <p class="lede" id="d-summary"></p>
+      <div class="btnrow"><button id="d-results" class="primary">See the full results</button><button id="d-redo">Change my answers</button></div>
+      <div class="reveal-list" id="d-list"></div>
+    </div>
+  </section>
+
+  <section id="view-gallery" hidden>
+    <p class="eyebrow">Gallery · contains labels</p>
+    <h1>Random drawings that look like something</h1>
+    <p class="lede" id="g-lede">Every drawing here came from a pen moving at random. Nothing was drawn on purpose; the models only sorted what the pens made.</p>
+    <div class="chips" id="g-tiers" role="group" aria-label="Which drawings to show"></div>
+    <p class="tier-note" id="g-tier-note"></p>
+    <div class="gtools">
+      <label class="note" for="g-pen">Pen</label>
+      <select id="g-pen"><option value="">All pens</option></select>
+      <input class="filter" id="g-filter" type="search" placeholder="Filter by object: monkey, star, fish…" style="margin-top:0">
+      <span class="note" id="g-count"></span>
+    </div>
+    <div class="gallery" id="g-grid" style="margin-top:16px"></div>
+    <p class="note" id="g-vote-note" style="margin-top:20px"></p>
+  </section>
+
+  <section id="view-results" hidden>
+    <p class="eyebrow">Experiment 1 · <span id="r-date"></span></p>
+    <h1>A million random pen walks, scored against 345 kinds of object</h1>
+    <p class="lede" id="r-lede"></p>
+    <div class="stats" id="r-stats"></div>
+
+    <div id="r-answer" class="callout"></div>
+
+    <section id="r-monkey" hidden>
+      <h2>Experiment 2: hunting for a monkey</h2>
+      <p id="r-monkey-intro"></p>
+      <div class="gallery" id="r-monkey-best"></div>
+      <h3>Which pen draws monkeys?</h3>
+      <p id="r-monkey-pilot-intro"></p>
+      <div class="scroll"><table id="r-monkey-pilot"></table></div>
+    </section>
+
+    <h2>The winner</h2>
+    <p id="r-winner-intro"></p>
+    <div class="winner">
+      <figure><img class="tile" id="r-win-canvas" alt="The winning walk as drawn in its square"><figcaption>As the pen drew it, in its 128 × 128 square.</figcaption></figure>
+      <div>
+        <figure style="max-width:240px"><img class="tile" id="r-win-norm" alt="The winning walk, cropped as the classifier saw it"><figcaption>Cropped and scaled, as the classifier saw it.</figcaption></figure>
+        <dl class="facts" id="r-win-facts"></dl>
+      </div>
+    </div>
+
+    <h2>The runners-up</h2>
+    <p id="r-runners-intro"></p>
+    <div class="gallery" id="r-gallery"></div>
+
+    <h2>The walks that do look like something</h2>
+    <p id="r-matches-intro"></p>
+    <div class="gallery" id="r-matches"></div>
+
+    <h2>Where random scribbles land</h2>
+    <p id="r-attract-intro"></p>
+    <div class="bars" id="r-attract"></div>
+
+    <h2>How long the pen walks</h2>
+    <p id="r-steps-intro"></p>
+    <div class="bars" id="r-steps"></div>
+
+    <h2>Four ways to move a pen</h2>
+    <p id="r-variants-intro"></p>
+    <div class="scroll"><table id="r-variants"></table></div>
+    <div id="r-variant-galleries"></div>
+
+    <h2>Checking the classifier's judgement</h2>
+    <p>A classifier forced to pick one of 345 labels will label anything, so a high score alone proves little. Four independent checks follow.</p>
+    <h3>1. How good is the classifier on real drawings?</h3>
+    <p id="r-clf"></p>
+    <h3>2. Does a second, unrelated model agree?</h3>
+    <p id="r-clip-intro"></p>
+    <div class="scroll"><table id="r-clip"></table></div>
+    <h3>3. Does the label survive small nudges?</h3>
+    <p id="r-robust"></p>
+    <h3>4. Blind review</h3>
+    <p id="r-review"></p>
+    <div class="scroll"><table id="r-review-table"></table></div>
+    <div id="r-humans"></div>
+
+    <h2>The best walk for every category</h2>
+    <p>For each of the 345 categories, the baseline walk the classifier rated most like it. Most of these are weak: the score is a ranking, not a resemblance.</p>
+    <label class="note" for="r-filter">Filter categories</label><br>
+    <input class="filter" id="r-filter" type="search" placeholder="dog, house, bicycle…">
+    <div class="gallery atlas" id="r-atlas"></div>
+
+    <h2>Limitations</h2>
+    <div id="r-limits"></div>
+
+    <h2>Reproducing this</h2>
+    <p id="r-repro"></p>
+    <pre id="r-cmd">python scripts/run_all.py</pre>
+  </section>
+</main>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const fmt = (x, d = 0) => Number(x).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+  const pct = (x, d = 0) => fmt(100 * x, d) + "%";
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const norm = (s) => String(s || "").trim().toLowerCase().replace(/^(an?|the)\s+/, "").replace(/[_-]/g, " ").replace(/s$/, "");
+  const KIND = { finalist: "Top-scoring random walk", random_walk: "Random walk, picked at random", real_sketch: "Drawn by a person" };
+
+  let D = null, answers = {}, idx = 0, db = null, uid = null, saving = Promise.resolve(), owner = false;
+
+  function route() {
+    const r = location.hash === "#results" ? "results" : location.hash === "#gallery" ? "gallery" : "test";
+    $("view-test").hidden = r !== "test";
+    $("view-results").hidden = r !== "results";
+    $("view-gallery").hidden = r !== "gallery";
+    for (const k of ["test", "results", "gallery"]) $("nav-" + k).setAttribute("aria-current", r === k ? "page" : "false");
+    if (r === "results") renderResults();
+    if (r === "gallery") renderGallery();
+    window.scrollTo(0, 0);
+  }
+
+  // ---------- storage ----------
+  function localLoad() { try { return JSON.parse(localStorage.getItem("drawwalk-answers") || "{}"); } catch { return {}; } }
+  function localSave() { try { localStorage.setItem("drawwalk-answers", JSON.stringify(answers)); } catch {} }
+  async function connect() {
+    try {
+      if (!window.claude || !window.claude.use) return;
+      const user = await window.claude.use("user");
+      owner = (await user?.isOwner()) ?? false;
+      uid = user ? await user.id() : null;
+      db = uid ? await window.claude.use("db") : null;
+      if (db) {
+        const snap = await db.doc("responses/" + uid).get();
+        if (snap.exists && snap.data().answers) {
+          answers = { ...snap.data().answers, ...answers };
+        }
+        if (snap.exists && snap.data().gallery_votes) {
+          votes = { ...snap.data().gallery_votes, ...votes };
+        }
+        $("t-save-note").textContent = "Your answers are saved to this page so the experimenter can count them. Nobody else viewing the page can see them.";
+      }
+    } catch (e) { db = null; }
+    if (!db) $("t-save-note").textContent = "Your answers stay in this browser.";
+    refreshTestState();
+    if (owner && !$("view-results").hidden) renderHumans();
+  }
+  function persist() {
+    localSave();
+    if (!db) return;
+    const body = { answers, gallery_votes: votes, n: Object.keys(answers).length, done: Object.keys(answers).length >= D.test.length, updated: new Date().toISOString() };
+    saving = saving.then(() => db.doc("responses/" + uid).set(body)).catch(() => {
+      $("t-status").textContent = "Couldn't save to the page; your answers are kept in this browser.";
+    });
+  }
+
+  // ---------- test ----------
+  function refreshTestState() {
+    if (!D) return;
+    const n = D.test.length;
+    $("t-count").textContent = n;
+    const done = D.test.filter((t) => answers[t.id]).length;
+    $("t-start").textContent = done === 0 ? "Start the test" : done >= n ? "See my answers" : `Continue (${done} of ${n} done)`;
+  }
+  function showTile(i) {
+    idx = Math.max(0, Math.min(i, D.test.length - 1));
+    const t = D.test[idx];
+    $("t-img").src = t.img;
+    $("t-pos").textContent = `Drawing ${idx + 1} of ${D.test.length}`;
+    $("t-bar").style.width = (100 * idx / D.test.length) + "%";
+    $("t-text").value = answers[t.id]?.text || "";
+    $("t-back").disabled = idx === 0;
+    $("t-status").textContent = "";
+    $("t-text").focus({ preventScroll: true });
+  }
+  function startTest() {
+    $("test-intro").hidden = true;
+    const first = D.test.findIndex((t) => !answers[t.id]);
+    if (first === -1) return showDone();
+    $("test-run").hidden = false;
+    showTile(first);
+  }
+  function answer(conf) {
+    const text = $("t-text").value.trim();
+    if (conf > 0 && !text) { $("t-status").textContent = "Type what you see, or choose Nothing."; $("t-text").focus(); return; }
+    answers[D.test[idx].id] = { text: conf > 0 ? text : "", conf, at: new Date().toISOString() };
+    persist();
+    const next = D.test.findIndex((t, k) => k > idx && !answers[t.id]);
+    if (next === -1 && D.test.every((t) => answers[t.id])) return showDone();
+    showTile(next === -1 ? idx + 1 : next);
+  }
+  function matches(t, a) {
+    if (!a || a.conf < 1) return false;
+    const said = norm(a.text), lab = norm(t.label);
+    return said === lab || said.includes(lab) || (lab.includes(said) && said.length >= 3);
+  }
+  function showDone() {
+    $("test-intro").hidden = true; $("test-run").hidden = true; $("test-done").hidden = false;
+    const g = { finalist: [0, 0], random_walk: [0, 0], real_sketch: [0, 0] };
+    const list = $("d-list"); list.textContent = "";
+    for (const t of D.test) {
+      const a = answers[t.id]; const m = matches(t, a);
+      g[t.kind][0] += m ? 1 : 0; g[t.kind][1] += 1;
+      const f = document.createElement("figure");
+      const said = a ? (a.conf ? `${a.conf === 2 ? "Clearly" : "Maybe"} “${a.text}”` : "Nothing") : "Skipped";
+      const truth = t.kind === "real_sketch" ? `A person drew a ${t.label}` : `Classifier: ${t.label} (${pct(t.prob, 1)})`;
+      f.innerHTML = `<img class="tile" alt="" src="${t.img}"><figcaption><span><span class="tag ${m ? "hit" : "miss"}">${m ? "match" : "no match"}</span></span><span>You: ${esc(said)}</span><span class="muted">${esc(KIND[t.kind])}</span><span>${esc(truth)}</span></figcaption>`;
+      list.appendChild(f);
+    }
+    $("d-summary").textContent = `You named the classifier's label on ${g.finalist[0]} of ${g.finalist[1]} top-scoring random walks and ${g.random_walk[0]} of ${g.random_walk[1]} ordinary random walks, and recognised ${g.real_sketch[0]} of ${g.real_sketch[1]} drawings made by people. Matching is automatic and strict, so synonyms count as misses.`;
+    window.scrollTo(0, 0);
+  }
+
+  // ---------- results ----------
+  let rendered = false;
+  function bars(el, rows, max, valFmt) {
+    el.textContent = "";
+    for (const [label, v] of rows) {
+      const d = document.createElement("div"); d.className = "bar";
+      d.innerHTML = `<span>${esc(label)}</span><i style="width:${Math.max(0.3, 100 * v / max)}%"></i><span class="v">${esc(valFmt(v))}</span>`;
+      el.appendChild(d);
+    }
+  }
+  function fig(g, extra = "") {
+    const f = document.createElement("figure");
+    f.innerHTML = `<img class="tile" loading="lazy" alt="Random walk labelled ${esc(g.label)}" src="${g.img}"><figcaption><b>${esc(g.label)}</b> <span class="num">${pct(g.prob, g.prob > 0.999 ? 2 : 1)}</span><br><span class="muted num">${g.steps} steps · #${g.index}${extra}</span></figcaption>`;
+    return f;
+  }
+  function renderResults() {
+    if (!D || rendered) return; rendered = true;
+    const B = D.runs.baseline, S = B.summary, th = S.thresholds;
+    $("r-date").textContent = "29 November 2026";
+    const w = S.winner_concrete, wo = S.winner_overall;
+    const n = S.n_walks;
+    const stats = [
+      [fmt(n), "random walks generated and scored (none filtered)"],
+      [pct(w.prob, 2), `highest score for a real object: “${w.label}”`],
+      [fmt(th["0.9"].concrete_only.per_million, 0), "walks per million scored ≥ 90% for an object"],
+      [D.review ? `${D.review.baseline.finalists.named + D.review.baseline.named.k} of ${D.review.baseline.finalists.n + D.review.baseline.named.n}` : "–", "high-scoring baseline walks a blind reviewer named as that object"],
+    ];
+    $("r-stats").innerHTML = stats.map(([b, s]) => `<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
+    window.__fill && window.__fill(D, { $, fmt, pct, esc, fig, bars });
+    $("r-win-canvas").src = B.winner_canvas;
+    const wg = B.top_concrete[0];
+    $("r-win-norm").src = wg.img;
+    $("r-win-facts").innerHTML = [
+      ["Classifier says", `${w.label}, ${pct(w.prob, 2)}`],
+      ["Next guesses", wg.top5.slice(1, 4).map(([l, p]) => `${l} ${pct(p, 1)}`).join(", ")],
+      ["vs real drawings", `beats ${pct(w.real_sketch_percentile)} of people's ${w.label} drawings`],
+      ["CLIP rank of label", wg.clip_rank ? `${wg.clip_rank} of 345` : "–"],
+      ["Stability", wg.stability != null ? pct(wg.stability) + " mean under nudges" : "–"],
+      ["Steps", w.steps], ["Walk index", "#" + w.index], ["Seed", w.seed64],
+    ].map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("");
+    const gal = $("r-gallery"); gal.textContent = "";
+    B.top_concrete.slice(1).forEach((g) => gal.appendChild(fig(g, g.clip_rank ? ` · CLIP #${g.clip_rank}` : "")));
+    const tp = S.top_predicted_classes.slice(0, 10);
+    bars($("r-attract"), tp.map(([l, c]) => [l, c / n]), tp[0][1] / n, (v) => pct(v, 1));
+    bars($("r-steps"), S.by_steps.map((b) => [`${b.steps[0]}–${b.steps[1]} steps`, b["rate_concrete_p>=0.9_per_million"]]),
+      Math.max(...S.by_steps.map((b) => b["rate_concrete_p>=0.9_per_million"])), (v) => fmt(v) + "/M");
+    // variants table
+    const runs = Object.keys(D.runs);
+    let html = `<thead><tr><th>Pen</th><th>How it moves</th><th class="n">≥ 90% object, per million</th><th class="n">Top score</th><th class="n">Blind review: finalists named</th><th class="n">Blind review: ≥ 90% sample named</th></tr></thead><tbody>`;
+    for (const r of runs) {
+      const s = D.runs[r].summary; const rv = D.review?.[r];
+      html += `<tr><td><b>${esc(r)}</b></td><td>${esc(D.descriptions[r] || "")}</td><td class="n">${fmt(s.thresholds["0.9"].concrete_only.per_million)}</td><td class="n">${esc(s.winner_concrete.label)} ${pct(s.winner_concrete.prob, 2)}</td><td class="n">${rv ? `${rv.finalists.named} / ${rv.finalists.n}` + (rv.finalists.clearly ? ` (${rv.finalists.clearly} clearly)` : "") : "–"}</td><td class="n">${rv ? `${rv.named.k} / ${rv.named.n}` : "–"}</td></tr>`;
+    }
+    $("r-variants").innerHTML = html + "</tbody>";
+    const vg = $("r-variant-galleries"); vg.textContent = "";
+    for (const r of runs.filter((r) => r !== "baseline")) {
+      const h = document.createElement("h3"); h.textContent = `${r}: top-scoring objects`; vg.appendChild(h);
+      const g = document.createElement("div"); g.className = "gallery";
+      D.runs[r].top_concrete.slice(0, 12).forEach((x) => g.appendChild(fig(x)));
+      vg.appendChild(g);
+    }
+    // classifier
+    const c = D.classifier;
+    $("r-clf").textContent = `On ${fmt(c.n_real_sketches)} held-out drawings by people (never used in training), the classifier's first guess is right ${pct(c.top1, 1)} of the time and the right answer is in its top three ${pct(c.top3, 1)} of the time. Its confidence is calibrated on real drawings (expected calibration error ${fmt(c.ece, 3)}): when it says 90% or more, it is right ${pct(c.precision_at["0.9"].precision, 1)} of the time. That calibration holds for drawings by people. It says nothing about random scribbles, which is the whole problem.`;
+    // CLIP
+    let ct = `<thead><tr><th>Drawings</th><th class="n">CLIP's top choice agrees</th><th class="n">In CLIP's top 5</th><th class="n">Chance (labels shuffled)</th></tr></thead><tbody>`;
+    if (D.clip_real) ct += `<tr><td>People's drawings (true label)</td><td class="n">${pct(D.clip_real.top1, 1)}</td><td class="n">${pct(D.clip_real.top5, 1)}</td><td class="n">${pct(5 / 345, 1)}</td></tr>`;
+    for (const r of runs) {
+      const cl = D.runs[r].clip; if (!cl) continue;
+      ct += `<tr><td>${esc(r)}: top ${fmt(cl.top_concrete.n)} object walks</td><td class="n">${pct(cl.top_concrete.clip_top1_agrees, 1)}</td><td class="n">${pct(cl.top_concrete.clip_top5_agrees, 1)}</td><td class="n">${pct(cl.top_concrete.chance_top5_label_shuffle, 1)}</td></tr>`;
+      ct += `<tr><td class="muted">${esc(r)}: ${fmt(cl.random.n)} random walks</td><td class="n">${pct(cl.random.clip_top1_agrees, 1)}</td><td class="n">${pct(cl.random.clip_top5_agrees, 1)}</td><td class="n">${pct(cl.random.chance_top5_label_shuffle, 1)}</td></tr>`;
+    }
+    $("r-clip").innerHTML = ct + "</tbody>";
+    // review
+    if (D.review) {
+      let rt = `<thead><tr><th>Tiles shown blind</th><th class="n">Named the label</th><th class="n">Clearly</th><th class="n">Estimated per million walks (95% CI)</th></tr></thead><tbody>`;
+      const c = D.review.controls;
+      rt += `<tr><td>People's drawings (positive control)</td><td class="n">${c.real_sketch.named} / ${c.real_sketch.n}</td><td class="n">${c.real_sketch.clearly}</td><td class="n">–</td></tr>`;
+      rt += `<tr><td>Walks picked uniformly at random (negative control)</td><td class="n">${c.random_walk.named} / ${c.random_walk.n}</td><td class="n">0</td><td class="n">–</td></tr>`;
+      for (const r of runs) {
+        const v = D.review[r]; if (!v) continue;
+        rt += `<tr><td><b>${esc(r)}</b>: top finalists</td><td class="n">${v.finalists.named} / ${v.finalists.n}</td><td class="n">${v.finalists.clearly}</td><td class="n">–</td></tr>`;
+        rt += `<tr><td><b>${esc(r)}</b>: random sample of the ${fmt(v.stratum_size)} walks scoring ≥ 90%</td><td class="n">${v.named.k} / ${v.named.n}</td><td class="n">${v.clearly.k}</td><td class="n">${fmt(v.named.per_million_est)} (${fmt(v.named.per_million_ci95[0])}–${fmt(v.named.per_million_ci95[1])})</td></tr>`;
+      }
+      $("r-review-table").innerHTML = rt + "</tbody>";
+    }
+    const mg = $("r-matches"); mg.textContent = "";
+    (D.review_matches || []).forEach((m) => {
+      const f = document.createElement("figure");
+      f.innerHTML = `<img class="tile" loading="lazy" alt="Random walk recognised as ${esc(m.label)}" src="${m.img}"><figcaption><b>${esc(m.label)}</b> <span class="tag ${m.conf === 2 ? "hit" : ""}">${m.conf === 2 ? "clearly" : "maybe"}</span><br><span class="muted num">${esc(m.run)} · ${m.steps} steps · classifier ${pct(m.prob, 1)}</span></figcaption>`;
+      mg.appendChild(f);
+    });
+    // atlas
+    const atlas = $("r-atlas");
+    const drawAtlas = (q) => {
+      atlas.textContent = "";
+      const qq = norm(q);
+      B.best_per_class.filter((g) => !qq || norm(g.label).includes(qq)).forEach((g) => atlas.appendChild(fig(g)));
+    };
+    drawAtlas("");
+    $("r-filter").addEventListener("input", (e) => drawAtlas(e.target.value));
+    if (owner) renderHumans();
+    renderMonkey();
+  }
+
+  function renderMonkey() {
+    const M = D.monkey; if (!M) return;
+    $("r-monkey").hidden = false;
+    const h = M.hunt;
+    $("r-monkey-intro").innerHTML = `The running goal is the infinite monkey theorem taken literally: a pen that never sees a classifier and, given enough tries, draws a monkey anyone would recognise. No shapes allowed: pens that place circles and ellipses were tried and set aside as too close to drawing. The best pens are plain random walks whose turning drifts at random (“curl”), sometimes lifting the pen, sometimes mirrored like an inkblot (“rorschach”). The sketch classifier and CLIP only rank what the pens make; the final call is by eye. ${h ? `The hunts have searched <b>${fmt(h.searched)}</b> drawings from the <b>${esc(h.pen)}</b> pen so far.` : ""} ${esc(M.note || "")}`;
+    const g = $("r-monkey-best"); g.textContent = "";
+    for (const m of M.best || []) {
+      const f = document.createElement("figure");
+      f.innerHTML = `<img class="tile" loading="lazy" alt="Random drawing scored as a monkey" src="${m.img}"><figcaption><b>${esc(m.verdict || "candidate")}</b><br><span class="muted num">${esc(m.pen)} #${fmt(m.index)}</span><br><span class="muted">classifier ${pct(m.cnn_p, 1)} · CLIP #${m.clip_rank}</span></figcaption>`;
+      g.appendChild(f);
+    }
+    $("r-monkey-pilot-intro").textContent = "One million drawings per pen. “CLIP agrees” counts how many of the 2,000 most monkey-like drawings (by the sketch classifier) CLIP also ranked monkey first of 345. The pen with the most agreement got the long hunt.";
+    let t = `<thead><tr><th>Pen</th><th class="n">Classifier ≥ 90% monkey</th><th class="n">≥ 99%</th><th class="n">Best score</th><th class="n">CLIP agrees</th></tr></thead><tbody>`;
+    for (const r of M.pilot) t += `<tr><td><b>${esc(r.pen)}</b>${r.shapes ? ` <span class="tag">shapes, set aside</span>` : ""}</td><td class="n">${fmt(r["p>=0.9"])}</td><td class="n">${fmt(r["p>=0.99"])}</td><td class="n">${pct(r.best_p, 1)}</td><td class="n">${r.clip_rank1_in_top2000 ?? 0}</td></tr>`;
+    $("r-monkey-pilot").innerHTML = t + "</tbody>";
+  }
+
+  async function renderHumans() {
+    const box = $("r-humans");
+    if (!db || !owner || box.dataset.done) return;
+    box.dataset.done = "1";
+    try {
+      const snap = await db.collection("responses").get();
+      const people = snap.docs.map((d) => d.data()).filter((x) => x && x.answers);
+      if (!people.length) { box.innerHTML = `<p class="note">No one has taken the blind test on this page yet. Share it and their answers will be counted here (only you can see this).</p>`; return; }
+      const g = {};
+      for (const p of people) for (const t of D.test) {
+        const a = p.answers[t.id]; if (!a) continue;
+        const k = t.kind === "finalist" ? "finalist" : t.kind;
+        g[k] = g[k] || [0, 0]; g[k][0] += matches(t, a) ? 1 : 0; g[k][1] += 1;
+      }
+      box.innerHTML = `<h3>People who took the blind test on this page (visible only to you)</h3><p>${people.length} ${people.length === 1 ? "person" : "people"}. Named the classifier's label: top-scoring walks ${g.finalist ? pct(g.finalist[0] / g.finalist[1]) : "–"}, ordinary random walks ${g.random_walk ? pct(g.random_walk[0] / g.random_walk[1]) : "–"}; recognised people's drawings ${g.real_sketch ? pct(g.real_sketch[0] / g.real_sketch[1]) : "–"}.</p>`;
+    } catch { box.dataset.done = ""; }
+  }
+
+  // ---------- gallery ----------
+  let G = null, gTier = null, votes = {};
+  async function renderGallery() {
+    if (!G) {
+      $("g-grid").innerHTML = `<p class="loading">Loading drawings…</p>`;
+      try { G = await (await fetch("gallery.json")).json(); } catch { $("g-grid").innerHTML = `<p class="note">The gallery could not be loaded. Reload the page to try again.</p>`; return; }
+      if (G.lede) $("g-lede").textContent = G.lede;
+      const pensSeen = [...new Set(G.tiers.flatMap((t) => t.items.map((i) => i.pen)))];
+      for (const p of pensSeen) { const o = document.createElement("option"); o.value = p; o.textContent = p; $("g-pen").appendChild(o); }
+      $("g-tiers").textContent = "";
+      for (const t of G.tiers) {
+        const b = document.createElement("button"); b.className = "chip"; b.type = "button";
+        b.textContent = `${t.title} (${t.items.length})`; b.dataset.tier = t.id;
+        b.addEventListener("click", () => { gTier = t.id; drawGallery(); });
+        $("g-tiers").appendChild(b);
+      }
+      gTier = G.tiers[0].id;
+      $("g-pen").addEventListener("change", drawGallery);
+      $("g-filter").addEventListener("input", drawGallery);
+      votes = { ...loadVotes(), ...votes };
+    }
+    drawGallery();
+  }
+  function loadVotes() { try { return JSON.parse(localStorage.getItem("drawwalk-votes") || "{}"); } catch { return {}; } }
+  function saveVotes() {
+    try { localStorage.setItem("drawwalk-votes", JSON.stringify(votes)); } catch {}
+    if (!db || !D) return;
+    const body = { answers, gallery_votes: votes, n: Object.keys(answers).length, done: Object.keys(answers).length >= D.test.length, updated: new Date().toISOString() };
+    saving = saving.then(() => db.doc("responses/" + uid).set(body)).catch(() => {});
+  }
+  function drawGallery() {
+    const tier = G.tiers.find((t) => t.id === gTier);
+    for (const b of $("g-tiers").children) b.setAttribute("aria-pressed", b.dataset.tier === gTier ? "true" : "false");
+    $("g-tier-note").textContent = tier.note || "";
+    const pen = $("g-pen").value, q = norm($("g-filter").value);
+    const items = tier.items.filter((i) => (!pen || i.pen === pen) && (!q || norm(i.label).includes(q)));
+    $("g-count").textContent = `${items.length} drawing${items.length === 1 ? "" : "s"}`;
+    const grid = $("g-grid"); grid.textContent = "";
+    for (const i of items) {
+      const key = `${i.pen}:${i.index}`;
+      const f = document.createElement("figure");
+      const extra = [i.cnn_p != null ? `classifier ${pct(i.cnn_p, 1)}` : "", i.clip_rank ? `CLIP #${i.clip_rank}` : "", i.verdict || ""].filter(Boolean).join(" · ");
+      f.innerHTML = `<img class="tile" loading="lazy" alt="Random drawing labelled ${esc(i.label)}" src="${i.img}"><figcaption><b>${esc(i.label)}</b><br><span class="muted num">${esc(i.pen)} #${i.index}</span>${extra ? `<br><span class="muted">${esc(extra)}</span>` : ""}${i.note ? `<br><span>${esc(i.note)}</span>` : ""}</figcaption>`;
+      const v = document.createElement("div"); v.className = "vote";
+      for (const [val, txt, cls] of [[1, "Looks like it", "yes"], [-1, "No", "no"]]) {
+        const b = document.createElement("button"); b.type = "button"; b.className = cls; b.textContent = txt;
+        b.setAttribute("aria-pressed", votes[key] === val ? "true" : "false");
+        b.addEventListener("click", () => { votes[key] = votes[key] === val ? 0 : val; saveVotes(); drawGallery(); });
+        v.appendChild(b);
+      }
+      f.appendChild(v); grid.appendChild(f);
+    }
+    const yes = Object.values(votes).filter((x) => x === 1).length;
+    $("g-vote-note").textContent = `You marked ${yes} drawing${yes === 1 ? "" : "s"} as looking like the object. ${db ? "Your votes are saved to this page for the experimenter." : "Your votes stay in this browser."}`;
+  }
+
+  // ---------- wiring ----------
+  $("t-start").addEventListener("click", startTest);
+  $("t-skip").addEventListener("click", () => { location.hash = "#results"; });
+  $("t-form").addEventListener("submit", (e) => { e.preventDefault(); answer(2); });
+  $("t-maybe").addEventListener("click", () => answer(1));
+  $("t-nothing").addEventListener("click", () => answer(0));
+  $("t-back").addEventListener("click", () => showTile(idx - 1));
+  $("d-results").addEventListener("click", () => { location.hash = "#results"; });
+  $("d-redo").addEventListener("click", () => { $("test-done").hidden = true; $("test-run").hidden = false; showTile(0); });
+  window.addEventListener("hashchange", route);
+
+  fetch("data.json").then((r) => r.json()).then((d) => {
+    D = d; answers = localLoad();
+    $("loading").hidden = true;
+    refreshTestState(); route(); connect();
+  }).catch(() => { $("loading").textContent = "The results data could not be loaded. Reload the page to try again."; });
+})();
+</script>
+<script>
+/* Narrative text filled from the measured numbers. */
+window.__fill = function (D, h) {
+  const { $, fmt, pct } = h;
+  const B = D.runs.baseline.summary, n = B.n_walks, th = B.thresholds, w = B.winner_concrete;
+  const rv = D.review, rb = rv.baseline, rs = rv.short;
+  const set = (id, html) => { $(id).innerHTML = html; };
+  const baseReviewed = rb.finalists.n + rb.named.n;
+  set("r-lede", `A pen took ${fmt(n)} independent random walks, each in its own fresh 128 × 128 square: 20 to 500 steps, each step one of 8 directions chosen at random. A sketch classifier trained on 3.4 million drawings from Google's Quick, Draw! game scored every walk against 345 kinds of object. Then we checked whether its confident answers mean anything.`);
+  set("r-answer", `<p><b>Short answer: the classifier sees objects everywhere; a viewer almost never does.</b> It scored ${fmt(th["0.9"].concrete_only.count)} of the million baseline walks (${pct(th["0.9"].concrete_only.count / n, 1)}) at 90% or more for a real object. In blind review, none of the ${baseReviewed} high-scoring baseline walks examined was named as its object, not even as a “maybe”. With that sample, fewer than about ${fmt(rb.named.per_million_ci95[1], 0)} per million baseline walks both score ≥ 90% and look like their label (95% upper bound). The true rate may be far lower; this many reviews cannot show it.</p>
+  <p>Shorter walks did better. With 5 to 60 steps, ${rs.finalists.clearly} of ${rs.finalists.n} reviewed finalists were clearly recognisable (a star and a floor lamp), and about ${fmt(rs.named.per_million_est, 0)} per million walks (95% CI ${fmt(rs.named.per_million_ci95[0])}–${fmt(rs.named.per_million_ci95[1])}) scored ≥ 90% <i>and</i> looked at least a little like that object, mostly simple, nearly geometric things such as lightning and stairs.</p>`);
+  set("r-winner-intro", `The highest-scoring walk in the baseline is walk #${w.index}, ${w.steps} steps long. The classifier is ${pct(w.prob, 2)} sure it is a <b>${w.label}</b>, more sure than it is about ${pct(w.real_sketch_percentile, 1)} of real ${w.label} drawings by people. It does not look like a ${w.label}. People in Quick, Draw! drew dragons with spiky, zigzag backs, and an 8-direction random walk is nothing but zigzags.`);
+  set("r-runners-intro", `The next highest-scoring walks for real objects (the eight pure shapes such as circle, zigzag and squiggle are excluded, as fixed before the run). Nearly all are “dragon” or “camouflage”. “CLIP #” is where an unrelated image model ranked the same label among all 345.`);
+  const m = D.review_matches || [];
+  set("r-matches-intro", `Every walk a blind reviewer named correctly, across all four pens and both review rounds: ${m.filter((x) => x.conf === 2).length} clearly, ${m.filter((x) => x.conf === 1).length} as a “maybe”. None came from the baseline. The two clear ones are short walks (5 to 60 steps) that happen to trace a star and a floor lamp. This is the realistic shape of “the pen drew something”: a few straight strokes that land in the right places.`);
+  const top = B.top_predicted_classes;
+  set("r-attract-intro", `Every walk gets some label, and the classifier used ${B.n_classes_ever_top1} of the 345. A few took most of them; the bars show each one's share of all ${fmt(n)} baseline walks. Quick, Draw! players drew camouflage as blotchy scribble, tornadoes as spirals and blackberries as clusters of loops, so dense random scribble lands there. These are texture matches, not shape matches.`);
+  const sb = B.by_steps;
+  set("r-steps-intro", `Walks scoring ≥ 90% for a real object, per million, by number of steps (baseline). Short walks reach high scores ${fmt(sb[0]["rate_concrete_p>=0.9_per_million"] / sb[sb.length - 1]["rate_concrete_p>=0.9_per_million"], 1)}× as often as the longest ones. Long walks pile up into blobs that the classifier calls camouflage; for the smooth and persistent pens the trend reverses for that reason.`);
+  set("r-variants-intro", `Each variant changes one thing about the pen and ran for ${fmt(n)} walks, analysed the same way. The pens were fixed before any results were seen and were not tuned per category.`);
+  const cb = D.runs.baseline.clip.top_concrete, cr = D.runs.baseline.clip.random;
+  set("r-clip-intro", `OpenCLIP (ViT-B-16, trained on LAION-2B web images, never on Quick, Draw!) chose among the same 345 labels. It's a weak sketch reader, putting the right label in its top 5 for ${pct(D.clip_real.top5)} of people's drawings, but that is ${fmt(D.clip_real.top5 / (5 / 345), 0)}× chance. For the top ${fmt(cb.n)} baseline walks it agrees with the sketch classifier ${pct(cb.clip_top5_agrees, 1)} of the time, no more than for random walks (${pct(cr.clip_top5_agrees, 1)}). For the smooth pen both are high only because CLIP and the classifier each favour a few labels; shuffling labels gives the same rate.`);
+  const rr = D.robust_real.confident.median_stability;
+  set("r-robust", `We re-scored each finalist under 24 small changes: rotation up to 12°, squashing up to 15%, mirroring, and pen widths from 1.1 to 1.9 px. Top baseline walks keep ${pct(D.runs.baseline.robust.top100_concrete)} of their label probability (median), about the same as confident real drawings (${pct(rr)}). So these are not fragile adversarial flukes: the classifier holds a stable, systematic belief that a zigzag is a dragon. Stability shows the classifier is consistent, not that it is right.`);
+  set("r-review", `Claude, the AI that ran this experiment, reviewed ${fmt(158 + 72)} tiles without labels: finalists mixed with walks picked at random and with real drawings by people. For each tile it wrote up to three names and a confidence, and the answers were saved and fingerprinted before the key was opened. A tile counts as named when the classifier's label is one of those names. Round 2 (72 tiles, sampled from the ≥ 90% walks) was reviewed after round 1 was unblinded. Matching is strict, so “car” for a pickup truck counts as a miss, which is why people's drawings score only ${pct(rv.controls.real_sketch.named / rv.controls.real_sketch.n)}. Claude is a vision model, not a person. The blind test on this page collects human answers.`);
+  set("r-limits", `<ul>
+    <li><b>Reviewer.</b> Recognition was judged by one AI reviewer, not by people, with strict name matching. The human blind test on this page is the fix; until people take it, “recognisable” means “recognisable to Claude”.</li>
+    <li><b>Sample sizes.</b> ${rb.named.n} random high-scoring baseline walks were reviewed. That can bound the rate below about 1 in ${fmt(1e6 / rb.named.per_million_ci95[1], 0)} baseline walks but cannot measure a rarer one. Walks scoring under 90% were checked only through ${rv.controls.random_walk.n} random controls.</li>
+    <li><b>What the classifier sees.</b> A 32 × 32, cropped and centred render with a fixed pen width. Someone looking at the whole square sees a small drawing in a corner, which may read differently.</li>
+    <li><b>Vocabulary.</b> Only the 345 Quick, Draw! categories can be found. Several are almost abstract (lightning, stairs, camouflage), so matches there are weak evidence of “meaning”.</li>
+    <li><b>One classifier.</b> A single CIFAR-style ResNet-18 trained once (82.1% top-1 on held-out drawings), on the first ~4 MB of each category's recognised drawings. A stronger or ensembled model would score differently, though CLIP's disagreement suggests the problem is not specific to this one.</li>
+    <li><b>Design choices.</b> Step length 4 px, resample-at-wall boundary, uniform step counts and the 0.9 threshold were chosen before the runs and not tuned; other choices could change the rates.</li>
+  </ul>`);
+  const bm = D.benchmark.configs.baseline;
+  set("r-repro", `Every walk regenerates exactly from its index: its random stream is seeded by splitmix64(${B.config.master_seed}, index). The repo holds the code, configurations, per-walk scores for all ${fmt(4 * n)} walks, and the paths of every finalist. On an RTX 4070 SUPER with an i7-14700K, a million walks are generated, rendered and scored in about ${fmt(n / bm.end_to_end_walks_per_s, 0)} seconds (${fmt(bm.end_to_end_walks_per_s)} walks/s, limited by the GPU). Training the classifier took 39 minutes.`);
+};
+</script>

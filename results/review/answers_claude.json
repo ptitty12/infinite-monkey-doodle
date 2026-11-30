@@ -1,0 +1,840 @@
+{
+"_reviewer": "Claude (AI assistant, Opus 5.5). Written blind: tiles viewed without labels, before key.json or any labelled output was opened. conf: 0 nothing, 1 maybe, 2 clearly. Up to 3 names.",
+"1": {
+"see": [
+"leaf",
+"feather"
+],
+"conf": 1,
+"note": "smooth elongated outline; honestly looks most like a map of California"
+},
+"2": {
+"see": [],
+"conf": 0
+},
+"3": {
+"see": [],
+"conf": 0
+},
+"4": {
+"see": [],
+"conf": 0,
+"note": "dense scribble blob"
+},
+"5": {
+"see": [],
+"conf": 0
+},
+"6": {
+"see": [],
+"conf": 0
+},
+"7": {
+"see": [],
+"conf": 0
+},
+"8": {
+"see": [],
+"conf": 0,
+"note": "wiggly vertical line into a lump"
+},
+"9": {
+"see": [
+"The Eiffel Tower"
+],
+"conf": 2
+},
+"10": {
+"see": [],
+"conf": 0
+},
+"11": {
+"see": [
+"grass",
+"bush"
+],
+"conf": 1,
+"note": "low horizontal scribble"
+},
+"12": {
+"see": [],
+"conf": 0
+},
+"13": {
+"see": [
+"lightning",
+"zigzag"
+],
+"conf": 1
+},
+"14": {
+"see": [
+"mountain",
+"caterpillar"
+],
+"conf": 1,
+"note": "scribbled ridge"
+},
+"15": {
+"see": [
+"cloud",
+"sheep",
+"potato"
+],
+"conf": 1,
+"note": "lumpy closed outline"
+},
+"16": {
+"see": [],
+"conf": 0
+},
+"17": {
+"see": [],
+"conf": 0
+},
+"18": {
+"see": [
+"swan",
+"snake"
+],
+"conf": 1
+},
+"19": {
+"see": [],
+"conf": 0
+},
+"20": {
+"see": [
+"sailboat"
+],
+"conf": 1
+},
+"21": {
+"see": [
+"see saw",
+"duck",
+"bird"
+],
+"conf": 1
+},
+"22": {
+"see": [],
+"conf": 0
+},
+"23": {
+"see": [
+"crocodile",
+"dragon"
+],
+"conf": 1
+},
+"24": {
+"see": [
+"bus",
+"school bus"
+],
+"conf": 2
+},
+"25": {
+"see": [],
+"conf": 0,
+"note": "loopy scribble"
+},
+"26": {
+"see": [],
+"conf": 0
+},
+"27": {
+"see": [],
+"conf": 0
+},
+"28": {
+"see": [],
+"conf": 0
+},
+"29": {
+"see": [],
+"conf": 0
+},
+"30": {
+"see": [],
+"conf": 0
+},
+"31": {
+"see": [],
+"conf": 0
+},
+"32": {
+"see": [
+"picture frame",
+"door"
+],
+"conf": 1
+},
+"33": {
+"see": [],
+"conf": 0
+},
+"34": {
+"see": [],
+"conf": 0,
+"note": "J-shaped wavy curve"
+},
+"35": {
+"see": [],
+"conf": 0
+},
+"36": {
+"see": [
+"tooth",
+"pants",
+"rabbit"
+],
+"conf": 1
+},
+"37": {
+"see": [],
+"conf": 0
+},
+"38": {
+"see": [
+"dog",
+"teddy-bear"
+],
+"conf": 1,
+"note": "vague sitting-animal feel"
+},
+"39": {
+"see": [
+"snake",
+"river"
+],
+"conf": 1
+},
+"40": {
+"see": [],
+"conf": 0
+},
+"41": {
+"see": [
+"hockey stick",
+"umbrella"
+],
+"conf": 1
+},
+"42": {
+"see": [
+"hedgehog",
+"crown"
+],
+"conf": 1,
+"note": "spiky blob"
+},
+"43": {
+"see": [],
+"conf": 0
+},
+"44": {
+"see": [
+"tree",
+"broccoli",
+"flower"
+],
+"conf": 1
+},
+"45": {
+"see": [],
+"conf": 0
+},
+"46": {
+"see": [
+"table",
+"bench"
+],
+"conf": 2
+},
+"47": {
+"see": [],
+"conf": 0
+},
+"48": {
+"see": [
+"smiley face",
+"face"
+],
+"conf": 2
+},
+"49": {
+"see": [],
+"conf": 0
+},
+"50": {
+"see": [],
+"conf": 0
+},
+"51": {
+"see": [
+"diamond",
+"boat"
+],
+"conf": 1
+},
+"52": {
+"see": [],
+"conf": 0
+},
+"53": {
+"see": [],
+"conf": 0
+},
+"54": {
+"see": [
+"flag",
+"paintbrush"
+],
+"conf": 1,
+"note": "dense block on a stick"
+},
+"55": {
+"see": [],
+"conf": 0
+},
+"56": {
+"see": [],
+"conf": 0
+},
+"57": {
+"see": [],
+"conf": 0
+},
+"58": {
+"see": [
+"canoe",
+"bathtub",
+"boat"
+],
+"conf": 2
+},
+"59": {
+"see": [],
+"conf": 0,
+"note": "closed blob outline"
+},
+"60": {
+"see": [],
+"conf": 0,
+"note": "hook shape"
+},
+"61": {
+"see": [
+"feather",
+"fish",
+"leaf"
+],
+"conf": 1
+},
+"62": {
+"see": [
+"feather",
+"leaf"
+],
+"conf": 2
+},
+"63": {
+"see": [],
+"conf": 0
+},
+"64": {
+"see": [
+"snail",
+"scorpion"
+],
+"conf": 1
+},
+"65": {
+"see": [],
+"conf": 0
+},
+"66": {
+"see": [],
+"conf": 0
+},
+"67": {
+"see": [],
+"conf": 0
+},
+"68": {
+"see": [
+"key",
+"toothbrush",
+"rifle"
+],
+"conf": 1
+},
+"69": {
+"see": [],
+"conf": 0
+},
+"70": {
+"see": [],
+"conf": 0
+},
+"71": {
+"see": [],
+"conf": 0
+},
+"72": {
+"see": [
+"teddy-bear",
+"monkey",
+"snowman"
+],
+"conf": 1
+},
+"73": {
+"see": [
+"scissors",
+"pliers"
+],
+"conf": 1
+},
+"74": {
+"see": [
+"baseball bat",
+"pencil",
+"knife"
+],
+"conf": 1
+},
+"75": {
+"see": [],
+"conf": 0
+},
+"76": {
+"see": [],
+"conf": 0
+},
+"77": {
+"see": [],
+"conf": 0
+},
+"78": {
+"see": [],
+"conf": 0
+},
+"79": {
+"see": [
+"flower",
+"tree",
+"palm tree"
+],
+"conf": 1
+},
+"80": {
+"see": [],
+"conf": 0
+},
+"81": {
+"see": [],
+"conf": 0
+},
+"82": {
+"see": [
+"squiggle",
+"snake"
+],
+"conf": 2
+},
+"83": {
+"see": [],
+"conf": 0
+},
+"84": {
+"see": [
+"scorpion",
+"squirrel",
+"snail"
+],
+"conf": 1
+},
+"85": {
+"see": [
+"fork",
+"rake"
+],
+"conf": 2
+},
+"86": {
+"see": [],
+"conf": 0
+},
+"87": {
+"see": [],
+"conf": 0,
+"note": "T shape, faintly a hammer"
+},
+"88": {
+"see": [],
+"conf": 0
+},
+"89": {
+"see": [],
+"conf": 0
+},
+"90": {
+"see": [],
+"conf": 0
+},
+"91": {
+"see": [
+"chair"
+],
+"conf": 1
+},
+"92": {
+"see": [],
+"conf": 0
+},
+"93": {
+"see": [],
+"conf": 0
+},
+"94": {
+"see": [
+"moon"
+],
+"conf": 1,
+"note": "dense crescent"
+},
+"95": {
+"see": [],
+"conf": 0,
+"note": "dense blob"
+},
+"96": {
+"see": [],
+"conf": 0
+},
+"97": {
+"see": [],
+"conf": 0
+},
+"98": {
+"see": [
+"pear",
+"potato",
+"purse"
+],
+"conf": 1
+},
+"99": {
+"see": [],
+"conf": 0
+},
+"100": {
+"see": [],
+"conf": 0
+},
+"101": {
+"see": [],
+"conf": 0
+},
+"102": {
+"see": [],
+"conf": 0
+},
+"103": {
+"see": [],
+"conf": 0
+},
+"104": {
+"see": [
+"flag"
+],
+"conf": 1
+},
+"105": {
+"see": [
+"car",
+"police car"
+],
+"conf": 2
+},
+"106": {
+"see": [],
+"conf": 0
+},
+"107": {
+"see": [],
+"conf": 0
+},
+"108": {
+"see": [
+"star"
+],
+"conf": 2
+},
+"109": {
+"see": [],
+"conf": 0
+},
+"110": {
+"see": [
+"tornado",
+"snake"
+],
+"conf": 1
+},
+"111": {
+"see": [],
+"conf": 0
+},
+"112": {
+"see": [],
+"conf": 0
+},
+"113": {
+"see": [],
+"conf": 0
+},
+"114": {
+"see": [
+"fish",
+"whale",
+"shark"
+],
+"conf": 2
+},
+"115": {
+"see": [],
+"conf": 0
+},
+"116": {
+"see": [
+"mermaid",
+"bird",
+"parrot"
+],
+"conf": 1
+},
+"117": {
+"see": [],
+"conf": 0
+},
+"118": {
+"see": [
+"giraffe",
+"swan"
+],
+"conf": 1
+},
+"119": {
+"see": [
+"faucet"
+],
+"conf": 1
+},
+"120": {
+"see": [
+"tree",
+"octopus"
+],
+"conf": 1
+},
+"121": {
+"see": [],
+"conf": 0
+},
+"122": {
+"see": [],
+"conf": 0
+},
+"123": {
+"see": [],
+"conf": 0
+},
+"124": {
+"see": [
+"sword",
+"banana"
+],
+"conf": 1
+},
+"125": {
+"see": [],
+"conf": 0
+},
+"126": {
+"see": [],
+"conf": 0
+},
+"127": {
+"see": [
+"sink",
+"faucet"
+],
+"conf": 1
+},
+"128": {
+"see": [],
+"conf": 0
+},
+"129": {
+"see": [
+"sailboat",
+"chair"
+],
+"conf": 1
+},
+"130": {
+"see": [],
+"conf": 0
+},
+"131": {
+"see": [],
+"conf": 0
+},
+"132": {
+"see": [],
+"conf": 0
+},
+"133": {
+"see": [
+"coffee cup",
+"cup",
+"mug"
+],
+"conf": 2
+},
+"134": {
+"see": [],
+"conf": 0
+},
+"135": {
+"see": [
+"fish"
+],
+"conf": 2
+},
+"136": {
+"see": [
+"spider",
+"hedgehog"
+],
+"conf": 1
+},
+"137": {
+"see": [
+"snake"
+],
+"conf": 1
+},
+"138": {
+"see": [
+"grass",
+"hedgehog"
+],
+"conf": 1
+},
+"139": {
+"see": [
+"butterfly",
+"flower"
+],
+"conf": 1
+},
+"140": {
+"see": [],
+"conf": 0
+},
+"141": {
+"see": [],
+"conf": 0
+},
+"142": {
+"see": [],
+"conf": 0
+},
+"143": {
+"see": [
+"basketball",
+"baseball",
+"circle"
+],
+"conf": 1
+},
+"144": {
+"see": [],
+"conf": 0
+},
+"145": {
+"see": [],
+"conf": 0
+},
+"146": {
+"see": [],
+"conf": 0
+},
+"147": {
+"see": [],
+"conf": 0
+},
+"148": {
+"see": [],
+"conf": 0,
+"note": "faintly a bird or cat head"
+},
+"149": {
+"see": [],
+"conf": 0
+},
+"150": {
+"see": [],
+"conf": 0
+},
+"151": {
+"see": [],
+"conf": 0
+},
+"152": {
+"see": [
+"bathtub",
+"bucket",
+"bowl"
+],
+"conf": 1
+},
+"153": {
+"see": [
+"guitar",
+"frying pan",
+"tennis racquet"
+],
+"conf": 1
+},
+"154": {
+"see": [],
+"conf": 0
+},
+"155": {
+"see": [],
+"conf": 0
+},
+"156": {
+"see": [
+"sailboat"
+],
+"conf": 1
+},
+"157": {
+"see": [
+"floor lamp",
+"lantern"
+],
+"conf": 2
+},
+"158": {
+"see": [],
+"conf": 0
+}
+}

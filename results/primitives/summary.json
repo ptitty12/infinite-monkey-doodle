@@ -1,0 +1,426 @@
+{
+ "run": "primitives",
+ "config": {
+  "name": "primitives",
+  "kind": "primitives",
+  "canvas": 128.0,
+  "min_strokes": 2,
+  "max_strokes": 8,
+  "min_size": 6.0,
+  "max_size": 48.0,
+  "mirror": false,
+  "spacing": 2.0,
+  "master_seed": 20261129
+ },
+ "n_walks": 1000000,
+ "counts": {
+  "generated": 1000000,
+  "scored": 1000000,
+  "rejected": 0
+ },
+ "timing_s": {
+  "gen_s": 0.5447907447814941,
+  "render_s": 5.396192789077759,
+  "score_s": 31.597578763961792,
+  "total_pipeline": 37.538562297821045,
+  "walks_per_s": 26639.272758137722
+ },
+ "hardware": {
+  "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "os": "Windows-11-10.0.26200-SP0"
+ },
+ "versions": {
+  "python": "3.12.10",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.5.4",
+  "numba": "0.68.1"
+ },
+ "p1_quantiles": {
+  "0.5": 0.4402677720875353,
+  "0.9": 0.8429258303862168,
+  "0.99": 0.9766268073116956,
+  "0.999": 0.9943693243241739,
+  "0.9999": 0.9979091598583371
+ },
+ "p1_max": 0.999591517476918,
+ "thresholds": {
+  "0.5": {
+   "any_class": {
+    "count": 418902,
+    "per_million": 418902.0,
+    "ci95_per_million": [
+     417935.289962429,
+     419869.33312733093
+    ]
+   },
+   "concrete_only": {
+    "count": 343872,
+    "per_million": 343872.0,
+    "ci95_per_million": [
+     342941.60333899833,
+     344803.5962190431
+    ]
+   }
+  },
+  "0.9": {
+   "any_class": {
+    "count": 59032,
+    "per_million": 59032.0,
+    "ci95_per_million": [
+     58571.75001336563,
+     59495.6380189565
+    ]
+   },
+   "concrete_only": {
+    "count": 53974,
+    "per_million": 53974.0,
+    "ci95_per_million": [
+     53532.81686780965,
+     54418.61002598878
+    ]
+   }
+  },
+  "0.99": {
+   "any_class": {
+    "count": 2733,
+    "per_million": 2733.0,
+    "ci95_per_million": [
+     2632.567693552951,
+     2837.2528935842815
+    ]
+   },
+   "concrete_only": {
+    "count": 2712,
+    "per_million": 2712.0,
+    "ci95_per_million": [
+     2611.96051371149,
+     2815.860234772322
+    ]
+   }
+  },
+  "0.999": {
+   "any_class": {
+    "count": 16,
+    "per_million": 16.0,
+    "ci95_per_million": [
+     9.848953866832526,
+     25.992508444605853
+    ]
+   },
+   "concrete_only": {
+    "count": 16,
+    "per_million": 16.0,
+    "ci95_per_million": [
+     9.848953866832526,
+     25.992508444605853
+    ]
+   }
+  },
+  "real_pctl>=0.5 & concrete": {
+   "count": 102604,
+   "per_million": 102604.0,
+   "ci95_per_million": [
+    102010.78152244088,
+    103200.2717387769
+   ]
+  },
+  "p>=0.9 & real_pctl>=0.5 & concrete": {
+   "count": 36389,
+   "per_million": 36389.0,
+   "ci95_per_million": [
+    36023.75546196004,
+    36757.80654039135
+   ]
+  }
+ },
+ "n_classes_ever_top1": 305,
+ "top_predicted_classes": [
+  [
+   "blueberry",
+   125443
+  ],
+  [
+   "squiggle",
+   94044
+  ],
+  [
+   "bracelet",
+   93995
+  ],
+  [
+   "circle",
+   63085
+  ],
+  [
+   "peas",
+   51192
+  ],
+  [
+   "garden hose",
+   43078
+  ],
+  [
+   "snowman",
+   25852
+  ],
+  [
+   "moon",
+   23865
+  ],
+  [
+   "hurricane",
+   23200
+  ],
+  [
+   "necklace",
+   21628
+  ],
+  [
+   "yoga",
+   18794
+  ],
+  [
+   "nose",
+   17381
+  ],
+  [
+   "stethoscope",
+   14921
+  ],
+  [
+   "mouse",
+   14905
+  ],
+  [
+   "grapes",
+   13964
+  ],
+  [
+   "alarm clock",
+   12064
+  ],
+  [
+   "ear",
+   11543
+  ],
+  [
+   "frog",
+   11075
+  ],
+  [
+   "smiley face",
+   10712
+  ],
+  [
+   "line",
+   10675
+  ]
+ ],
+ "top_classes_at_p>=0.9": [
+  [
+   "bracelet",
+   11772
+  ],
+  [
+   "blueberry",
+   7181
+  ],
+  [
+   "snowman",
+   5509
+  ],
+  [
+   "peas",
+   4885
+  ],
+  [
+   "circle",
+   2424
+  ],
+  [
+   "squiggle",
+   2383
+  ],
+  [
+   "necklace",
+   1895
+  ],
+  [
+   "alarm clock",
+   1452
+  ],
+  [
+   "garden hose",
+   1138
+  ],
+  [
+   "smiley face",
+   1058
+  ],
+  [
+   "yoga",
+   1005
+  ],
+  [
+   "ear",
+   822
+  ],
+  [
+   "golf club",
+   731
+  ],
+  [
+   "cannon",
+   727
+  ],
+  [
+   "donut",
+   726
+  ],
+  [
+   "stethoscope",
+   726
+  ],
+  [
+   "nose",
+   711
+  ],
+  [
+   "grapes",
+   660
+  ],
+  [
+   "lollipop",
+   650
+  ],
+  [
+   "frying pan",
+   598
+  ]
+ ],
+ "by_steps": [
+  {
+   "steps": [
+    2,
+    2
+   ],
+   "bin_by": "strokes",
+   "n": 142722,
+   "mean_p1": 0.5005786832073955,
+   "rate_p>=0.9_per_million": 60586.31465366236,
+   "rate_concrete_p>=0.9_per_million": 42102.82927649556,
+   "mean_ink": 0.0914092490284872
+  },
+  {
+   "steps": [
+    3,
+    3
+   ],
+   "bin_by": "strokes",
+   "n": 142981,
+   "mean_p1": 0.4734679882273966,
+   "rate_p>=0.9_per_million": 60434.603199026446,
+   "rate_concrete_p>=0.9_per_million": 59476.43393178115,
+   "mean_ink": 0.11252578973441647
+  },
+  {
+   "steps": [
+    4,
+    4
+   ],
+   "bin_by": "strokes",
+   "n": 143032,
+   "mean_p1": 0.4864565986059556,
+   "rate_p>=0.9_per_million": 67607.24872755747,
+   "rate_concrete_p>=0.9_per_million": 65097.3208792438,
+   "mean_ink": 0.13575757313270725
+  },
+  {
+   "steps": [
+    5,
+    5
+   ],
+   "bin_by": "strokes",
+   "n": 142675,
+   "mean_p1": 0.48770999211193167,
+   "rate_p>=0.9_per_million": 66640.96723322236,
+   "rate_concrete_p>=0.9_per_million": 62891.186262484676,
+   "mean_ink": 0.15824939578724592
+  },
+  {
+   "steps": [
+    6,
+    6
+   ],
+   "bin_by": "strokes",
+   "n": 143328,
+   "mean_p1": 0.4811540192384275,
+   "rate_p>=0.9_per_million": 59367.32529582496,
+   "rate_concrete_p>=0.9_per_million": 55502.06519312347,
+   "mean_ink": 0.17990510318395841
+  },
+  {
+   "steps": [
+    7,
+    7
+   ],
+   "bin_by": "strokes",
+   "n": 142827,
+   "mean_p1": 0.4700576040301028,
+   "rate_p>=0.9_per_million": 52069.986767207876,
+   "rate_concrete_p>=0.9_per_million": 48618.25845253349,
+   "mean_ink": 0.20078915328502478
+  },
+  {
+   "steps": [
+    8,
+    8
+   ],
+   "bin_by": "strokes",
+   "n": 142435,
+   "mean_p1": 0.4620235821460337,
+   "rate_p>=0.9_per_million": 46477.34054129954,
+   "rate_concrete_p>=0.9_per_million": 44076.24530487591,
+   "mean_ink": 0.2206115107741031
+  }
+ ],
+ "targets": {
+  "monkey": {
+   "max": 0.9982328703532262,
+   "argmax": 900437,
+   "rate_per_million": {
+    "0.5": 1207.0,
+    "0.9": 109.0,
+    "0.99": 4.0,
+    "0.999": 0.0
+   },
+   "top1_rate_per_million": 4022.0000000000005,
+   "real_pctl_of_best": 0.985
+  }
+ },
+ "winner_overall": {
+  "index": 346966,
+  "label": "flying saucer",
+  "prob": 0.999591517476918,
+  "real_sketch_percentile": 0.9975,
+  "steps": 204,
+  "seed64": "11641911284215477375"
+ },
+ "winner_concrete": {
+  "index": 346966,
+  "label": "flying saucer",
+  "prob": 0.999591517476918,
+  "real_sketch_percentile": 0.9975,
+  "steps": 204,
+  "seed64": "11641911284215477375"
+ },
+ "winner_concrete_by_real_pctl": {
+  "index": 97461,
+  "label": "bracelet",
+  "prob": 0.999367994403765,
+  "real_sketch_percentile": 1.0,
+  "steps": 311,
+  "seed64": "965442247418919112"
+ }
+}

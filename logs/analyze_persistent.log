@@ -1,0 +1,133 @@
+{
+ "p1_max": 0.9997527018955263,
+ "p1_quantiles": {
+  "0.5": 0.4483575792488503,
+  "0.9": 0.8756357368124731,
+  "0.99": 0.9842492816750347,
+  "0.999": 0.9964815646354968,
+  "0.9999": 0.9989688311970004
+ },
+ "winner_overall": {
+  "index": 114000,
+  "label": "camouflage",
+  "prob": 0.9997527018955263,
+  "real_sketch_percentile": 0.9965,
+  "steps": 423,
+  "seed64": "12893992363813979069"
+ },
+ "winner_concrete": {
+  "index": 114000,
+  "label": "camouflage",
+  "prob": 0.9997527018955263,
+  "real_sketch_percentile": 0.9965,
+  "steps": 423,
+  "seed64": "12893992363813979069"
+ },
+ "winner_concrete_by_real_pctl": {
+  "index": 617280,
+  "label": "chair",
+  "prob": 0.9990762668406599,
+  "real_sketch_percentile": 1.0,
+  "steps": 39,
+  "seed64": "2190689288788440521"
+ },
+ "n_classes_ever_top1": 328
+}
+{
+ "0.5": {
+  "any_class": {
+   "count": 436775,
+   "per_million": 436775.0,
+   "ci95_per_million": [
+    435803.11119855556,
+    437747.37456989824
+   ]
+  },
+  "concrete_only": {
+   "count": 431745,
+   "per_million": 431745.0,
+   "ci95_per_million": [
+    430774.4381176917,
+    432716.0862971096
+   ]
+  }
+ },
+ "0.9": {
+  "any_class": {
+   "count": 80641,
+   "per_million": 80641.0,
+   "ci95_per_million": [
+    80108.93492754808,
+    81176.28707914305
+   ]
+  },
+  "concrete_only": {
+   "count": 80113,
+   "per_million": 80113.0,
+   "ci95_per_million": [
+    79582.53421243545,
+    80646.69185096968
+   ]
+  }
+ },
+ "0.99": {
+  "any_class": {
+   "count": 5472,
+   "per_million": 5472.0,
+   "ci95_per_million": [
+    5329.2977804027705,
+    5618.501762530505
+   ]
+  },
+  "concrete_only": {
+   "count": 5472,
+   "per_million": 5472.0,
+   "ci95_per_million": [
+    5329.2977804027705,
+    5618.501762530505
+   ]
+  }
+ },
+ "0.999": {
+  "any_class": {
+   "count": 88,
+   "per_million": 88.0,
+   "ci95_per_million": [
+    71.43484129619061,
+    108.40606782697287
+   ]
+  },
+  "concrete_only": {
+   "count": 88,
+   "per_million": 88.0,
+   "ci95_per_million": [
+    71.43484129619061,
+    108.40606782697287
+   ]
+  }
+ },
+ "real_pctl>=0.5 & concrete": {
+  "count": 163059,
+  "per_million": 163059.0,
+  "ci95_per_million": [
+   162336.23241320945,
+   163784.3563619367
+  ]
+ },
+ "p>=0.9 & real_pctl>=0.5 & concrete": {
+  "count": 55011,
+  "per_million": 55011.0,
+  "ci95_per_million": [
+   54565.82365686612,
+   55459.59526948451
+  ]
+ }
+}
+top predicted: [['camouflage', 276801], ['campfire', 87988], ['dragon', 57032], ['lightning', 35796], ['bulldozer', 26914], ['snowflake', 23297], ['fireplace', 19316], ['diving board', 16887], ['mermaid', 15814], ['windmill', 15563]]
+top at p>=0.9: [['camouflage', 38943], ['campfire', 8671], ['lightning', 5334], ['dragon', 4135], ['bulldozer', 2057], ['windmill', 1820], ['mermaid', 1515], ['snowflake', 1113], ['diving board', 1005], ['kangaroo', 854]]
+{'steps': [20, 49], 'n': 62304, 'mean_p1': 0.4884628536234455, 'rate_p>=0.9_per_million': 91422.70159219312, 'rate_concrete_p>=0.9_per_million': 84232.1520287622, 'mean_ink': 0.0929068495324776}
+{'steps': [50, 99], 'n': 103766, 'mean_p1': 0.4383870593284139, 'rate_p>=0.9_per_million': 64394.88849912303, 'rate_concrete_p>=0.9_per_million': 63681.7454657595, 'mean_ink': 0.1244238146199291}
+{'steps': [100, 199], 'n': 208593, 'mean_p1': 0.41744262164916246, 'rate_p>=0.9_per_million': 52321.985876803155, 'rate_concrete_p>=0.9_per_million': 52293.221728437675, 'mean_ink': 0.17100231193715154}
+{'steps': [200, 299], 'n': 207629, 'mean_p1': 0.44923966591326886, 'rate_p>=0.9_per_million': 54308.4058585265, 'rate_concrete_p>=0.9_per_million': 54308.4058585265, 'mean_ink': 0.23005827388343889}
+{'steps': [300, 399], 'n': 207873, 'mean_p1': 0.5166626178739652, 'rate_p>=0.9_per_million': 77090.3388126404, 'rate_concrete_p>=0.9_per_million': 77090.3388126404, 'mean_ink': 0.2879929905227967}
+{'steps': [400, 500], 'n': 209835, 'mean_p1': 0.5995141187058044, 'rate_p>=0.9_per_million': 143198.2271784974, 'rate_concrete_p>=0.9_per_million': 143198.2271784974, 'mean_ink': 0.34354588338195785}

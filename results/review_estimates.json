@@ -1,0 +1,247 @@
+{
+ "baseline": {
+  "stratum_size": 38243,
+  "stratum_reviewed": 36,
+  "named": {
+   "k": 0,
+   "n": 36,
+   "frac": 0.0,
+   "ci95": [
+    0,
+    0.09642183044857634
+   ],
+   "per_million_est": 0.0,
+   "per_million_ci95": [
+    0.0,
+    3687.460061844905
+   ]
+  },
+  "clearly": {
+   "k": 0,
+   "n": 36,
+   "frac": 0.0,
+   "ci95": [
+    0,
+    0.09642183044857634
+   ],
+   "per_million_est": 0.0,
+   "per_million_ci95": [
+    0.0,
+    3687.460061844905
+   ]
+  },
+  "saw_anything": {
+   "k": 2,
+   "n": 36,
+   "frac": 0.05555555555555555,
+   "ci95": [
+    0.015369663767066846,
+    0.18144974107611211
+   ],
+   "per_million_est": 2124.611111111111,
+   "per_million_ci95": [
+    587.7820514439373,
+    6939.182447973755
+   ]
+  },
+  "finalists": {
+   "n": 26,
+   "named": 0,
+   "clearly": 0,
+   "clear_examples": []
+  },
+  "random_controls": {
+   "n": 10,
+   "named": 0
+  }
+ },
+ "short": {
+  "stratum_size": 82642,
+  "stratum_reviewed": 36,
+  "named": {
+   "k": 4,
+   "n": 36,
+   "frac": 0.1111111111111111,
+   "ci95": [
+    0.04406568908741834,
+    0.2531512901503632
+   ],
+   "per_million_est": 9182.444444444443,
+   "per_million_ci95": [
+    3641.6766775624264,
+    20920.928920606315
+   ]
+  },
+  "clearly": {
+   "k": 0,
+   "n": 36,
+   "frac": 0.0,
+   "ci95": [
+    0,
+    0.09642183044857634
+   ],
+   "per_million_est": 0.0,
+   "per_million_ci95": [
+    0.0,
+    7968.492911931246
+   ]
+  },
+  "saw_anything": {
+   "k": 6,
+   "n": 36,
+   "frac": 0.16666666666666666,
+   "ci95": [
+    0.07870340628564097,
+    0.3189111473467432
+   ],
+   "per_million_est": 13773.666666666666,
+   "per_million_ci95": [
+    6504.206902257942,
+    26355.45503902955
+   ]
+  },
+  "finalists": {
+   "n": 19,
+   "named": 3,
+   "clearly": 2,
+   "clear_examples": [
+    [
+     "star",
+     618397
+    ],
+    [
+     "floor lamp",
+     290476
+    ]
+   ]
+  },
+  "random_controls": {
+   "n": 10,
+   "named": 0
+  }
+ },
+ "persistent": {
+  "stratum_size": 80113,
+  "stratum_reviewed": 8,
+  "named": {
+   "k": 0,
+   "n": 8,
+   "frac": 0.0,
+   "ci95": [
+    0,
+    0.3244156195108769
+   ],
+   "per_million_est": 0.0,
+   "per_million_ci95": [
+    0.0,
+    25989.90852587488
+   ]
+  },
+  "clearly": {
+   "k": 0,
+   "n": 8,
+   "frac": 0.0,
+   "ci95": [
+    0,
+    0.3244156195108769
+   ],
+   "per_million_est": 0.0,
+   "per_million_ci95": [
+    0.0,
+    25989.90852587488
+   ]
+  },
+  "saw_anything": {
+   "k": 1,
+   "n": 8,
+   "frac": 0.125,
+   "ci95": [
+    0.02241690886329617,
+    0.4708948057698615
+   ],
+   "per_million_est": 10014.125,
+   "per_million_ci95": [
+    1795.885819765246,
+    37724.79557464091
+   ]
+  },
+  "finalists": {
+   "n": 25,
+   "named": 2,
+   "clearly": 0,
+   "clear_examples": []
+  },
+  "random_controls": {
+   "n": 6,
+   "named": 0
+  }
+ },
+ "smooth": {
+  "stratum_size": 164523,
+  "stratum_reviewed": 8,
+  "named": {
+   "k": 0,
+   "n": 8,
+   "frac": 0.0,
+   "ci95": [
+    0,
+    0.3244156195108769
+   ],
+   "per_million_est": 0.0,
+   "per_million_ci95": [
+    0.0,
+    53373.830968787996
+   ]
+  },
+  "clearly": {
+   "k": 0,
+   "n": 8,
+   "frac": 0.0,
+   "ci95": [
+    0,
+    0.3244156195108769
+   ],
+   "per_million_est": 0.0,
+   "per_million_ci95": [
+    0.0,
+    53373.830968787996
+   ]
+  },
+  "saw_anything": {
+   "k": 4,
+   "n": 8,
+   "frac": 0.5,
+   "ci95": [
+    0.21521252682444186,
+    0.7847874731755582
+   ],
+   "per_million_est": 82261.5,
+   "per_million_ci95": [
+    35407.41055073765,
+    129115.58944926235
+   ]
+  },
+  "finalists": {
+   "n": 12,
+   "named": 2,
+   "clearly": 0,
+   "clear_examples": []
+  },
+  "random_controls": {
+   "n": 6,
+   "named": 1
+  }
+ },
+ "controls": {
+  "real_sketch": {
+   "n": 28,
+   "named": 18,
+   "clearly": 15
+  },
+  "random_walk": {
+   "n": 32,
+   "named": 1,
+   "saw_anything": 8
+  }
+ }
+}

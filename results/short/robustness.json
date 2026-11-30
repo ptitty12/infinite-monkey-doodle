@@ -1,0 +1,5186 @@
+{
+ "perturbations": [
+  {
+   "rot": 3.2870804957149033,
+   "sx": 0.930936014129161,
+   "sy": 0.8622920571808583,
+   "flip": true,
+   "lw": 1.7506161913602178
+  },
+  {
+   "rot": 9.90613385466532,
+   "sx": 1.0319907327301538,
+   "sy": 1.0688489682951994,
+   "flip": false,
+   "lw": 1.8480579390302145
+  },
+  {
+   "rot": 7.58048529891677,
+   "sx": 0.8508215500510444,
+   "sy": 1.1072212829762706,
+   "flip": true,
+   "lw": 1.683724357143955
+  },
+  {
+   "rot": -7.784265105538584,
+   "sx": 1.108953676704966,
+   "sy": 1.0124383660747274,
+   "flip": true,
+   "lw": 1.4381497769581268
+  },
+  {
+   "rot": -11.320327892508889,
+   "sx": 0.8872849829498691,
+   "sy": 1.051187324408089,
+   "flip": false,
+   "lw": 1.592308089185003
+  },
+  {
+   "rot": -2.7917386977147984,
+   "sx": 1.1491629807367632,
+   "sy": 1.1442506016328688,
+   "flip": false,
+   "lw": 1.6203674210142531
+  },
+  {
+   "rot": 4.522721533702562,
+   "sx": 0.9666764271937311,
+   "sy": 0.8905289515067233,
+   "flip": false,
+   "lw": 1.5202834579805806
+  },
+  {
+   "rot": -4.554194986585064,
+   "sx": 0.9957506076495366,
+   "sy": 1.1168463503047,
+   "flip": false,
+   "lw": 1.3862361573672561
+  },
+  {
+   "rot": 1.7167159375142624,
+   "sx": 0.9465608173227826,
+   "sy": 1.028290009059909,
+   "flip": true,
+   "lw": 1.413295200422529
+  },
+  {
+   "rot": 9.366584448115017,
+   "sx": 0.9181472780600138,
+   "sy": 1.0369561434058125,
+   "flip": true,
+   "lw": 1.766115318122718
+  },
+  {
+   "rot": 6.890359379728402,
+   "sx": 0.9218108328978856,
+   "sy": 1.1129452692432111,
+   "flip": true,
+   "lw": 1.3688936484365284
+  },
+  {
+   "rot": -8.393292794523862,
+   "sx": 0.985101809994786,
+   "sy": 1.088897281086188,
+   "flip": true,
+   "lw": 1.1416170408515278
+  },
+  {
+   "rot": -2.290755844283323,
+   "sx": 0.9095539133527766,
+   "sy": 0.8772259136857365,
+   "flip": false,
+   "lw": 1.338956906255138
+  },
+  {
+   "rot": 4.127877070952625,
+   "sx": 0.909854633190464,
+   "sy": 1.1326339331519493,
+   "flip": true,
+   "lw": 1.1843962236561838
+  },
+  {
+   "rot": 3.0985956369530214,
+   "sx": 1.12814636592036,
+   "sy": 0.9821131464147351,
+   "flip": false,
+   "lw": 1.4999166509501176
+  },
+  {
+   "rot": -1.7945130036221872,
+   "sx": 1.0360640356046134,
+   "sy": 1.1485289515705972,
+   "flip": false,
+   "lw": 1.4680361114472769
+  },
+  {
+   "rot": 6.1854922873989935,
+   "sx": 0.9992268086462857,
+   "sy": 1.0087936480590312,
+   "flip": false,
+   "lw": 1.4317246794845366
+  },
+  {
+   "rot": 5.627605722929506,
+   "sx": 1.0633428633969249,
+   "sy": 1.1296179059840135,
+   "flip": true,
+   "lw": 1.6832120936610475
+  },
+  {
+   "rot": 10.258174286989437,
+   "sx": 1.140377856977394,
+   "sy": 0.8544118914896107,
+   "flip": false,
+   "lw": 1.8849560320530754
+  },
+  {
+   "rot": 10.973044310663127,
+   "sx": 0.8946292036697493,
+   "sy": 1.1417886441468865,
+   "flip": false,
+   "lw": 1.7578990620344563
+  },
+  {
+   "rot": -0.48028982861202785,
+   "sx": 0.9197118758917912,
+   "sy": 1.0905641736154923,
+   "flip": false,
+   "lw": 1.3129042178338342
+  },
+  {
+   "rot": 0.934425782932486,
+   "sx": 0.9828258486923593,
+   "sy": 1.1293051947943464,
+   "flip": true,
+   "lw": 1.6856049565252484
+  },
+  {
+   "rot": 2.7449579267759194,
+   "sx": 0.8585096095340563,
+   "sy": 1.065765931848022,
+   "flip": true,
+   "lw": 1.7063608018851424
+  },
+  {
+   "rot": 0.3062093582898733,
+   "sx": 1.1287312662391018,
+   "sy": 0.8698247490172224,
+   "flip": false,
+   "lw": 1.1533520070136811
+  }
+ ],
+ "real_reference": {
+  "all": {
+   "n": 20000,
+   "mean_stability": 0.7058744108188856,
+   "median_stability": 0.8430167100547502,
+   "quantiles_stability": {
+    "0.1": 0.1520271611205923,
+    "0.25": 0.5104701636325142,
+    "0.5": 0.8430167100547502,
+    "0.75": 0.9630298856645823,
+    "0.9": 0.9868251902361711
+   },
+   "frac_perturbations_still_>=0.5_mean": 0.7322604166666666,
+   "note": "random held-out real sketches, stability of their TRUE label"
+  },
+  "confident": {
+   "n": 11522,
+   "mean_stability": 0.916216171840511,
+   "median_stability": 0.9522274294868112,
+   "quantiles_stability": {
+    "0.1": 0.7873138522574057,
+    "0.25": 0.8863106987749536,
+    "0.5": 0.9522274294868112,
+    "0.75": 0.982442008331418,
+    "0.9": 0.9905689433217049
+   },
+   "frac_perturbations_still_>=0.5_mean": 0.9553535265868195,
+   "note": "held-out real sketches whose unperturbed true-label prob >= 0.9 (selection-matched reference for high-scoring walks)"
+  }
+ },
+ "top100": [
+  {
+   "index": 71577,
+   "label": "mermaid",
+   "prob": 0.9998765144262002,
+   "stability_mean": 0.9943958967924118,
+   "stability_min": 0.9524503350257874,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 533121,
+   "label": "dragon",
+   "prob": 0.9998610212892914,
+   "stability_mean": 0.9934853861729304,
+   "stability_min": 0.885921835899353,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 509866,
+   "label": "dragon",
+   "prob": 0.9998328965092323,
+   "stability_mean": 0.9875648096203804,
+   "stability_min": 0.9446249008178711,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 415774,
+   "label": "dragon",
+   "prob": 0.9998220521977731,
+   "stability_mean": 0.9703946337103844,
+   "stability_min": 0.6085317730903625,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 554031,
+   "label": "dragon",
+   "prob": 0.9997512720879966,
+   "stability_mean": 0.9911076128482819,
+   "stability_min": 0.9384242296218872,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 637127,
+   "label": "dragon",
+   "prob": 0.9997044483307657,
+   "stability_mean": 0.9985009108980497,
+   "stability_min": 0.992291271686554,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 864105,
+   "label": "dragon",
+   "prob": 0.9996808594195826,
+   "stability_mean": 0.9881234914064407,
+   "stability_min": 0.7843573689460754,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 207832,
+   "label": "dragon",
+   "prob": 0.9996729966795573,
+   "stability_mean": 0.9377712172766527,
+   "stability_min": 0.30487850308418274,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 384001,
+   "label": "dragon",
+   "prob": 0.9995809166330907,
+   "stability_mean": 0.9797076260050138,
+   "stability_min": 0.6482895016670227,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 216970,
+   "label": "dragon",
+   "prob": 0.9995747229853186,
+   "stability_mean": 0.918791743616263,
+   "stability_min": 0.3245902359485626,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 199073,
+   "label": "dragon",
+   "prob": 0.9995622168223439,
+   "stability_mean": 0.995263934135437,
+   "stability_min": 0.9558992981910706,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 67439,
+   "label": "dragon",
+   "prob": 0.999551616580163,
+   "stability_mean": 0.9938581610719363,
+   "stability_min": 0.9505214095115662,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 816460,
+   "label": "dragon",
+   "prob": 0.9995470907049169,
+   "stability_mean": 0.9750916088620821,
+   "stability_min": 0.7056700587272644,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 400629,
+   "label": "dragon",
+   "prob": 0.9995291067365475,
+   "stability_mean": 0.9699144388238589,
+   "stability_min": 0.7734505534172058,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 240391,
+   "label": "dragon",
+   "prob": 0.9995194599738089,
+   "stability_mean": 0.9457829222083092,
+   "stability_min": 0.39196985960006714,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 687931,
+   "label": "dragon",
+   "prob": 0.9994765876980807,
+   "stability_mean": 0.9849274953206381,
+   "stability_min": 0.9189535975456238,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 582462,
+   "label": "windmill",
+   "prob": 0.9994718243352931,
+   "stability_mean": 0.8941345550119877,
+   "stability_min": 0.1543351709842682,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 595646,
+   "label": "dragon",
+   "prob": 0.9994613450985165,
+   "stability_mean": 0.9100818062822024,
+   "stability_min": 0.3848099112510681,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 267688,
+   "label": "dragon",
+   "prob": 0.9994269319037692,
+   "stability_mean": 0.9962774366140366,
+   "stability_min": 0.9875674247741699,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 865614,
+   "label": "dragon",
+   "prob": 0.9994256221101737,
+   "stability_mean": 0.9946152766545614,
+   "stability_min": 0.9785081148147583,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 552662,
+   "label": "dragon",
+   "prob": 0.9994031179544193,
+   "stability_mean": 0.9598948756853739,
+   "stability_min": 0.7177334427833557,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 702963,
+   "label": "dragon",
+   "prob": 0.9993795432503217,
+   "stability_mean": 0.9166602647552887,
+   "stability_min": 0.029595449566841125,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 345156,
+   "label": "dragon",
+   "prob": 0.9993451356642925,
+   "stability_mean": 0.9934096957246462,
+   "stability_min": 0.9223844408988953,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 84676,
+   "label": "dragon",
+   "prob": 0.9993351353228712,
+   "stability_mean": 0.9961141670743624,
+   "stability_min": 0.9851127862930298,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 527054,
+   "label": "dragon",
+   "prob": 0.9993183494141861,
+   "stability_mean": 0.9924068103233973,
+   "stability_min": 0.9433665871620178,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 527422,
+   "label": "mermaid",
+   "prob": 0.9993154922650828,
+   "stability_mean": 0.9900409008065859,
+   "stability_min": 0.8964155316352844,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 365613,
+   "label": "dragon",
+   "prob": 0.9993039449730403,
+   "stability_mean": 0.9685619026422501,
+   "stability_min": 0.689521849155426,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 254842,
+   "label": "dragon",
+   "prob": 0.9992940644597712,
+   "stability_mean": 0.911464337259531,
+   "stability_min": 0.2777462303638458,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 261121,
+   "label": "dragon",
+   "prob": 0.9992923978725956,
+   "stability_mean": 0.9790476908286413,
+   "stability_min": 0.9001776576042175,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 826885,
+   "label": "dragon",
+   "prob": 0.9992748992240552,
+   "stability_mean": 0.9685032169024149,
+   "stability_min": 0.7934842109680176,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 60695,
+   "label": "dragon",
+   "prob": 0.9992540682398047,
+   "stability_mean": 0.9560298472642899,
+   "stability_min": 0.20174109935760498,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 385346,
+   "label": "dragon",
+   "prob": 0.9992396656558393,
+   "stability_mean": 0.8994583757594228,
+   "stability_min": 0.10657670348882675,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 334319,
+   "label": "lightning",
+   "prob": 0.9992339523391977,
+   "stability_mean": 0.9731372967362404,
+   "stability_min": 0.8677983283996582,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 242782,
+   "label": "dragon",
+   "prob": 0.9992239542154635,
+   "stability_mean": 0.9881104628245035,
+   "stability_min": 0.8416933417320251,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 295097,
+   "label": "dragon",
+   "prob": 0.9992234780974412,
+   "stability_mean": 0.9941849658886591,
+   "stability_min": 0.8887065052986145,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 813713,
+   "label": "lightning",
+   "prob": 0.9992105046375124,
+   "stability_mean": 0.9981678252418836,
+   "stability_min": 0.9886974096298218,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 216435,
+   "label": "dragon",
+   "prob": 0.9991949131179202,
+   "stability_mean": 0.7652251225275298,
+   "stability_min": 0.04031059518456459,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 720204,
+   "label": "dragon",
+   "prob": 0.9991818213823842,
+   "stability_mean": 0.9916178161899248,
+   "stability_min": 0.9438591003417969,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 582946,
+   "label": "dragon",
+   "prob": 0.9991701580948668,
+   "stability_mean": 0.9389922345678011,
+   "stability_min": 0.3261295557022095,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 744548,
+   "label": "dragon",
+   "prob": 0.9991687299346984,
+   "stability_mean": 0.9906624803940455,
+   "stability_min": 0.9177135229110718,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 842824,
+   "label": "dragon",
+   "prob": 0.9991614703459344,
+   "stability_mean": 0.9803195769588152,
+   "stability_min": 0.745587170124054,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 81699,
+   "label": "lightning",
+   "prob": 0.999142905165976,
+   "stability_mean": 0.9977481439709663,
+   "stability_min": 0.9925299286842346,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 162808,
+   "label": "dragon",
+   "prob": 0.9991181527690137,
+   "stability_mean": 0.9739269465208054,
+   "stability_min": 0.6876315474510193,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 395939,
+   "label": "scorpion",
+   "prob": 0.9991125598321933,
+   "stability_mean": 0.9943268075585365,
+   "stability_min": 0.9400031566619873,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 142262,
+   "label": "dragon",
+   "prob": 0.9991095849243374,
+   "stability_mean": 0.9754347652196884,
+   "stability_min": 0.6192037463188171,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 464546,
+   "label": "dragon",
+   "prob": 0.9990914976938342,
+   "stability_mean": 0.9896097928285599,
+   "stability_min": 0.9277156591415405,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 629182,
+   "label": "windmill",
+   "prob": 0.9990788845834093,
+   "stability_mean": 0.970335186769565,
+   "stability_min": 0.38771817088127136,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 39918,
+   "label": "dragon",
+   "prob": 0.999045092653538,
+   "stability_mean": 0.9537461176514626,
+   "stability_min": 0.6560375690460205,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 143619,
+   "label": "dragon",
+   "prob": 0.9990397384897606,
+   "stability_mean": 0.9928125167886416,
+   "stability_min": 0.9734862446784973,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 213105,
+   "label": "kangaroo",
+   "prob": 0.9990360501044858,
+   "stability_mean": 0.9858424464861552,
+   "stability_min": 0.9359616637229919,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 193161,
+   "label": "dragon",
+   "prob": 0.9990358121483648,
+   "stability_mean": 0.9291539564728737,
+   "stability_min": 0.31908708810806274,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 670172,
+   "label": "dragon",
+   "prob": 0.9990171327697217,
+   "stability_mean": 0.9810348252455393,
+   "stability_min": 0.8489274382591248,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 354577,
+   "label": "kangaroo",
+   "prob": 0.9990048784515414,
+   "stability_mean": 0.9921590387821198,
+   "stability_min": 0.9275547862052917,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 884409,
+   "label": "dragon",
+   "prob": 0.998997859105123,
+   "stability_mean": 0.9817168563604355,
+   "stability_min": 0.7803074717521667,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 567843,
+   "label": "dragon",
+   "prob": 0.9989967883439592,
+   "stability_mean": 0.914305035645763,
+   "stability_min": 0.05519130825996399,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 884465,
+   "label": "dragon",
+   "prob": 0.9989953607804913,
+   "stability_mean": 0.9808086380362511,
+   "stability_min": 0.7917394042015076,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 426785,
+   "label": "mermaid",
+   "prob": 0.9989826310750036,
+   "stability_mean": 0.9887841691573461,
+   "stability_min": 0.96952885389328,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 33812,
+   "label": "dragon",
+   "prob": 0.9989744225257299,
+   "stability_mean": 0.8684992653628191,
+   "stability_min": 0.23413267731666565,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 805292,
+   "label": "dragon",
+   "prob": 0.9989740656135878,
+   "stability_mean": 0.9713671455780665,
+   "stability_min": 0.7649878859519958,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 203749,
+   "label": "kangaroo",
+   "prob": 0.9989720432301541,
+   "stability_mean": 0.9471146408468485,
+   "stability_min": 0.11227594316005707,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 125332,
+   "label": "lightning",
+   "prob": 0.9989634778595204,
+   "stability_mean": 0.9982949073115984,
+   "stability_min": 0.9925715327262878,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 607162,
+   "label": "dragon",
+   "prob": 0.9989590762328293,
+   "stability_mean": 0.9135764862100283,
+   "stability_min": 0.09555751085281372,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 157894,
+   "label": "camouflage",
+   "prob": 0.9989490835923324,
+   "stability_mean": 0.9951335688432058,
+   "stability_min": 0.9828560948371887,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 857051,
+   "label": "dragon",
+   "prob": 0.9989474181619676,
+   "stability_mean": 0.9611801244318485,
+   "stability_min": 0.29919835925102234,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 660510,
+   "label": "dragon",
+   "prob": 0.9989380205862018,
+   "stability_mean": 0.9677355190118154,
+   "stability_min": 0.6248408555984497,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 452810,
+   "label": "mermaid",
+   "prob": 0.9989350466632108,
+   "stability_mean": 0.9925143246849378,
+   "stability_min": 0.9408196806907654,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 483067,
+   "label": "mermaid",
+   "prob": 0.998929336774493,
+   "stability_mean": 0.8682909624961516,
+   "stability_min": 0.03214336559176445,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 536715,
+   "label": "mermaid",
+   "prob": 0.9989232702569989,
+   "stability_mean": 0.9762586082021395,
+   "stability_min": 0.8422393798828125,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 309349,
+   "label": "kangaroo",
+   "prob": 0.9989227943985387,
+   "stability_mean": 0.9459267581502596,
+   "stability_min": 0.38153982162475586,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 612161,
+   "label": "lightning",
+   "prob": 0.9989174415879278,
+   "stability_mean": 0.9730094075202942,
+   "stability_min": 0.7496200799942017,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 850746,
+   "label": "lightning",
+   "prob": 0.9989120888060004,
+   "stability_mean": 0.9183220968892177,
+   "stability_min": 0.23603661358356476,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 355933,
+   "label": "dragon",
+   "prob": 0.9989116129528667,
+   "stability_mean": 0.9597331869105498,
+   "stability_min": 0.41663065552711487,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 702353,
+   "label": "dragon",
+   "prob": 0.9989100666643246,
+   "stability_mean": 0.9974801788727442,
+   "stability_min": 0.9825518131256104,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 629655,
+   "label": "mermaid",
+   "prob": 0.9989089961135483,
+   "stability_mean": 0.9619604200124741,
+   "stability_min": 0.4892253279685974,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 769242,
+   "label": "dragon",
+   "prob": 0.9989017402143695,
+   "stability_mean": 0.9892510945598284,
+   "stability_min": 0.9362194538116455,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 879471,
+   "label": "dragon",
+   "prob": 0.9988992423626893,
+   "stability_mean": 0.9402089565992355,
+   "stability_min": 0.7145532369613647,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 549379,
+   "label": "see saw",
+   "prob": 0.9988984097468507,
+   "stability_mean": 0.9886396154761314,
+   "stability_min": 0.9206737279891968,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 493816,
+   "label": "lightning",
+   "prob": 0.9988981718235137,
+   "stability_mean": 0.9764724125464758,
+   "stability_min": 0.8218270540237427,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 487784,
+   "label": "lightning",
+   "prob": 0.9988922244562239,
+   "stability_mean": 0.9885995735724767,
+   "stability_min": 0.878473162651062,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 840460,
+   "label": "lightning",
+   "prob": 0.998889131941559,
+   "stability_mean": 0.9883385946353277,
+   "stability_min": 0.8148998022079468,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 780706,
+   "label": "dragon",
+   "prob": 0.9988802112172073,
+   "stability_mean": 0.8698970228433609,
+   "stability_min": 0.24204003810882568,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 662307,
+   "label": "lightning",
+   "prob": 0.9988780701807952,
+   "stability_mean": 0.9981163044770559,
+   "stability_min": 0.9949219822883606,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 285486,
+   "label": "dragon",
+   "prob": 0.9988760482242693,
+   "stability_mean": 0.9951313411196073,
+   "stability_min": 0.9761819839477539,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 399192,
+   "label": "lightning",
+   "prob": 0.9988735504368346,
+   "stability_mean": 0.9959400966763496,
+   "stability_min": 0.9794942140579224,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 603559,
+   "label": "dragon",
+   "prob": 0.9988729557596852,
+   "stability_mean": 0.9440176213781039,
+   "stability_min": 0.4308701753616333,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 216183,
+   "label": "dragon",
+   "prob": 0.9988727178424109,
+   "stability_mean": 0.9880157659451166,
+   "stability_min": 0.9338222146034241,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 723533,
+   "label": "kangaroo",
+   "prob": 0.9988702200633041,
+   "stability_mean": 0.9891793703039488,
+   "stability_min": 0.9338799118995667,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 286291,
+   "label": "dragon",
+   "prob": 0.9988628458371822,
+   "stability_mean": 0.9610086108247439,
+   "stability_min": 0.5602741837501526,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 478708,
+   "label": "lightning",
+   "prob": 0.9988523793809025,
+   "stability_mean": 0.9734087164203326,
+   "stability_min": 0.8511518836021423,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 370866,
+   "label": "dragon",
+   "prob": 0.9988300199352774,
+   "stability_mean": 0.5745807593023832,
+   "stability_min": 0.0005883685662411153,
+   "frac_still_>=0.5": 0.6666666666666666
+  },
+  {
+   "index": 637293,
+   "label": "lightning",
+   "prob": 0.9988295442375181,
+   "stability_mean": 0.9732667207717896,
+   "stability_min": 0.7045449018478394,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 413930,
+   "label": "dragon",
+   "prob": 0.9988188406908548,
+   "stability_mean": 0.9923623676101366,
+   "stability_min": 0.928275465965271,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 119309,
+   "label": "windmill",
+   "prob": 0.9988153917804857,
+   "stability_mean": 0.9895499249299368,
+   "stability_min": 0.8553113341331482,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 108785,
+   "label": "windmill",
+   "prob": 0.998792082616694,
+   "stability_mean": 0.8975125762323538,
+   "stability_min": 0.3040054142475128,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 765320,
+   "label": "kangaroo",
+   "prob": 0.9987919636676812,
+   "stability_mean": 0.8669000851611296,
+   "stability_min": 0.30289411544799805,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 205675,
+   "label": "dragon",
+   "prob": 0.9987917257696981,
+   "stability_mean": 0.9196442024161419,
+   "stability_min": 0.1684182733297348,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 801285,
+   "label": "lightning",
+   "prob": 0.9987773365353265,
+   "stability_mean": 0.9693101793527603,
+   "stability_min": 0.8510399460792542,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 55923,
+   "label": "dragon",
+   "prob": 0.9987772175880698,
+   "stability_mean": 0.9510729437073072,
+   "stability_min": 0.3497852683067322,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 861458,
+   "label": "windmill",
+   "prob": 0.9987671096810107,
+   "stability_mean": 0.9713223725557327,
+   "stability_min": 0.5510804653167725,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 906877,
+   "label": "dragon",
+   "prob": 0.9987566452743252,
+   "stability_mean": 0.983829972644647,
+   "stability_min": 0.875287652015686,
+   "frac_still_>=0.5": 1.0
+  }
+ ],
+ "top100_concrete": [
+  {
+   "index": 71577,
+   "label": "mermaid",
+   "prob": 0.9998765144262002,
+   "stability_mean": 0.9943958967924118,
+   "stability_min": 0.9524503350257874,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 533121,
+   "label": "dragon",
+   "prob": 0.9998610212892914,
+   "stability_mean": 0.9934853861729304,
+   "stability_min": 0.885921835899353,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 509866,
+   "label": "dragon",
+   "prob": 0.9998328965092323,
+   "stability_mean": 0.9875648096203804,
+   "stability_min": 0.9446249008178711,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 415774,
+   "label": "dragon",
+   "prob": 0.9998220521977731,
+   "stability_mean": 0.9703946337103844,
+   "stability_min": 0.6085317730903625,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 554031,
+   "label": "dragon",
+   "prob": 0.9997512720879966,
+   "stability_mean": 0.9911076128482819,
+   "stability_min": 0.9384242296218872,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 637127,
+   "label": "dragon",
+   "prob": 0.9997044483307657,
+   "stability_mean": 0.9985009108980497,
+   "stability_min": 0.992291271686554,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 864105,
+   "label": "dragon",
+   "prob": 0.9996808594195826,
+   "stability_mean": 0.9881234914064407,
+   "stability_min": 0.7843573689460754,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 207832,
+   "label": "dragon",
+   "prob": 0.9996729966795573,
+   "stability_mean": 0.9377712172766527,
+   "stability_min": 0.30487850308418274,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 384001,
+   "label": "dragon",
+   "prob": 0.9995809166330907,
+   "stability_mean": 0.9797076260050138,
+   "stability_min": 0.6482895016670227,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 216970,
+   "label": "dragon",
+   "prob": 0.9995747229853186,
+   "stability_mean": 0.918791743616263,
+   "stability_min": 0.3245902359485626,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 199073,
+   "label": "dragon",
+   "prob": 0.9995622168223439,
+   "stability_mean": 0.995263934135437,
+   "stability_min": 0.9558992981910706,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 67439,
+   "label": "dragon",
+   "prob": 0.999551616580163,
+   "stability_mean": 0.9938581610719363,
+   "stability_min": 0.9505214095115662,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 816460,
+   "label": "dragon",
+   "prob": 0.9995470907049169,
+   "stability_mean": 0.9750916088620821,
+   "stability_min": 0.7056700587272644,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 400629,
+   "label": "dragon",
+   "prob": 0.9995291067365475,
+   "stability_mean": 0.9699144388238589,
+   "stability_min": 0.7734505534172058,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 240391,
+   "label": "dragon",
+   "prob": 0.9995194599738089,
+   "stability_mean": 0.9457829222083092,
+   "stability_min": 0.39196985960006714,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 687931,
+   "label": "dragon",
+   "prob": 0.9994765876980807,
+   "stability_mean": 0.9849274953206381,
+   "stability_min": 0.9189535975456238,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 582462,
+   "label": "windmill",
+   "prob": 0.9994718243352931,
+   "stability_mean": 0.8941345550119877,
+   "stability_min": 0.1543351709842682,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 595646,
+   "label": "dragon",
+   "prob": 0.9994613450985165,
+   "stability_mean": 0.9100818062822024,
+   "stability_min": 0.3848099112510681,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 267688,
+   "label": "dragon",
+   "prob": 0.9994269319037692,
+   "stability_mean": 0.9962774366140366,
+   "stability_min": 0.9875674247741699,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 865614,
+   "label": "dragon",
+   "prob": 0.9994256221101737,
+   "stability_mean": 0.9946152766545614,
+   "stability_min": 0.9785081148147583,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 552662,
+   "label": "dragon",
+   "prob": 0.9994031179544193,
+   "stability_mean": 0.9598948756853739,
+   "stability_min": 0.7177334427833557,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 702963,
+   "label": "dragon",
+   "prob": 0.9993795432503217,
+   "stability_mean": 0.9166602647552887,
+   "stability_min": 0.029595449566841125,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 345156,
+   "label": "dragon",
+   "prob": 0.9993451356642925,
+   "stability_mean": 0.9934096957246462,
+   "stability_min": 0.9223844408988953,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 84676,
+   "label": "dragon",
+   "prob": 0.9993351353228712,
+   "stability_mean": 0.9961141670743624,
+   "stability_min": 0.9851127862930298,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 527054,
+   "label": "dragon",
+   "prob": 0.9993183494141861,
+   "stability_mean": 0.9924068103233973,
+   "stability_min": 0.9433665871620178,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 527422,
+   "label": "mermaid",
+   "prob": 0.9993154922650828,
+   "stability_mean": 0.9900409008065859,
+   "stability_min": 0.8964155316352844,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 365613,
+   "label": "dragon",
+   "prob": 0.9993039449730403,
+   "stability_mean": 0.9685619026422501,
+   "stability_min": 0.689521849155426,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 254842,
+   "label": "dragon",
+   "prob": 0.9992940644597712,
+   "stability_mean": 0.911464337259531,
+   "stability_min": 0.2777462303638458,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 261121,
+   "label": "dragon",
+   "prob": 0.9992923978725956,
+   "stability_mean": 0.9790476908286413,
+   "stability_min": 0.9001776576042175,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 826885,
+   "label": "dragon",
+   "prob": 0.9992748992240552,
+   "stability_mean": 0.9685032169024149,
+   "stability_min": 0.7934842109680176,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 60695,
+   "label": "dragon",
+   "prob": 0.9992540682398047,
+   "stability_mean": 0.9560298472642899,
+   "stability_min": 0.20174109935760498,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 385346,
+   "label": "dragon",
+   "prob": 0.9992396656558393,
+   "stability_mean": 0.8994583757594228,
+   "stability_min": 0.10657670348882675,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 334319,
+   "label": "lightning",
+   "prob": 0.9992339523391977,
+   "stability_mean": 0.9731372967362404,
+   "stability_min": 0.8677983283996582,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 242782,
+   "label": "dragon",
+   "prob": 0.9992239542154635,
+   "stability_mean": 0.9881104628245035,
+   "stability_min": 0.8416933417320251,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 295097,
+   "label": "dragon",
+   "prob": 0.9992234780974412,
+   "stability_mean": 0.9941849658886591,
+   "stability_min": 0.8887065052986145,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 813713,
+   "label": "lightning",
+   "prob": 0.9992105046375124,
+   "stability_mean": 0.9981678252418836,
+   "stability_min": 0.9886974096298218,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 216435,
+   "label": "dragon",
+   "prob": 0.9991949131179202,
+   "stability_mean": 0.7652251225275298,
+   "stability_min": 0.04031059518456459,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 720204,
+   "label": "dragon",
+   "prob": 0.9991818213823842,
+   "stability_mean": 0.9916178161899248,
+   "stability_min": 0.9438591003417969,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 582946,
+   "label": "dragon",
+   "prob": 0.9991701580948668,
+   "stability_mean": 0.9389922345678011,
+   "stability_min": 0.3261295557022095,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 744548,
+   "label": "dragon",
+   "prob": 0.9991687299346984,
+   "stability_mean": 0.9906624803940455,
+   "stability_min": 0.9177135229110718,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 842824,
+   "label": "dragon",
+   "prob": 0.9991614703459344,
+   "stability_mean": 0.9803195769588152,
+   "stability_min": 0.745587170124054,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 81699,
+   "label": "lightning",
+   "prob": 0.999142905165976,
+   "stability_mean": 0.9977481439709663,
+   "stability_min": 0.9925299286842346,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 162808,
+   "label": "dragon",
+   "prob": 0.9991181527690137,
+   "stability_mean": 0.9739269465208054,
+   "stability_min": 0.6876315474510193,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 395939,
+   "label": "scorpion",
+   "prob": 0.9991125598321933,
+   "stability_mean": 0.9943268075585365,
+   "stability_min": 0.9400031566619873,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 142262,
+   "label": "dragon",
+   "prob": 0.9991095849243374,
+   "stability_mean": 0.9754347652196884,
+   "stability_min": 0.6192037463188171,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 464546,
+   "label": "dragon",
+   "prob": 0.9990914976938342,
+   "stability_mean": 0.9896097928285599,
+   "stability_min": 0.9277156591415405,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 629182,
+   "label": "windmill",
+   "prob": 0.9990788845834093,
+   "stability_mean": 0.970335186769565,
+   "stability_min": 0.38771817088127136,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 39918,
+   "label": "dragon",
+   "prob": 0.999045092653538,
+   "stability_mean": 0.9537461176514626,
+   "stability_min": 0.6560375690460205,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 143619,
+   "label": "dragon",
+   "prob": 0.9990397384897606,
+   "stability_mean": 0.9928125167886416,
+   "stability_min": 0.9734862446784973,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 213105,
+   "label": "kangaroo",
+   "prob": 0.9990360501044858,
+   "stability_mean": 0.9858424464861552,
+   "stability_min": 0.9359616637229919,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 193161,
+   "label": "dragon",
+   "prob": 0.9990358121483648,
+   "stability_mean": 0.9291539564728737,
+   "stability_min": 0.31908708810806274,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 670172,
+   "label": "dragon",
+   "prob": 0.9990171327697217,
+   "stability_mean": 0.9810348252455393,
+   "stability_min": 0.8489274382591248,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 354577,
+   "label": "kangaroo",
+   "prob": 0.9990048784515414,
+   "stability_mean": 0.9921590387821198,
+   "stability_min": 0.9275547862052917,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 884409,
+   "label": "dragon",
+   "prob": 0.998997859105123,
+   "stability_mean": 0.9817168563604355,
+   "stability_min": 0.7803074717521667,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 567843,
+   "label": "dragon",
+   "prob": 0.9989967883439592,
+   "stability_mean": 0.914305035645763,
+   "stability_min": 0.05519130825996399,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 884465,
+   "label": "dragon",
+   "prob": 0.9989953607804913,
+   "stability_mean": 0.9808086380362511,
+   "stability_min": 0.7917394042015076,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 426785,
+   "label": "mermaid",
+   "prob": 0.9989826310750036,
+   "stability_mean": 0.9887841691573461,
+   "stability_min": 0.96952885389328,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 33812,
+   "label": "dragon",
+   "prob": 0.9989744225257299,
+   "stability_mean": 0.8684992653628191,
+   "stability_min": 0.23413267731666565,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 805292,
+   "label": "dragon",
+   "prob": 0.9989740656135878,
+   "stability_mean": 0.9713671455780665,
+   "stability_min": 0.7649878859519958,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 203749,
+   "label": "kangaroo",
+   "prob": 0.9989720432301541,
+   "stability_mean": 0.9471146408468485,
+   "stability_min": 0.11227594316005707,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 125332,
+   "label": "lightning",
+   "prob": 0.9989634778595204,
+   "stability_mean": 0.9982949073115984,
+   "stability_min": 0.9925715327262878,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 607162,
+   "label": "dragon",
+   "prob": 0.9989590762328293,
+   "stability_mean": 0.9135764862100283,
+   "stability_min": 0.09555751085281372,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 157894,
+   "label": "camouflage",
+   "prob": 0.9989490835923324,
+   "stability_mean": 0.9951335688432058,
+   "stability_min": 0.9828560948371887,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 857051,
+   "label": "dragon",
+   "prob": 0.9989474181619676,
+   "stability_mean": 0.9611801244318485,
+   "stability_min": 0.29919835925102234,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 660510,
+   "label": "dragon",
+   "prob": 0.9989380205862018,
+   "stability_mean": 0.9677355190118154,
+   "stability_min": 0.6248408555984497,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 452810,
+   "label": "mermaid",
+   "prob": 0.9989350466632108,
+   "stability_mean": 0.9925143246849378,
+   "stability_min": 0.9408196806907654,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 483067,
+   "label": "mermaid",
+   "prob": 0.998929336774493,
+   "stability_mean": 0.8682909624961516,
+   "stability_min": 0.03214336559176445,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 536715,
+   "label": "mermaid",
+   "prob": 0.9989232702569989,
+   "stability_mean": 0.9762586082021395,
+   "stability_min": 0.8422393798828125,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 309349,
+   "label": "kangaroo",
+   "prob": 0.9989227943985387,
+   "stability_mean": 0.9459267581502596,
+   "stability_min": 0.38153982162475586,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 612161,
+   "label": "lightning",
+   "prob": 0.9989174415879278,
+   "stability_mean": 0.9730094075202942,
+   "stability_min": 0.7496200799942017,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 850746,
+   "label": "lightning",
+   "prob": 0.9989120888060004,
+   "stability_mean": 0.9183220968892177,
+   "stability_min": 0.23603661358356476,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 355933,
+   "label": "dragon",
+   "prob": 0.9989116129528667,
+   "stability_mean": 0.9597331869105498,
+   "stability_min": 0.41663065552711487,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 702353,
+   "label": "dragon",
+   "prob": 0.9989100666643246,
+   "stability_mean": 0.9974801788727442,
+   "stability_min": 0.9825518131256104,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 629655,
+   "label": "mermaid",
+   "prob": 0.9989089961135483,
+   "stability_mean": 0.9619604200124741,
+   "stability_min": 0.4892253279685974,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 769242,
+   "label": "dragon",
+   "prob": 0.9989017402143695,
+   "stability_mean": 0.9892510945598284,
+   "stability_min": 0.9362194538116455,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 879471,
+   "label": "dragon",
+   "prob": 0.9988992423626893,
+   "stability_mean": 0.9402089565992355,
+   "stability_min": 0.7145532369613647,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 549379,
+   "label": "see saw",
+   "prob": 0.9988984097468507,
+   "stability_mean": 0.9886396154761314,
+   "stability_min": 0.9206737279891968,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 493816,
+   "label": "lightning",
+   "prob": 0.9988981718235137,
+   "stability_mean": 0.9764724125464758,
+   "stability_min": 0.8218270540237427,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 487784,
+   "label": "lightning",
+   "prob": 0.9988922244562239,
+   "stability_mean": 0.9885995735724767,
+   "stability_min": 0.878473162651062,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 840460,
+   "label": "lightning",
+   "prob": 0.998889131941559,
+   "stability_mean": 0.9883385946353277,
+   "stability_min": 0.8148998022079468,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 780706,
+   "label": "dragon",
+   "prob": 0.9988802112172073,
+   "stability_mean": 0.8698970228433609,
+   "stability_min": 0.24204003810882568,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 662307,
+   "label": "lightning",
+   "prob": 0.9988780701807952,
+   "stability_mean": 0.9981163044770559,
+   "stability_min": 0.9949219822883606,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 285486,
+   "label": "dragon",
+   "prob": 0.9988760482242693,
+   "stability_mean": 0.9951313411196073,
+   "stability_min": 0.9761819839477539,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 399192,
+   "label": "lightning",
+   "prob": 0.9988735504368346,
+   "stability_mean": 0.9959400966763496,
+   "stability_min": 0.9794942140579224,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 603559,
+   "label": "dragon",
+   "prob": 0.9988729557596852,
+   "stability_mean": 0.9440176213781039,
+   "stability_min": 0.4308701753616333,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 216183,
+   "label": "dragon",
+   "prob": 0.9988727178424109,
+   "stability_mean": 0.9880157659451166,
+   "stability_min": 0.9338222146034241,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 723533,
+   "label": "kangaroo",
+   "prob": 0.9988702200633041,
+   "stability_mean": 0.9891793703039488,
+   "stability_min": 0.9338799118995667,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 286291,
+   "label": "dragon",
+   "prob": 0.9988628458371822,
+   "stability_mean": 0.9610086108247439,
+   "stability_min": 0.5602741837501526,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 478708,
+   "label": "lightning",
+   "prob": 0.9988523793809025,
+   "stability_mean": 0.9734087164203326,
+   "stability_min": 0.8511518836021423,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 370866,
+   "label": "dragon",
+   "prob": 0.9988300199352774,
+   "stability_mean": 0.5745807593023832,
+   "stability_min": 0.0005883685662411153,
+   "frac_still_>=0.5": 0.6666666666666666
+  },
+  {
+   "index": 637293,
+   "label": "lightning",
+   "prob": 0.9988295442375181,
+   "stability_mean": 0.9732667207717896,
+   "stability_min": 0.7045449018478394,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 413930,
+   "label": "dragon",
+   "prob": 0.9988188406908548,
+   "stability_mean": 0.9923623676101366,
+   "stability_min": 0.928275465965271,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 119309,
+   "label": "windmill",
+   "prob": 0.9988153917804857,
+   "stability_mean": 0.9895499249299368,
+   "stability_min": 0.8553113341331482,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 108785,
+   "label": "windmill",
+   "prob": 0.998792082616694,
+   "stability_mean": 0.8975125762323538,
+   "stability_min": 0.3040054142475128,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 765320,
+   "label": "kangaroo",
+   "prob": 0.9987919636676812,
+   "stability_mean": 0.8669000851611296,
+   "stability_min": 0.30289411544799805,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 205675,
+   "label": "dragon",
+   "prob": 0.9987917257696981,
+   "stability_mean": 0.9196442024161419,
+   "stability_min": 0.1684182733297348,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 801285,
+   "label": "lightning",
+   "prob": 0.9987773365353265,
+   "stability_mean": 0.9693101793527603,
+   "stability_min": 0.8510399460792542,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 55923,
+   "label": "dragon",
+   "prob": 0.9987772175880698,
+   "stability_mean": 0.9510729437073072,
+   "stability_min": 0.3497852683067322,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 861458,
+   "label": "windmill",
+   "prob": 0.9987671096810107,
+   "stability_mean": 0.9713223725557327,
+   "stability_min": 0.5510804653167725,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 906877,
+   "label": "dragon",
+   "prob": 0.9987566452743252,
+   "stability_mean": 0.983829972644647,
+   "stability_min": 0.875287652015686,
+   "frac_still_>=0.5": 1.0
+  }
+ ],
+ "top100_concrete_by_real_pctl": [
+  {
+   "index": 71577,
+   "label": "mermaid",
+   "prob": 0.9998765144262002,
+   "stability_mean": 0.9943958967924118,
+   "stability_min": 0.9524503350257874,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 582462,
+   "label": "windmill",
+   "prob": 0.9994718243352931,
+   "stability_mean": 0.8941345550119877,
+   "stability_min": 0.1543351709842682,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 807866,
+   "label": "campfire",
+   "prob": 0.9986843513116606,
+   "stability_mean": 0.9947485973437628,
+   "stability_min": 0.985528290271759,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 317717,
+   "label": "campfire",
+   "prob": 0.9985724829188791,
+   "stability_mean": 0.9133122751566892,
+   "stability_min": 0.010327254422008991,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 618397,
+   "label": "star",
+   "prob": 0.9981935528874009,
+   "stability_mean": 0.9902283996343613,
+   "stability_min": 0.9734092354774475,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 290476,
+   "label": "floor lamp",
+   "prob": 0.997886722458165,
+   "stability_mean": 0.9964904735485712,
+   "stability_min": 0.9822172522544861,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 533121,
+   "label": "dragon",
+   "prob": 0.9998610212892914,
+   "stability_mean": 0.9934853861729304,
+   "stability_min": 0.885921835899353,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 629182,
+   "label": "windmill",
+   "prob": 0.9990788845834093,
+   "stability_mean": 0.970335186769565,
+   "stability_min": 0.38771817088127136,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 973205,
+   "label": "campfire",
+   "prob": 0.998548590752087,
+   "stability_mean": 0.9856378237406412,
+   "stability_min": 0.8749613761901855,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 794032,
+   "label": "campfire",
+   "prob": 0.9984555293028293,
+   "stability_mean": 0.9707003359993299,
+   "stability_min": 0.8179628849029541,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 509866,
+   "label": "dragon",
+   "prob": 0.9998328965092323,
+   "stability_mean": 0.9875648096203804,
+   "stability_min": 0.9446249008178711,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 415774,
+   "label": "dragon",
+   "prob": 0.9998220521977731,
+   "stability_mean": 0.9703946337103844,
+   "stability_min": 0.6085317730903625,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 334319,
+   "label": "lightning",
+   "prob": 0.9992339523391977,
+   "stability_mean": 0.9731372967362404,
+   "stability_min": 0.8677983283996582,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 813713,
+   "label": "lightning",
+   "prob": 0.9992105046375124,
+   "stability_mean": 0.9981678252418836,
+   "stability_min": 0.9886974096298218,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 395939,
+   "label": "scorpion",
+   "prob": 0.9991125598321933,
+   "stability_mean": 0.9943268075585365,
+   "stability_min": 0.9400031566619873,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 123954,
+   "label": "campfire",
+   "prob": 0.998357613697448,
+   "stability_mean": 0.9911715512474378,
+   "stability_min": 0.8385671377182007,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 731111,
+   "label": "campfire",
+   "prob": 0.9982056684966986,
+   "stability_mean": 0.9677132790287336,
+   "stability_min": 0.4623613953590393,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 504407,
+   "label": "campfire",
+   "prob": 0.9981070892876551,
+   "stability_mean": 0.9963203022877375,
+   "stability_min": 0.9811071157455444,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 171136,
+   "label": "grapes",
+   "prob": 0.9968199849984706,
+   "stability_mean": 0.9381888111432394,
+   "stability_min": 0.4363154172897339,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 113124,
+   "label": "anvil",
+   "prob": 0.998557149077951,
+   "stability_mean": 0.9958567544817924,
+   "stability_min": 0.9791446328163147,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 542349,
+   "label": "stairs",
+   "prob": 0.9982695772250464,
+   "stability_mean": 0.8638255869348844,
+   "stability_min": 0.2420719563961029,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 554031,
+   "label": "dragon",
+   "prob": 0.9997512720879966,
+   "stability_mean": 0.9911076128482819,
+   "stability_min": 0.9384242296218872,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 81699,
+   "label": "lightning",
+   "prob": 0.999142905165976,
+   "stability_mean": 0.9977481439709663,
+   "stability_min": 0.9925299286842346,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 505839,
+   "label": "campfire",
+   "prob": 0.9978487379097826,
+   "stability_mean": 0.986435222129027,
+   "stability_min": 0.934246301651001,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 119309,
+   "label": "windmill",
+   "prob": 0.9988153917804857,
+   "stability_mean": 0.9895499249299368,
+   "stability_min": 0.8553113341331482,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 108785,
+   "label": "windmill",
+   "prob": 0.998792082616694,
+   "stability_mean": 0.8975125762323538,
+   "stability_min": 0.3040054142475128,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 151133,
+   "label": "campfire",
+   "prob": 0.997705728511612,
+   "stability_mean": 0.9864868670701981,
+   "stability_min": 0.9167537689208984,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 443969,
+   "label": "campfire",
+   "prob": 0.9976254003750887,
+   "stability_mean": 0.9429835801323255,
+   "stability_min": 0.6176607608795166,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 773627,
+   "label": "campfire",
+   "prob": 0.9975657260535923,
+   "stability_mean": 0.9890029206871986,
+   "stability_min": 0.9581385254859924,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 433964,
+   "label": "campfire",
+   "prob": 0.9975467456306991,
+   "stability_mean": 0.8844296907385191,
+   "stability_min": 0.45264554023742676,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 861458,
+   "label": "windmill",
+   "prob": 0.9987671096810107,
+   "stability_mean": 0.9713223725557327,
+   "stability_min": 0.5510804653167725,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 803339,
+   "label": "campfire",
+   "prob": 0.9975174460667505,
+   "stability_mean": 0.9963314235210419,
+   "stability_min": 0.9916547536849976,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 356489,
+   "label": "campfire",
+   "prob": 0.9974314554504303,
+   "stability_mean": 0.9511390017966429,
+   "stability_min": 0.2350044548511505,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 553070,
+   "label": "campfire",
+   "prob": 0.9973818840776077,
+   "stability_mean": 0.9676121373971304,
+   "stability_min": 0.7957406640052795,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 277184,
+   "label": "campfire",
+   "prob": 0.9973816467477065,
+   "stability_mean": 0.9304673053945104,
+   "stability_min": 0.06224150210618973,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 527422,
+   "label": "mermaid",
+   "prob": 0.9993154922650828,
+   "stability_mean": 0.9900409008065859,
+   "stability_min": 0.8964155316352844,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 721709,
+   "label": "stairs",
+   "prob": 0.9975367812855048,
+   "stability_mean": 0.8792658541351557,
+   "stability_min": 0.21963976323604584,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 272890,
+   "label": "campfire",
+   "prob": 0.9973621991243206,
+   "stability_mean": 0.9559985225399336,
+   "stability_min": 0.6688951253890991,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 125332,
+   "label": "lightning",
+   "prob": 0.9989634778595204,
+   "stability_mean": 0.9982949073115984,
+   "stability_min": 0.9925715327262878,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 612161,
+   "label": "lightning",
+   "prob": 0.9989174415879278,
+   "stability_mean": 0.9730094075202942,
+   "stability_min": 0.7496200799942017,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 850746,
+   "label": "lightning",
+   "prob": 0.9989120888060004,
+   "stability_mean": 0.9183220968892177,
+   "stability_min": 0.23603661358356476,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 398760,
+   "label": "stairs",
+   "prob": 0.9974411804705229,
+   "stability_mean": 0.8702651827285687,
+   "stability_min": 0.1519109308719635,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 493816,
+   "label": "lightning",
+   "prob": 0.9988981718235137,
+   "stability_mean": 0.9764724125464758,
+   "stability_min": 0.8218270540237427,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 487784,
+   "label": "lightning",
+   "prob": 0.9988922244562239,
+   "stability_mean": 0.9885995735724767,
+   "stability_min": 0.878473162651062,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 840460,
+   "label": "lightning",
+   "prob": 0.998889131941559,
+   "stability_mean": 0.9883385946353277,
+   "stability_min": 0.8148998022079468,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 662307,
+   "label": "lightning",
+   "prob": 0.9988780701807952,
+   "stability_mean": 0.9981163044770559,
+   "stability_min": 0.9949219822883606,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 399192,
+   "label": "lightning",
+   "prob": 0.9988735504368346,
+   "stability_mean": 0.9959400966763496,
+   "stability_min": 0.9794942140579224,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 478708,
+   "label": "lightning",
+   "prob": 0.9988523793809025,
+   "stability_mean": 0.9734087164203326,
+   "stability_min": 0.8511518836021423,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 63426,
+   "label": "windmill",
+   "prob": 0.9986085016198162,
+   "stability_mean": 0.9687918225924174,
+   "stability_min": 0.758579432964325,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 914501,
+   "label": "campfire",
+   "prob": 0.9972741010107519,
+   "stability_mean": 0.9605396936337153,
+   "stability_min": 0.6758286356925964,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 573657,
+   "label": "campfire",
+   "prob": 0.9972442248027069,
+   "stability_mean": 0.9257520058502754,
+   "stability_min": 0.18643514811992645,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 635837,
+   "label": "stairs",
+   "prob": 0.9971495096498155,
+   "stability_mean": 0.8912203288249051,
+   "stability_min": 0.01114374678581953,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 908508,
+   "label": "grapes",
+   "prob": 0.9947294306887914,
+   "stability_mean": 0.9646461655696233,
+   "stability_min": 0.8374980092048645,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 549379,
+   "label": "see saw",
+   "prob": 0.9988984097468507,
+   "stability_mean": 0.9886396154761314,
+   "stability_min": 0.9206737279891968,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 637293,
+   "label": "lightning",
+   "prob": 0.9988295442375181,
+   "stability_mean": 0.9732667207717896,
+   "stability_min": 0.7045449018478394,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 394938,
+   "label": "windmill",
+   "prob": 0.9985632111632573,
+   "stability_mean": 0.9565043499072393,
+   "stability_min": 0.5918352603912354,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 475801,
+   "label": "windmill",
+   "prob": 0.9985323067466407,
+   "stability_mean": 0.9967395613590876,
+   "stability_min": 0.9801895022392273,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 864072,
+   "label": "shark",
+   "prob": 0.9971359973920036,
+   "stability_mean": 0.8925424752136072,
+   "stability_min": 0.28264153003692627,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 404014,
+   "label": "shark",
+   "prob": 0.9968753052418574,
+   "stability_mean": 0.939148787719508,
+   "stability_min": 0.11147073656320572,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 637127,
+   "label": "dragon",
+   "prob": 0.9997044483307657,
+   "stability_mean": 0.9985009108980497,
+   "stability_min": 0.992291271686554,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 864105,
+   "label": "dragon",
+   "prob": 0.9996808594195826,
+   "stability_mean": 0.9881234914064407,
+   "stability_min": 0.7843573689460754,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 207832,
+   "label": "dragon",
+   "prob": 0.9996729966795573,
+   "stability_mean": 0.9377712172766527,
+   "stability_min": 0.30487850308418274,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 801285,
+   "label": "lightning",
+   "prob": 0.9987773365353265,
+   "stability_mean": 0.9693101793527603,
+   "stability_min": 0.8510399460792542,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 454866,
+   "label": "windmill",
+   "prob": 0.9985091296140034,
+   "stability_mean": 0.9438365337749323,
+   "stability_min": 0.4878677427768707,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 69522,
+   "label": "grapes",
+   "prob": 0.9945320115459428,
+   "stability_mean": 0.9639654333392779,
+   "stability_min": 0.7602578997612,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 815049,
+   "label": "lightning",
+   "prob": 0.9986989758033407,
+   "stability_mean": 0.9951087410251299,
+   "stability_min": 0.9457415342330933,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 714371,
+   "label": "stairs",
+   "prob": 0.9969428351462698,
+   "stability_mean": 0.9634372107684612,
+   "stability_min": 0.496455579996109,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 37173,
+   "label": "stairs",
+   "prob": 0.996907647479298,
+   "stability_mean": 0.9128524698317051,
+   "stability_min": 0.2236625850200653,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 616409,
+   "label": "lightning",
+   "prob": 0.998671629638337,
+   "stability_mean": 0.930455495758603,
+   "stability_min": 0.01715540513396263,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 373812,
+   "label": "lightning",
+   "prob": 0.9986647338924811,
+   "stability_mean": 0.9474723401168982,
+   "stability_min": 0.49142155051231384,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 818315,
+   "label": "lightning",
+   "prob": 0.9986514182725705,
+   "stability_mean": 0.9958370501796404,
+   "stability_min": 0.9803457856178284,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 678282,
+   "label": "lightning",
+   "prob": 0.9986279979586025,
+   "stability_mean": 0.9943985491991043,
+   "stability_min": 0.9815672039985657,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 264129,
+   "label": "campfire",
+   "prob": 0.997042251032027,
+   "stability_mean": 0.9893152887622515,
+   "stability_min": 0.8701046109199524,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 652279,
+   "label": "envelope",
+   "prob": 0.9876171812609329,
+   "stability_mean": 0.9216562608877817,
+   "stability_min": 0.6937744617462158,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 878932,
+   "label": "windmill",
+   "prob": 0.9983702085201944,
+   "stability_mean": 0.9957971572875977,
+   "stability_min": 0.9925276041030884,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 873172,
+   "label": "windmill",
+   "prob": 0.9983601089162606,
+   "stability_mean": 0.994803306957086,
+   "stability_min": 0.9680488705635071,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 898279,
+   "label": "windmill",
+   "prob": 0.9983548809233865,
+   "stability_mean": 0.743583453198274,
+   "stability_min": 0.12556655704975128,
+   "frac_still_>=0.5": 0.7916666666666666
+  },
+  {
+   "index": 141980,
+   "label": "windmill",
+   "prob": 0.998345137929375,
+   "stability_mean": 0.7661337877313296,
+   "stability_min": 0.2008117288351059,
+   "frac_still_>=0.5": 0.75
+  },
+  {
+   "index": 126681,
+   "label": "windmill",
+   "prob": 0.9983425239687141,
+   "stability_mean": 0.8690204359591007,
+   "stability_min": 0.048762768507003784,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 904255,
+   "label": "windmill",
+   "prob": 0.9982456996269725,
+   "stability_mean": 0.8268474144861102,
+   "stability_min": 0.03823011368513107,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 656106,
+   "label": "lightning",
+   "prob": 0.9985888870855848,
+   "stability_mean": 0.9886343876520792,
+   "stability_min": 0.8867517113685608,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 604382,
+   "label": "windmill",
+   "prob": 0.9982187347174635,
+   "stability_mean": 0.9063225792100033,
+   "stability_min": 0.0936279445886612,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 443651,
+   "label": "lightning",
+   "prob": 0.9985603584399989,
+   "stability_mean": 0.9934851179520289,
+   "stability_min": 0.9531119465827942,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 731438,
+   "label": "lightning",
+   "prob": 0.9985552471568383,
+   "stability_mean": 0.9982990523179373,
+   "stability_min": 0.9931024312973022,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 939345,
+   "label": "feather",
+   "prob": 0.998247125073274,
+   "stability_mean": 0.9611537804206213,
+   "stability_min": 0.7092164158821106,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 573058,
+   "label": "stairs",
+   "prob": 0.9966908887536966,
+   "stability_mean": 0.8529653996229172,
+   "stability_min": 0.0508703738451004,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 439051,
+   "label": "flamingo",
+   "prob": 0.9981284662515838,
+   "stability_mean": 0.9673811420798302,
+   "stability_min": 0.8540202379226685,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 313265,
+   "label": "floor lamp",
+   "prob": 0.9960146864833901,
+   "stability_mean": 0.9369254012902578,
+   "stability_min": 0.5761324763298035,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 867300,
+   "label": "floor lamp",
+   "prob": 0.9959996676475367,
+   "stability_mean": 0.9303838983178139,
+   "stability_min": 0.5638974905014038,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 821470,
+   "label": "lightning",
+   "prob": 0.9985421722301939,
+   "stability_mean": 0.9961361934741338,
+   "stability_min": 0.9842450022697449,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 399087,
+   "label": "lightning",
+   "prob": 0.9985333765449778,
+   "stability_mean": 0.9946416889627775,
+   "stability_min": 0.9668328166007996,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 276671,
+   "label": "lightning",
+   "prob": 0.9985100804720666,
+   "stability_mean": 0.992858404914538,
+   "stability_min": 0.9489732980728149,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 578002,
+   "label": "lightning",
+   "prob": 0.9985037812286311,
+   "stability_mean": 0.9973728085557619,
+   "stability_min": 0.9944716691970825,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 333213,
+   "label": "lightning",
+   "prob": 0.9984952239413672,
+   "stability_mean": 0.992137111723423,
+   "stability_min": 0.9672945141792297,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 389479,
+   "label": "lightning",
+   "prob": 0.9984829824182456,
+   "stability_mean": 0.9853795915842056,
+   "stability_min": 0.9395503401756287,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 622488,
+   "label": "lightning",
+   "prob": 0.9984618280093861,
+   "stability_mean": 0.9437706023454666,
+   "stability_min": 0.5785207152366638,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 250436,
+   "label": "windmill",
+   "prob": 0.9981225281149354,
+   "stability_mean": 0.8761286375423273,
+   "stability_min": 0.13005252182483673,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 680859,
+   "label": "flamingo",
+   "prob": 0.998113977348534,
+   "stability_mean": 0.7019999506883323,
+   "stability_min": 0.05408049002289772,
+   "frac_still_>=0.5": 0.7083333333333334
+  },
+  {
+   "index": 414028,
+   "label": "windmill",
+   "prob": 0.9980636256508522,
+   "stability_mean": 0.9356262808044752,
+   "stability_min": 0.2517903447151184,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 704351,
+   "label": "windmill",
+   "prob": 0.9980519884870634,
+   "stability_mean": 0.982149933775266,
+   "stability_min": 0.8874597549438477,
+   "frac_still_>=0.5": 1.0
+  }
+ ],
+ "best_per_class": [
+  {
+   "index": 71577,
+   "label": "mermaid",
+   "prob": 0.9998765144262002,
+   "stability_mean": 0.9943683942159017,
+   "stability_min": 0.9524044394493103,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 533121,
+   "label": "dragon",
+   "prob": 0.9998610212892914,
+   "stability_mean": 0.993467167019844,
+   "stability_min": 0.8858788013458252,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 582462,
+   "label": "windmill",
+   "prob": 0.9994718243352931,
+   "stability_mean": 0.8942731829981009,
+   "stability_min": 0.15423500537872314,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 334319,
+   "label": "lightning",
+   "prob": 0.9992339523391977,
+   "stability_mean": 0.9730729435880979,
+   "stability_min": 0.8670849204063416,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 395939,
+   "label": "scorpion",
+   "prob": 0.9991125598321933,
+   "stability_mean": 0.9943298970659574,
+   "stability_min": 0.9399357438087463,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 213105,
+   "label": "kangaroo",
+   "prob": 0.9990360501044858,
+   "stability_mean": 0.9858038077751795,
+   "stability_min": 0.9356836676597595,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 157894,
+   "label": "camouflage",
+   "prob": 0.9989490835923324,
+   "stability_mean": 0.9951234062512716,
+   "stability_min": 0.9828422665596008,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 549379,
+   "label": "see saw",
+   "prob": 0.9988984097468507,
+   "stability_mean": 0.9885988235473633,
+   "stability_min": 0.9192055463790894,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 807866,
+   "label": "campfire",
+   "prob": 0.9986843513116606,
+   "stability_mean": 0.9947135100762049,
+   "stability_min": 0.9850018620491028,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 590606,
+   "label": "bridge",
+   "prob": 0.9986174174762626,
+   "stability_mean": 0.9905871326724688,
+   "stability_min": 0.9065638780593872,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 113124,
+   "label": "anvil",
+   "prob": 0.998557149077951,
+   "stability_mean": 0.9958383689324061,
+   "stability_min": 0.9787722826004028,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 690712,
+   "label": "telephone",
+   "prob": 0.998557149077951,
+   "stability_mean": 0.9664620533585548,
+   "stability_min": 0.7061658501625061,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 998165,
+   "label": "drill",
+   "prob": 0.9985484719483187,
+   "stability_mean": 0.9518993012607098,
+   "stability_min": 0.48386362195014954,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 548768,
+   "label": "bulldozer",
+   "prob": 0.9985186381191393,
+   "stability_mean": 0.8046876179675261,
+   "stability_min": 0.11692045629024506,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 736486,
+   "label": "snowflake",
+   "prob": 0.9984051431729409,
+   "stability_mean": 0.9844883953531584,
+   "stability_min": 0.9065889716148376,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 692758,
+   "label": "mosquito",
+   "prob": 0.9983583266164724,
+   "stability_mean": 0.9905445526043574,
+   "stability_min": 0.9510470628738403,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 542349,
+   "label": "stairs",
+   "prob": 0.9982695772250464,
+   "stability_mean": 0.8638313617557287,
+   "stability_min": 0.24227775633335114,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 939345,
+   "label": "feather",
+   "prob": 0.998247125073274,
+   "stability_mean": 0.9612983291347822,
+   "stability_min": 0.7106629014015198,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 618397,
+   "label": "star",
+   "prob": 0.9981935528874009,
+   "stability_mean": 0.9902119040489197,
+   "stability_min": 0.9734370112419128,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 439051,
+   "label": "flamingo",
+   "prob": 0.9981284662515838,
+   "stability_mean": 0.9674348731835684,
+   "stability_min": 0.8540449738502502,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 571274,
+   "label": "nose",
+   "prob": 0.9980744318346425,
+   "stability_mean": 0.9751166924834251,
+   "stability_min": 0.8007217049598694,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 285049,
+   "label": "mailbox",
+   "prob": 0.9980359581986509,
+   "stability_mean": 0.9104789467528462,
+   "stability_min": 0.10495667904615402,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 290476,
+   "label": "floor lamp",
+   "prob": 0.997886722458165,
+   "stability_mean": 0.9965013464291891,
+   "stability_min": 0.9822346568107605,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 240434,
+   "label": "house plant",
+   "prob": 0.997886485008136,
+   "stability_mean": 0.9906748284896215,
+   "stability_min": 0.9298549294471741,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 678300,
+   "label": "bottlecap",
+   "prob": 0.9978613200398022,
+   "stability_mean": 0.7493855003267527,
+   "stability_min": 0.04364538937807083,
+   "frac_still_>=0.5": 0.75
+  },
+  {
+   "index": 300995,
+   "label": "church",
+   "prob": 0.9976878107168252,
+   "stability_mean": 0.9835473373532295,
+   "stability_min": 0.8323807120323181,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 55433,
+   "label": "garden",
+   "prob": 0.9975169715747423,
+   "stability_mean": 0.9265381979445616,
+   "stability_min": 0.42484715580940247,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 39902,
+   "label": "yoga",
+   "prob": 0.9974535150053124,
+   "stability_mean": 0.8685239683836699,
+   "stability_min": 0.07710067927837372,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 938168,
+   "label": "chair",
+   "prob": 0.9973010149766999,
+   "stability_mean": 0.9727413505315781,
+   "stability_min": 0.5231971740722656,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 742159,
+   "label": "castle",
+   "prob": 0.9972499153073158,
+   "stability_mean": 0.8793084172648378,
+   "stability_min": 0.0021226960234344006,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 111133,
+   "label": "bowtie",
+   "prob": 0.9972285760824613,
+   "stability_mean": 0.978488822778066,
+   "stability_min": 0.8431105613708496,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 867328,
+   "label": "chandelier",
+   "prob": 0.997171201245021,
+   "stability_mean": 0.8866107153395811,
+   "stability_min": 0.08463907241821289,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 809165,
+   "label": "diamond",
+   "prob": 0.9971625482316544,
+   "stability_mean": 0.9538539536297321,
+   "stability_min": 0.4177919924259186,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 864072,
+   "label": "shark",
+   "prob": 0.9971359973920036,
+   "stability_mean": 0.8925669677555561,
+   "stability_min": 0.2829841077327728,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 29226,
+   "label": "axe",
+   "prob": 0.9970737743231856,
+   "stability_mean": 0.9840618496139845,
+   "stability_min": 0.7898635268211365,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 222899,
+   "label": "tent",
+   "prob": 0.9969931922796176,
+   "stability_mean": 0.9400855187947551,
+   "stability_min": 0.04394831508398056,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 171136,
+   "label": "grapes",
+   "prob": 0.9968199849984706,
+   "stability_mean": 0.9382725246250629,
+   "stability_min": 0.4364401400089264,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 887400,
+   "label": "rhinoceros",
+   "prob": 0.9967587489416105,
+   "stability_mean": 0.9558042387167612,
+   "stability_min": 0.6327651143074036,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 116336,
+   "label": "aircraft carrier",
+   "prob": 0.9967548403256006,
+   "stability_mean": 0.8697454519569874,
+   "stability_min": 0.06821691989898682,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 533575,
+   "label": "syringe",
+   "prob": 0.9966957439286321,
+   "stability_mean": 0.9814662958184878,
+   "stability_min": 0.9329081177711487,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 217936,
+   "label": "hourglass",
+   "prob": 0.9963951591713623,
+   "stability_mean": 0.9931365499893824,
+   "stability_min": 0.9851933121681213,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 296080,
+   "label": "lobster",
+   "prob": 0.9962011006235206,
+   "stability_mean": 0.8838448201616605,
+   "stability_min": 0.1807023286819458,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 994055,
+   "label": "waterslide",
+   "prob": 0.9960901426085293,
+   "stability_mean": 0.9619292790691057,
+   "stability_min": 0.6206117272377014,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 347260,
+   "label": "The Great Wall of China",
+   "prob": 0.9959352212224268,
+   "stability_mean": 0.9118544682860374,
+   "stability_min": 0.28698426485061646,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 875353,
+   "label": "eraser",
+   "prob": 0.9958596706380092,
+   "stability_mean": 0.8878437876701355,
+   "stability_min": 0.4603275656700134,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 139245,
+   "label": "mountain",
+   "prob": 0.9958219582417821,
+   "stability_mean": 0.861111449955691,
+   "stability_min": 0.0009934144327417016,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 484017,
+   "label": "The Eiffel Tower",
+   "prob": 0.9958036351468034,
+   "stability_mean": 0.8379028249376764,
+   "stability_min": 0.010593289509415627,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 902437,
+   "label": "sword",
+   "prob": 0.995677402108474,
+   "stability_mean": 0.9055695589631796,
+   "stability_min": 0.09540916979312897,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 196778,
+   "label": "zigzag",
+   "prob": 0.995447947620217,
+   "stability_mean": 0.9862986281514168,
+   "stability_min": 0.8922238945960999,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 607033,
+   "label": "underwear",
+   "prob": 0.9954257405182593,
+   "stability_mean": 0.9880330537756284,
+   "stability_min": 0.8990106582641602,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 680013,
+   "label": "angel",
+   "prob": 0.9953410546470932,
+   "stability_mean": 0.7414027309666077,
+   "stability_min": 0.14841113984584808,
+   "frac_still_>=0.5": 0.75
+  },
+  {
+   "index": 848227,
+   "label": "megaphone",
+   "prob": 0.9950031639210764,
+   "stability_mean": 0.7891656352827946,
+   "stability_min": 0.10713900625705719,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 638515,
+   "label": "sailboat",
+   "prob": 0.9949661066581817,
+   "stability_mean": 0.9823378001650175,
+   "stability_min": 0.7781696915626526,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 331549,
+   "label": "shovel",
+   "prob": 0.9949426227765098,
+   "stability_mean": 0.9906934176882108,
+   "stability_min": 0.9218001365661621,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 602697,
+   "label": "giraffe",
+   "prob": 0.9948999063928077,
+   "stability_mean": 0.9618743136525154,
+   "stability_min": 0.7681851387023926,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 798833,
+   "label": "broccoli",
+   "prob": 0.9948280518816767,
+   "stability_mean": 0.9080610672632853,
+   "stability_min": 0.6647304892539978,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 219755,
+   "label": "dolphin",
+   "prob": 0.994801153001792,
+   "stability_mean": 0.8005156268676122,
+   "stability_min": 0.300512433052063,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 109378,
+   "label": "train",
+   "prob": 0.9947521966463126,
+   "stability_mean": 0.6134641667207082,
+   "stability_min": 0.03729470074176788,
+   "frac_still_>=0.5": 0.625
+  },
+  {
+   "index": 414405,
+   "label": "parachute",
+   "prob": 0.994361898001671,
+   "stability_mean": 0.8516339535514513,
+   "stability_min": 0.4181170165538788,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 667318,
+   "label": "swing set",
+   "prob": 0.9940726139963014,
+   "stability_mean": 0.9316900620857874,
+   "stability_min": 0.292971134185791,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 888820,
+   "label": "beard",
+   "prob": 0.993955769804992,
+   "stability_mean": 0.9463368207216263,
+   "stability_min": 0.7939726710319519,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 1342,
+   "label": "toothbrush",
+   "prob": 0.9934558410629116,
+   "stability_mean": 0.9631815478205681,
+   "stability_min": 0.3909965753555298,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 973128,
+   "label": "necklace",
+   "prob": 0.993371255245109,
+   "stability_mean": 0.9060373480121294,
+   "stability_min": 0.5268318057060242,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 349400,
+   "label": "book",
+   "prob": 0.992994145878456,
+   "stability_mean": 0.9619297459721565,
+   "stability_min": 0.6724265813827515,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 919002,
+   "label": "bed",
+   "prob": 0.9927320899742462,
+   "stability_mean": 0.8078908960645398,
+   "stability_min": 0.03620556741952896,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 814688,
+   "label": "sheep",
+   "prob": 0.9925702248949664,
+   "stability_mean": 0.942976675927639,
+   "stability_min": 0.6186908483505249,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 581845,
+   "label": "frog",
+   "prob": 0.9925469718084401,
+   "stability_mean": 0.8691609973708788,
+   "stability_min": 0.10857349634170532,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 344292,
+   "label": "speedboat",
+   "prob": 0.9924787441757342,
+   "stability_mean": 0.9898645157615343,
+   "stability_min": 0.9713607430458069,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 51082,
+   "label": "barn",
+   "prob": 0.9924781572340671,
+   "stability_mean": 0.9742862482865652,
+   "stability_min": 0.8485898971557617,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 646701,
+   "label": "bracelet",
+   "prob": 0.9923164925152176,
+   "stability_mean": 0.9203568771481514,
+   "stability_min": 0.608047366142273,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 534032,
+   "label": "crown",
+   "prob": 0.9922873821516515,
+   "stability_mean": 0.8357196958580365,
+   "stability_min": 0.023961303755640984,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 841068,
+   "label": "bat",
+   "prob": 0.9922072199726181,
+   "stability_mean": 0.6794936150933305,
+   "stability_min": 0.07778889685869217,
+   "frac_still_>=0.5": 0.7083333333333334
+  },
+  {
+   "index": 221318,
+   "label": "microphone",
+   "prob": 0.99218386542911,
+   "stability_mean": 0.8718112794061502,
+   "stability_min": 0.36169198155403137,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 128432,
+   "label": "raccoon",
+   "prob": 0.992064415083172,
+   "stability_mean": 0.7716888732587298,
+   "stability_min": 0.12450819462537766,
+   "frac_still_>=0.5": 0.7916666666666666
+  },
+  {
+   "index": 122060,
+   "label": "nail",
+   "prob": 0.9917690789207267,
+   "stability_mean": 0.9877636308471361,
+   "stability_min": 0.8882839679718018,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 136833,
+   "label": "house",
+   "prob": 0.9917030682803347,
+   "stability_mean": 0.9278308500846227,
+   "stability_min": 0.7722182869911194,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 960361,
+   "label": "knife",
+   "prob": 0.991636481130806,
+   "stability_mean": 0.9478803674379984,
+   "stability_min": 0.7461979985237122,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 110245,
+   "label": "basket",
+   "prob": 0.9915497429696251,
+   "stability_mean": 0.9184164938827356,
+   "stability_min": 0.42873212695121765,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 99437,
+   "label": "lipstick",
+   "prob": 0.9915173958740535,
+   "stability_mean": 0.9034904496123394,
+   "stability_min": 0.15445543825626373,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 900370,
+   "label": "diving board",
+   "prob": 0.9913315588085349,
+   "stability_mean": 0.8893116281057397,
+   "stability_min": 0.09480593353509903,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 548107,
+   "label": "flower",
+   "prob": 0.9913009831044641,
+   "stability_mean": 0.9096692316234112,
+   "stability_min": 0.3571045696735382,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 430856,
+   "label": "zebra",
+   "prob": 0.9912242599473656,
+   "stability_mean": 0.8766535588656552,
+   "stability_min": 0.005685075651854277,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 221344,
+   "label": "leaf",
+   "prob": 0.991117101003819,
+   "stability_mean": 0.939134399096171,
+   "stability_min": 0.6154056787490845,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 913790,
+   "label": "toe",
+   "prob": 0.9910854852087276,
+   "stability_mean": 0.7656012116931379,
+   "stability_min": 0.0531713105738163,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 651553,
+   "label": "rake",
+   "prob": 0.9907749338554638,
+   "stability_mean": 0.9089539820949236,
+   "stability_min": 0.5288782715797424,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 722217,
+   "label": "lighthouse",
+   "prob": 0.9907689656489287,
+   "stability_mean": 0.8194211221610507,
+   "stability_min": 0.09566270560026169,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 821418,
+   "label": "key",
+   "prob": 0.9905603649117702,
+   "stability_mean": 0.9385306065281233,
+   "stability_min": 0.5634725689888,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 22735,
+   "label": "beach",
+   "prob": 0.9905293692699476,
+   "stability_mean": 0.9640492424368858,
+   "stability_min": 0.7983838319778442,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 6949,
+   "label": "horse",
+   "prob": 0.9904231792579664,
+   "stability_mean": 0.9634044989943504,
+   "stability_min": 0.7454097270965576,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 169557,
+   "label": "squirrel",
+   "prob": 0.9904140585744978,
+   "stability_mean": 0.7677771688128511,
+   "stability_min": 0.06774508208036423,
+   "frac_still_>=0.5": 0.7916666666666666
+  },
+  {
+   "index": 541121,
+   "label": "helicopter",
+   "prob": 0.9903751204362451,
+   "stability_mean": 0.6841359734535217,
+   "stability_min": 0.13909777998924255,
+   "frac_still_>=0.5": 0.6666666666666666
+  },
+  {
+   "index": 680775,
+   "label": "roller coaster",
+   "prob": 0.9899774994945083,
+   "stability_mean": 0.9566047241290411,
+   "stability_min": 0.8159265518188477,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 868741,
+   "label": "streetlight",
+   "prob": 0.9897066406910296,
+   "stability_mean": 0.985241303841273,
+   "stability_min": 0.9349650144577026,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 62580,
+   "label": "ceiling fan",
+   "prob": 0.9896215247842545,
+   "stability_mean": 0.7176056232613822,
+   "stability_min": 0.0404379703104496,
+   "frac_still_>=0.5": 0.75
+  },
+  {
+   "index": 546815,
+   "label": "arm",
+   "prob": 0.9895598853710867,
+   "stability_mean": 0.923760195573171,
+   "stability_min": 0.5141056776046753,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 729477,
+   "label": "carrot",
+   "prob": 0.9895251002108633,
+   "stability_mean": 0.9222383131467117,
+   "stability_min": 0.0046299216337502,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 370466,
+   "label": "squiggle",
+   "prob": 0.9890448932500262,
+   "stability_mean": 0.8290863265283406,
+   "stability_min": 0.04139528051018715,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 41815,
+   "label": "grass",
+   "prob": 0.9888141722771325,
+   "stability_mean": 0.9410659472147623,
+   "stability_min": 0.7719694972038269,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 84973,
+   "label": "knee",
+   "prob": 0.9887134773680116,
+   "stability_mean": 0.529026575764874,
+   "stability_min": 0.0016856014262884855,
+   "frac_still_>=0.5": 0.5416666666666666
+  },
+  {
+   "index": 62671,
+   "label": "hexagon",
+   "prob": 0.9886737414807977,
+   "stability_mean": 0.8839768078178167,
+   "stability_min": 0.22572152316570282,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 991610,
+   "label": "rifle",
+   "prob": 0.9881806232668431,
+   "stability_mean": 0.9407864660024643,
+   "stability_min": 0.7091587781906128,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 158237,
+   "label": "palm tree",
+   "prob": 0.9878351293526848,
+   "stability_mean": 0.9599957689642906,
+   "stability_min": 0.518831729888916,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 879838,
+   "label": "motorbike",
+   "prob": 0.9876604371807784,
+   "stability_mean": 0.7208283223056545,
+   "stability_min": 0.01353897713124752,
+   "frac_still_>=0.5": 0.7916666666666666
+  },
+  {
+   "index": 652279,
+   "label": "envelope",
+   "prob": 0.9876171812609329,
+   "stability_mean": 0.9214850614468256,
+   "stability_min": 0.6918168067932129,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 134243,
+   "label": "fire hydrant",
+   "prob": 0.9873542363020275,
+   "stability_mean": 0.9007094365855058,
+   "stability_min": 0.49794909358024597,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 235437,
+   "label": "pineapple",
+   "prob": 0.9871370819790571,
+   "stability_mean": 0.9262879664699236,
+   "stability_min": 0.5284456014633179,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 196568,
+   "label": "stop sign",
+   "prob": 0.9867117623460789,
+   "stability_mean": 0.746062001834313,
+   "stability_min": 0.08011096715927124,
+   "frac_still_>=0.5": 0.6666666666666666
+  },
+  {
+   "index": 283794,
+   "label": "fireplace",
+   "prob": 0.9865990792366384,
+   "stability_mean": 0.9509210089842478,
+   "stability_min": 0.8196480870246887,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 402131,
+   "label": "hedgehog",
+   "prob": 0.986565197519883,
+   "stability_mean": 0.9442452738682429,
+   "stability_min": 0.666345477104187,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 879341,
+   "label": "bush",
+   "prob": 0.98586419310241,
+   "stability_mean": 0.832218410379331,
+   "stability_min": 0.002880705753341317,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 327343,
+   "label": "ladder",
+   "prob": 0.9854344127764365,
+   "stability_mean": 0.8871871742109457,
+   "stability_min": 0.3315979838371277,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 417138,
+   "label": "stitches",
+   "prob": 0.9851000901301583,
+   "stability_mean": 0.6347453667161366,
+   "stability_min": 0.017551081255078316,
+   "frac_still_>=0.5": 0.625
+  },
+  {
+   "index": 237828,
+   "label": "cactus",
+   "prob": 0.9848713221909954,
+   "stability_mean": 0.8325777128338814,
+   "stability_min": 0.19664901494979858,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 166964,
+   "label": "blackberry",
+   "prob": 0.9847898101596669,
+   "stability_mean": 0.949701060851415,
+   "stability_min": 0.6451218724250793,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 575007,
+   "label": "pliers",
+   "prob": 0.9840977906650412,
+   "stability_mean": 0.9739485308527946,
+   "stability_min": 0.9311347603797913,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 864600,
+   "label": "camel",
+   "prob": 0.9829778342775449,
+   "stability_mean": 0.5990002455091599,
+   "stability_min": 0.00017125419981312007,
+   "frac_still_>=0.5": 0.625
+  },
+  {
+   "index": 497517,
+   "label": "triangle",
+   "prob": 0.9828934114796886,
+   "stability_mean": 0.9311322327703238,
+   "stability_min": 0.22899474203586578,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 488125,
+   "label": "lion",
+   "prob": 0.9827521219083832,
+   "stability_mean": 0.6930114558587471,
+   "stability_min": 0.041644707322120667,
+   "frac_still_>=0.5": 0.75
+  },
+  {
+   "index": 311567,
+   "label": "saw",
+   "prob": 0.9827424513268727,
+   "stability_mean": 0.7997779852400223,
+   "stability_min": 0.05362051725387573,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 680734,
+   "label": "saxophone",
+   "prob": 0.9825165020238844,
+   "stability_mean": 0.9705120921134949,
+   "stability_min": 0.8500373363494873,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 344851,
+   "label": "lighter",
+   "prob": 0.9821602373230552,
+   "stability_mean": 0.7394427787512541,
+   "stability_min": 0.15122680366039276,
+   "frac_still_>=0.5": 0.7916666666666666
+  },
+  {
+   "index": 538489,
+   "label": "parrot",
+   "prob": 0.9814353921119237,
+   "stability_mean": 0.8917744147280852,
+   "stability_min": 0.24716851115226746,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 995734,
+   "label": "crab",
+   "prob": 0.9812738610532236,
+   "stability_mean": 0.4720891259300212,
+   "stability_min": 0.04167965054512024,
+   "frac_still_>=0.5": 0.4583333333333333
+  },
+  {
+   "index": 400695,
+   "label": "animal migration",
+   "prob": 0.9810437669378017,
+   "stability_mean": 0.8725034072995186,
+   "stability_min": 0.5538866519927979,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 426434,
+   "label": "broom",
+   "prob": 0.9809889282774417,
+   "stability_mean": 0.9292710224787394,
+   "stability_min": 0.602423906326294,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 611826,
+   "label": "goatee",
+   "prob": 0.9805223563255192,
+   "stability_mean": 0.3316727573983371,
+   "stability_min": 0.001576459500938654,
+   "frac_still_>=0.5": 0.2916666666666667
+  },
+  {
+   "index": 797248,
+   "label": "mouse",
+   "prob": 0.9804761704634932,
+   "stability_mean": 0.624874493572861,
+   "stability_min": 0.006030861288309097,
+   "frac_still_>=0.5": 0.625
+  },
+  {
+   "index": 386145,
+   "label": "matches",
+   "prob": 0.9804128006237867,
+   "stability_mean": 0.9434408893187841,
+   "stability_min": 0.7005603909492493,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 5694,
+   "label": "soccer ball",
+   "prob": 0.9797202783089574,
+   "stability_mean": 0.49081736682758975,
+   "stability_min": 0.015505642630159855,
+   "frac_still_>=0.5": 0.4166666666666667
+  },
+  {
+   "index": 943268,
+   "label": "strawberry",
+   "prob": 0.9795660614563005,
+   "stability_mean": 0.7226745306203762,
+   "stability_min": 0.08954790234565735,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 607781,
+   "label": "moustache",
+   "prob": 0.979559312343436,
+   "stability_mean": 0.5751702577496568,
+   "stability_min": 0.02277354709804058,
+   "frac_still_>=0.5": 0.625
+  },
+  {
+   "index": 603144,
+   "label": "cow",
+   "prob": 0.9792561702296938,
+   "stability_mean": 0.6015708167105913,
+   "stability_min": 0.09379590302705765,
+   "frac_still_>=0.5": 0.625
+  },
+  {
+   "index": 305354,
+   "label": "skyscraper",
+   "prob": 0.979006570304493,
+   "stability_mean": 0.9264713625113169,
+   "stability_min": 0.10706722736358643,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 764556,
+   "label": "toilet",
+   "prob": 0.9789644109249594,
+   "stability_mean": 0.9641071880857149,
+   "stability_min": 0.6654869318008423,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 823319,
+   "label": "flashlight",
+   "prob": 0.97876269284663,
+   "stability_mean": 0.6507163683418185,
+   "stability_min": 0.02697424776852131,
+   "frac_still_>=0.5": 0.625
+  },
+  {
+   "index": 47178,
+   "label": "bicycle",
+   "prob": 0.9772641784240518,
+   "stability_mean": 0.8139361633608738,
+   "stability_min": 0.22343240678310394,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 916131,
+   "label": "firetruck",
+   "prob": 0.9761466498533623,
+   "stability_mean": 0.6200070194123933,
+   "stability_min": 0.0087971743196249,
+   "frac_still_>=0.5": 0.625
+  },
+  {
+   "index": 340466,
+   "label": "fork",
+   "prob": 0.9756582304903038,
+   "stability_mean": 0.7475807685405016,
+   "stability_min": 0.05150601267814636,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 119300,
+   "label": "wine glass",
+   "prob": 0.9756136366603257,
+   "stability_mean": 0.9688841750224432,
+   "stability_min": 0.810110867023468,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 130123,
+   "label": "umbrella",
+   "prob": 0.9754456216963506,
+   "stability_mean": 0.9469862505793571,
+   "stability_min": 0.7462337017059326,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 673847,
+   "label": "elbow",
+   "prob": 0.9753958305745065,
+   "stability_mean": 0.8896218308558067,
+   "stability_min": 0.22733472287654877,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 299151,
+   "label": "garden hose",
+   "prob": 0.9745175393807552,
+   "stability_mean": 0.776842045908173,
+   "stability_min": 0.18323002755641937,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 383228,
+   "label": "t-shirt",
+   "prob": 0.9744558433531103,
+   "stability_mean": 0.8506442096161967,
+   "stability_min": 0.015563552267849445,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 848795,
+   "label": "sink",
+   "prob": 0.9737558843624619,
+   "stability_mean": 0.8362025190144777,
+   "stability_min": 0.1516277939081192,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 548016,
+   "label": "tooth",
+   "prob": 0.9730813117231621,
+   "stability_mean": 0.9451315601666769,
+   "stability_min": 0.8350830674171448,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 744056,
+   "label": "lantern",
+   "prob": 0.9726221149782073,
+   "stability_mean": 0.5658822249364069,
+   "stability_min": 0.0008485549478791654,
+   "frac_still_>=0.5": 0.5416666666666666
+  },
+  {
+   "index": 749333,
+   "label": "laptop",
+   "prob": 0.9723870437751769,
+   "stability_mean": 0.8755914866924286,
+   "stability_min": 0.507063090801239,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 521321,
+   "label": "hat",
+   "prob": 0.9721809297728518,
+   "stability_mean": 0.7781012595320741,
+   "stability_min": 0.10792801529169083,
+   "frac_still_>=0.5": 0.7916666666666666
+  },
+  {
+   "index": 265475,
+   "label": "candle",
+   "prob": 0.9713038038320945,
+   "stability_mean": 0.9020837073524793,
+   "stability_min": 0.4313100576400757,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 996613,
+   "label": "toothpaste",
+   "prob": 0.9694040452931678,
+   "stability_mean": 0.898794082303842,
+   "stability_min": 0.6878044605255127,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 707696,
+   "label": "bench",
+   "prob": 0.9682863031245573,
+   "stability_mean": 0.7554474286735058,
+   "stability_min": 0.32133200764656067,
+   "frac_still_>=0.5": 0.7916666666666666
+  },
+  {
+   "index": 403889,
+   "label": "hammer",
+   "prob": 0.9677917596700502,
+   "stability_mean": 0.8180856704711914,
+   "stability_min": 0.3496445119380951,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 513626,
+   "label": "binoculars",
+   "prob": 0.9673803772454291,
+   "stability_mean": 0.766238042463859,
+   "stability_min": 0.11301834881305695,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 500618,
+   "label": "octagon",
+   "prob": 0.9669660033239499,
+   "stability_mean": 0.761210499641796,
+   "stability_min": 0.08910869807004929,
+   "frac_still_>=0.5": 0.7916666666666666
+  },
+  {
+   "index": 360343,
+   "label": "owl",
+   "prob": 0.9664406277076996,
+   "stability_mean": 0.6087475073096963,
+   "stability_min": 0.007792470511049032,
+   "frac_still_>=0.5": 0.6666666666666666
+  },
+  {
+   "index": 942112,
+   "label": "river",
+   "prob": 0.9664257082961293,
+   "stability_mean": 0.763158549166595,
+   "stability_min": 0.011698273941874504,
+   "frac_still_>=0.5": 0.7916666666666666
+  },
+  {
+   "index": 496661,
+   "label": "dishwasher",
+   "prob": 0.9662709725870415,
+   "stability_mean": 0.6660718818505605,
+   "stability_min": 0.18711718916893005,
+   "frac_still_>=0.5": 0.625
+  },
+  {
+   "index": 226239,
+   "label": "hospital",
+   "prob": 0.9651686577642119,
+   "stability_mean": 0.7869622235496839,
+   "stability_min": 0.14421090483665466,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 19008,
+   "label": "line",
+   "prob": 0.9646549963650282,
+   "stability_mean": 0.5302795853155354,
+   "stability_min": 0.012487906031310558,
+   "frac_still_>=0.5": 0.4583333333333333
+  },
+  {
+   "index": 633410,
+   "label": "eyeglasses",
+   "prob": 0.9646481182010623,
+   "stability_mean": 0.7662277215470871,
+   "stability_min": 0.15545831620693207,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 518140,
+   "label": "monkey",
+   "prob": 0.9646260430040142,
+   "stability_mean": 0.7438945590207974,
+   "stability_min": 0.19273622334003448,
+   "frac_still_>=0.5": 0.7916666666666666
+  },
+  {
+   "index": 197605,
+   "label": "drums",
+   "prob": 0.9642612375710975,
+   "stability_mean": 0.7937416806817055,
+   "stability_min": 0.4281848669052124,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 17362,
+   "label": "square",
+   "prob": 0.9638565084393438,
+   "stability_mean": 0.5923551623321449,
+   "stability_min": 0.0034891925752162933,
+   "frac_still_>=0.5": 0.625
+  },
+  {
+   "index": 160619,
+   "label": "fan",
+   "prob": 0.9634670523963705,
+   "stability_mean": 0.5868727685883641,
+   "stability_min": 0.04602011293172836,
+   "frac_still_>=0.5": 0.625
+  },
+  {
+   "index": 625050,
+   "label": "paintbrush",
+   "prob": 0.962110857995835,
+   "stability_mean": 0.7329290335377058,
+   "stability_min": 0.16077667474746704,
+   "frac_still_>=0.5": 0.7916666666666666
+  },
+  {
+   "index": 682047,
+   "label": "fish",
+   "prob": 0.9616054009589073,
+   "stability_mean": 0.8363445637126764,
+   "stability_min": 0.4196445047855377,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 15610,
+   "label": "screwdriver",
+   "prob": 0.960901762486847,
+   "stability_mean": 0.6300844832633933,
+   "stability_min": 0.11412406712770462,
+   "frac_still_>=0.5": 0.6666666666666666
+  },
+  {
+   "index": 449014,
+   "label": "vase",
+   "prob": 0.9594482912771056,
+   "stability_mean": 0.8234537476673722,
+   "stability_min": 0.10662644356489182,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 861487,
+   "label": "asparagus",
+   "prob": 0.9583322498309271,
+   "stability_mean": 0.9033614359796047,
+   "stability_min": 0.23289281129837036,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 389688,
+   "label": "cannon",
+   "prob": 0.9573753469026822,
+   "stability_mean": 0.6785286972299218,
+   "stability_min": 0.11806986480951309,
+   "frac_still_>=0.5": 0.7916666666666666
+  },
+  {
+   "index": 222274,
+   "label": "clarinet",
+   "prob": 0.9572430495534447,
+   "stability_mean": 0.8375575418273608,
+   "stability_min": 0.4938473701477051,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 204204,
+   "label": "golf club",
+   "prob": 0.9566394790620387,
+   "stability_mean": 0.6411697068251669,
+   "stability_min": 0.034270789474248886,
+   "frac_still_>=0.5": 0.6666666666666666
+  },
+  {
+   "index": 249012,
+   "label": "ocean",
+   "prob": 0.9566120955238929,
+   "stability_mean": 0.721913754940033,
+   "stability_min": 0.11467444896697998,
+   "frac_still_>=0.5": 0.75
+  },
+  {
+   "index": 488745,
+   "label": "pants",
+   "prob": 0.9564742275410002,
+   "stability_mean": 0.6811354229381928,
+   "stability_min": 0.023265836760401726,
+   "frac_still_>=0.5": 0.7916666666666666
+  },
+  {
+   "index": 239658,
+   "label": "bird",
+   "prob": 0.9546865178036198,
+   "stability_mean": 0.5909992641827557,
+   "stability_min": 0.002461613854393363,
+   "frac_still_>=0.5": 0.625
+  },
+  {
+   "index": 571444,
+   "label": "hockey stick",
+   "prob": 0.9530627859755718,
+   "stability_mean": 0.8403721128900846,
+   "stability_min": 0.31148219108581543,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 399542,
+   "label": "tiger",
+   "prob": 0.9476173246123739,
+   "stability_mean": 0.7210567109286785,
+   "stability_min": 0.3283228576183319,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 334687,
+   "label": "suitcase",
+   "prob": 0.9458981639325198,
+   "stability_mean": 0.5401580680966921,
+   "stability_min": 0.0012825181474909186,
+   "frac_still_>=0.5": 0.5833333333333334
+  },
+  {
+   "index": 443303,
+   "label": "cruise ship",
+   "prob": 0.9449222766441093,
+   "stability_mean": 0.7664228429396948,
+   "stability_min": 0.2193094789981842,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 723916,
+   "label": "pizza",
+   "prob": 0.9440535751767574,
+   "stability_mean": 0.6024153033892313,
+   "stability_min": 0.07849270105361938,
+   "frac_still_>=0.5": 0.6666666666666666
+  },
+  {
+   "index": 222578,
+   "label": "computer",
+   "prob": 0.9420876001812897,
+   "stability_mean": 0.8875213265419006,
+   "stability_min": 0.675143837928772,
+   "frac_still_>=0.5": 1.0
+  },
+  {
+   "index": 7266,
+   "label": "airplane",
+   "prob": 0.9399145893796854,
+   "stability_mean": 0.7657944112434052,
+   "stability_min": 0.0032751322723925114,
+   "frac_still_>=0.5": 0.7916666666666666
+  },
+  {
+   "index": 804109,
+   "label": "trombone",
+   "prob": 0.9392406400201666,
+   "stability_mean": 0.7538499434789022,
+   "stability_min": 0.26114317774772644,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 124191,
+   "label": "trumpet",
+   "prob": 0.9387386477550107,
+   "stability_mean": 0.6218508159508929,
+   "stability_min": 0.013727054931223392,
+   "frac_still_>=0.5": 0.75
+  },
+  {
+   "index": 435191,
+   "label": "traffic light",
+   "prob": 0.9382283815457814,
+   "stability_mean": 0.7694809781387448,
+   "stability_min": 0.014709003269672394,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 626768,
+   "label": "bear",
+   "prob": 0.9345854350929242,
+   "stability_mean": 0.54807727287213,
+   "stability_min": 0.04223475605249405,
+   "frac_still_>=0.5": 0.5416666666666666
+  },
+  {
+   "index": 918785,
+   "label": "jacket",
+   "prob": 0.9330635512580121,
+   "stability_mean": 0.8626180415352186,
+   "stability_min": 0.2920491099357605,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 411652,
+   "label": "penguin",
+   "prob": 0.9213003191395736,
+   "stability_mean": 0.7628067148228487,
+   "stability_min": 0.038426369428634644,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 223476,
+   "label": "radio",
+   "prob": 0.9200716608364242,
+   "stability_mean": 0.4488064972295736,
+   "stability_min": 0.014278563670814037,
+   "frac_still_>=0.5": 0.5416666666666666
+  },
+  {
+   "index": 322715,
+   "label": "ice cream",
+   "prob": 0.9181268182108793,
+   "stability_mean": 0.5054948346999785,
+   "stability_min": 0.050661128014326096,
+   "frac_still_>=0.5": 0.5
+  },
+  {
+   "index": 714746,
+   "label": "pickup truck",
+   "prob": 0.9149501580272669,
+   "stability_mean": 0.619277431940039,
+   "stability_min": 0.03283458948135376,
+   "frac_still_>=0.5": 0.5833333333333334
+  },
+  {
+   "index": 191597,
+   "label": "leg",
+   "prob": 0.914100307060145,
+   "stability_mean": 0.6992398047198852,
+   "stability_min": 0.1415545791387558,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 12428,
+   "label": "snorkel",
+   "prob": 0.912692610404122,
+   "stability_mean": 0.8683628576497237,
+   "stability_min": 0.22962608933448792,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 296627,
+   "label": "piano",
+   "prob": 0.911890858160251,
+   "stability_mean": 0.5919962789242467,
+   "stability_min": 0.08440830558538437,
+   "frac_still_>=0.5": 0.6666666666666666
+  },
+  {
+   "index": 613192,
+   "label": "crocodile",
+   "prob": 0.9100419091661214,
+   "stability_mean": 0.4491975195899916,
+   "stability_min": 0.0022381492890417576,
+   "frac_still_>=0.5": 0.4166666666666667
+  },
+  {
+   "index": 521100,
+   "label": "shorts",
+   "prob": 0.9099275048906581,
+   "stability_mean": 0.7191191930057054,
+   "stability_min": 0.0005938031827099621,
+   "frac_still_>=0.5": 0.75
+  },
+  {
+   "index": 856511,
+   "label": "violin",
+   "prob": 0.906843992952636,
+   "stability_mean": 0.6994783661017815,
+   "stability_min": 0.2126849889755249,
+   "frac_still_>=0.5": 0.75
+  },
+  {
+   "index": 707362,
+   "label": "table",
+   "prob": 0.9045695465885668,
+   "stability_mean": 0.806852205346028,
+   "stability_min": 0.45022663474082947,
+   "frac_still_>=0.5": 0.9583333333333334
+  },
+  {
+   "index": 45435,
+   "label": "stethoscope",
+   "prob": 0.8990744237052544,
+   "stability_mean": 0.6506822105535927,
+   "stability_min": 0.0030882381834089756,
+   "frac_still_>=0.5": 0.7916666666666666
+  },
+  {
+   "index": 820946,
+   "label": "wristwatch",
+   "prob": 0.8989004303240025,
+   "stability_mean": 0.46405821446872625,
+   "stability_min": 0.007234297227114439,
+   "frac_still_>=0.5": 0.5833333333333334
+  },
+  {
+   "index": 200191,
+   "label": "fence",
+   "prob": 0.8969335702343463,
+   "stability_mean": 0.6017835245778164,
+   "stability_min": 0.11491434276103973,
+   "frac_still_>=0.5": 0.625
+  },
+  {
+   "index": 669777,
+   "label": "television",
+   "prob": 0.8957115205946351,
+   "stability_mean": 0.727614946833152,
+   "stability_min": 0.0007471222197636962,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 571698,
+   "label": "dog",
+   "prob": 0.8950449188689975,
+   "stability_mean": 0.515386193486241,
+   "stability_min": 0.012625533156096935,
+   "frac_still_>=0.5": 0.5833333333333334
+  },
+  {
+   "index": 614706,
+   "label": "marker",
+   "prob": 0.8936216711157019,
+   "stability_mean": 0.7459631698826948,
+   "stability_min": 0.07810333371162415,
+   "frac_still_>=0.5": 0.875
+  },
+  {
+   "index": 251653,
+   "label": "sock",
+   "prob": 0.8873407525785313,
+   "stability_mean": 0.598079999598364,
+   "stability_min": 0.12260852009057999,
+   "frac_still_>=0.5": 0.7083333333333334
+  },
+  {
+   "index": 968726,
+   "label": "swan",
+   "prob": 0.8870435890707516,
+   "stability_mean": 0.8026492092758417,
+   "stability_min": 0.14303316175937653,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 61867,
+   "label": "whale",
+   "prob": 0.8855862825698896,
+   "stability_mean": 0.6203301719700297,
+   "stability_min": 0.05641938000917435,
+   "frac_still_>=0.5": 0.7083333333333334
+  },
+  {
+   "index": 510694,
+   "label": "stove",
+   "prob": 0.8838621095861663,
+   "stability_mean": 0.612558259939154,
+   "stability_min": 0.18682341277599335,
+   "frac_still_>=0.5": 0.625
+  },
+  {
+   "index": 86202,
+   "label": "toaster",
+   "prob": 0.8826609077479849,
+   "stability_mean": 0.6372041823342443,
+   "stability_min": 0.017364926636219025,
+   "frac_still_>=0.5": 0.7083333333333334
+  },
+  {
+   "index": 310631,
+   "label": "pig",
+   "prob": 0.8754497887858319,
+   "stability_mean": 0.3590291611617431,
+   "stability_min": 0.0029804622754454613,
+   "frac_still_>=0.5": 0.4166666666666667
+  },
+  {
+   "index": 982691,
+   "label": "brain",
+   "prob": 0.8747404685980534,
+   "stability_mean": 0.6160999157776436,
+   "stability_min": 0.1432243287563324,
+   "frac_still_>=0.5": 0.6666666666666666
+  },
+  {
+   "index": 368685,
+   "label": "rollerskates",
+   "prob": 0.8726267470186204,
+   "stability_mean": 0.3630153105283777,
+   "stability_min": 0.036723263561725616,
+   "frac_still_>=0.5": 0.25
+  },
+  {
+   "index": 837434,
+   "label": "tornado",
+   "prob": 0.8718092579324738,
+   "stability_mean": 0.6764794533761839,
+   "stability_min": 0.04927336797118187,
+   "frac_still_>=0.5": 0.75
+  },
+  {
+   "index": 534985,
+   "label": "foot",
+   "prob": 0.8705944879901262,
+   "stability_mean": 0.5547058843076229,
+   "stability_min": 0.17870929837226868,
+   "frac_still_>=0.5": 0.5
+  },
+  {
+   "index": 229501,
+   "label": "cat",
+   "prob": 0.8693607610015007,
+   "stability_mean": 0.651195208231608,
+   "stability_min": 0.1495087891817093,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 183027,
+   "label": "harp",
+   "prob": 0.8656582055307498,
+   "stability_mean": 0.7201252523809671,
+   "stability_min": 0.23538894951343536,
+   "frac_still_>=0.5": 0.7916666666666666
+  },
+  {
+   "index": 990524,
+   "label": "elephant",
+   "prob": 0.8605544247036414,
+   "stability_mean": 0.5004979676256577,
+   "stability_min": 0.07406602799892426,
+   "frac_still_>=0.5": 0.5
+  },
+  {
+   "index": 896960,
+   "label": "pear",
+   "prob": 0.8584694432229603,
+   "stability_mean": 0.48752575274556875,
+   "stability_min": 0.07222732156515121,
+   "frac_still_>=0.5": 0.5
+  },
+  {
+   "index": 156808,
+   "label": "sea turtle",
+   "prob": 0.8564100080381425,
+   "stability_mean": 0.2199527787840149,
+   "stability_min": 0.0026767149101942778,
+   "frac_still_>=0.5": 0.20833333333333334
+  },
+  {
+   "index": 975114,
+   "label": "cup",
+   "prob": 0.8546556076483723,
+   "stability_mean": 0.6045344825834036,
+   "stability_min": 0.2152206301689148,
+   "frac_still_>=0.5": 0.7083333333333334
+  },
+  {
+   "index": 189701,
+   "label": "belt",
+   "prob": 0.8532175447806025,
+   "stability_mean": 0.5775571332002679,
+   "stability_min": 0.008473262190818787,
+   "frac_still_>=0.5": 0.6666666666666666
+  },
+  {
+   "index": 604805,
+   "label": "ant",
+   "prob": 0.8531490830026942,
+   "stability_mean": 0.4465829151061674,
+   "stability_min": 0.005164947360754013,
+   "frac_still_>=0.5": 0.4583333333333333
+  },
+  {
+   "index": 285066,
+   "label": "rabbit",
+   "prob": 0.8522987335665725,
+   "stability_mean": 0.21968882849129537,
+   "stability_min": 0.004047580994665623,
+   "frac_still_>=0.5": 0.125
+  },
+  {
+   "index": 730264,
+   "label": "cooler",
+   "prob": 0.8456310106125142,
+   "stability_mean": 0.7657517089198033,
+   "stability_min": 0.08509363234043121,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 604293,
+   "label": "sandwich",
+   "prob": 0.8455902603355524,
+   "stability_mean": 0.6513147639731566,
+   "stability_min": 0.08408290892839432,
+   "frac_still_>=0.5": 0.7083333333333334
+  },
+  {
+   "index": 166020,
+   "label": "shoe",
+   "prob": 0.8419178809881289,
+   "stability_mean": 0.6398229133337736,
+   "stability_min": 0.20872429013252258,
+   "frac_still_>=0.5": 0.75
+  },
+  {
+   "index": 586657,
+   "label": "alarm clock",
+   "prob": 0.8289250588569627,
+   "stability_mean": 0.5669642149538655,
+   "stability_min": 0.00024896126706153154,
+   "frac_still_>=0.5": 0.625
+  },
+  {
+   "index": 594290,
+   "label": "crayon",
+   "prob": 0.8288515062824553,
+   "stability_mean": 0.2664025725534884,
+   "stability_min": 0.0013649010797962546,
+   "frac_still_>=0.5": 0.25
+  },
+  {
+   "index": 45767,
+   "label": "tree",
+   "prob": 0.8218288070336788,
+   "stability_mean": 0.5531156292806069,
+   "stability_min": 0.1440729796886444,
+   "frac_still_>=0.5": 0.5416666666666666
+  },
+  {
+   "index": 744675,
+   "label": "eye",
+   "prob": 0.8181892480632086,
+   "stability_mean": 0.09639004342655728,
+   "stability_min": 0.0006522382609546185,
+   "frac_still_>=0.5": 0.08333333333333333
+  },
+  {
+   "index": 764039,
+   "label": "police car",
+   "prob": 0.8172994624058003,
+   "stability_mean": 0.5100202282580236,
+   "stability_min": 0.02353474125266075,
+   "frac_still_>=0.5": 0.5
+  },
+  {
+   "index": 8962,
+   "label": "cello",
+   "prob": 0.8134040126552105,
+   "stability_mean": 0.34748275760406006,
+   "stability_min": 0.012921673245728016,
+   "frac_still_>=0.5": 0.2916666666666667
+  },
+  {
+   "index": 944350,
+   "label": "duck",
+   "prob": 0.8131532020629688,
+   "stability_mean": 0.6070193139215311,
+   "stability_min": 0.2624444365501404,
+   "frac_still_>=0.5": 0.7916666666666666
+  },
+  {
+   "index": 259246,
+   "label": "wine bottle",
+   "prob": 0.8073689680969266,
+   "stability_mean": 0.46616405592794763,
+   "stability_min": 0.00038583966670557857,
+   "frac_still_>=0.5": 0.5416666666666666
+  },
+  {
+   "index": 476986,
+   "label": "postcard",
+   "prob": 0.7999879389434954,
+   "stability_mean": 0.4634757998088996,
+   "stability_min": 0.06977982819080353,
+   "frac_still_>=0.5": 0.5416666666666666
+  },
+  {
+   "index": 132417,
+   "label": "ambulance",
+   "prob": 0.7993077680495096,
+   "stability_mean": 0.38202189875300974,
+   "stability_min": 0.002350767143070698,
+   "frac_still_>=0.5": 0.4166666666666667
+  },
+  {
+   "index": 89976,
+   "label": "sweater",
+   "prob": 0.7951667777498848,
+   "stability_mean": 0.46480626457681257,
+   "stability_min": 0.02264220267534256,
+   "frac_still_>=0.5": 0.5416666666666666
+  },
+  {
+   "index": 346700,
+   "label": "hand",
+   "prob": 0.7919933303991482,
+   "stability_mean": 0.5156563010059472,
+   "stability_min": 0.0003497496072668582,
+   "frac_still_>=0.5": 0.6666666666666666
+  },
+  {
+   "index": 396023,
+   "label": "light bulb",
+   "prob": 0.7896783627949315,
+   "stability_mean": 0.5156037542813768,
+   "stability_min": 0.018884221091866493,
+   "frac_still_>=0.5": 0.5416666666666666
+  },
+  {
+   "index": 724066,
+   "label": "headphones",
+   "prob": 0.7880380254315519,
+   "stability_mean": 0.5988900186493993,
+   "stability_min": 0.0317719504237175,
+   "frac_still_>=0.5": 0.625
+  },
+  {
+   "index": 143396,
+   "label": "hockey puck",
+   "prob": 0.7810184888549521,
+   "stability_mean": 0.5795008003090819,
+   "stability_min": 0.03232899680733681,
+   "frac_still_>=0.5": 0.6666666666666666
+  },
+  {
+   "index": 316353,
+   "label": "paper clip",
+   "prob": 0.7809790134771035,
+   "stability_mean": 0.7683632735473415,
+   "stability_min": 0.024170447140932083,
+   "frac_still_>=0.5": 0.9166666666666666
+  },
+  {
+   "index": 271456,
+   "label": "map",
+   "prob": 0.7789851160645442,
+   "stability_mean": 0.5579335183526078,
+   "stability_min": 0.0097755566239357,
+   "frac_still_>=0.5": 0.5
+  },
+  {
+   "index": 261322,
+   "label": "door",
+   "prob": 0.7776130322959923,
+   "stability_mean": 0.46266863665853936,
+   "stability_min": 0.0149725042283535,
+   "frac_still_>=0.5": 0.4583333333333333
+  },
+  {
+   "index": 437826,
+   "label": "hurricane",
+   "prob": 0.774247886634519,
+   "stability_mean": 0.4996846247619639,
+   "stability_min": 0.01390877552330494,
+   "frac_still_>=0.5": 0.6666666666666666
+  },
+  {
+   "index": 931035,
+   "label": "canoe",
+   "prob": 0.7722789190346104,
+   "stability_mean": 0.5660373891393343,
+   "stability_min": 0.05503854900598526,
+   "frac_still_>=0.5": 0.625
+  },
+  {
+   "index": 701465,
+   "label": "onion",
+   "prob": 0.7707171585378418,
+   "stability_mean": 0.379272658067445,
+   "stability_min": 0.014516549184918404,
+   "frac_still_>=0.5": 0.3333333333333333
+  },
+  {
+   "index": 800543,
+   "label": "tennis racquet",
+   "prob": 0.7606366224490817,
+   "stability_mean": 0.5913236790026227,
+   "stability_min": 0.05865560472011566,
+   "frac_still_>=0.5": 0.7083333333333334
+  },
+  {
+   "index": 893834,
+   "label": "snake",
+   "prob": 0.7543383332603391,
+   "stability_mean": 0.42620296543464065,
+   "stability_min": 0.05256924405694008,
+   "frac_still_>=0.5": 0.375
+  },
+  {
+   "index": 400149,
+   "label": "popsicle",
+   "prob": 0.7466112988187101,
+   "stability_mean": 0.777371716996034,
+   "stability_min": 0.11005046963691711,
+   "frac_still_>=0.5": 0.8333333333333334
+  },
+  {
+   "index": 280791,
+   "label": "tractor",
+   "prob": 0.7461125146707931,
+   "stability_mean": 0.17996414879113823,
+   "stability_min": 0.0008984446176327765,
+   "frac_still_>=0.5": 0.08333333333333333
+  },
+  {
+   "index": 856245,
+   "label": "butterfly",
+   "prob": 0.7437841445343811,
+   "stability_mean": 0.3031289798479217,
+   "stability_min": 0.007802505511790514,
+   "frac_still_>=0.5": 0.3333333333333333
+  },
+  {
+   "index": 241377,
+   "label": "pencil",
+   "prob": 0.7406487817864154,
+   "stability_mean": 0.5515605554295083,
+   "stability_min": 0.03666907176375389,
+   "frac_still_>=0.5": 0.7083333333333334
+  },
+  {
+   "index": 91648,
+   "label": "coffee cup",
+   "prob": 0.7334156538823756,
+   "stability_mean": 0.3389088281352694,
+   "stability_min": 0.011107574217021465,
+   "frac_still_>=0.5": 0.2916666666666667
+  },
+  {
+   "index": 130838,
+   "label": "octopus",
+   "prob": 0.7254761914904906,
+   "stability_mean": 0.2439497387628459,
+   "stability_min": 0.0015110858948901296,
+   "frac_still_>=0.5": 0.20833333333333334
+  },
+  {
+   "index": 815720,
+   "label": "stereo",
+   "prob": 0.7124333681361028,
+   "stability_mean": 0.27815629862016067,
+   "stability_min": 0.005806625355035067,
+   "frac_still_>=0.5": 0.20833333333333334
+  },
+  {
+   "index": 913402,
+   "label": "teapot",
+   "prob": 0.6968919283918437,
+   "stability_mean": 0.2768933914291362,
+   "stability_min": 0.006043028086423874,
+   "frac_still_>=0.5": 0.125
+  },
+  {
+   "index": 252491,
+   "label": "guitar",
+   "prob": 0.6938588184016337,
+   "stability_mean": 0.37497359002009034,
+   "stability_min": 0.034461479634046555,
+   "frac_still_>=0.5": 0.2916666666666667
+  },
+  {
+   "index": 507981,
+   "label": "cell phone",
+   "prob": 0.6900881425639452,
+   "stability_mean": 0.5685022684435049,
+   "stability_min": 0.21348220109939575,
+   "frac_still_>=0.5": 0.7083333333333334
+  },
+  {
+   "index": 838614,
+   "label": "bee",
+   "prob": 0.6774396656054246,
+   "stability_mean": 0.3295573535724543,
+   "stability_min": 0.004191250074654818,
+   "frac_still_>=0.5": 0.3333333333333333
+  },
+  {
+   "index": 861096,
+   "label": "paint can",
+   "prob": 0.660627790104764,
+   "stability_mean": 0.2686762868737181,
+   "stability_min": 0.015636200085282326,
+   "frac_still_>=0.5": 0.20833333333333334
+  },
+  {
+   "index": 647437,
+   "label": "The Mona Lisa",
+   "prob": 0.6592844900931665,
+   "stability_mean": 0.41204767643163603,
+   "stability_min": 0.08771266788244247,
+   "frac_still_>=0.5": 0.20833333333333334
+  },
+  {
+   "index": 554833,
+   "label": "apple",
+   "prob": 0.6536655275265996,
+   "stability_mean": 0.37483565594690543,
+   "stability_min": 0.01230032742023468,
+   "frac_still_>=0.5": 0.2916666666666667
+  },
+  {
+   "index": 38213,
+   "label": "sleeping bag",
+   "prob": 0.6455259676329396,
+   "stability_mean": 0.40306928746091825,
+   "stability_min": 0.0146100502461195,
+   "frac_still_>=0.5": 0.375
+  },
+  {
+   "index": 555108,
+   "label": "dumbbell",
+   "prob": 0.6374484560685144,
+   "stability_mean": 0.30418858968187124,
+   "stability_min": 0.01247431244701147,
+   "frac_still_>=0.5": 0.25
+  },
+  {
+   "index": 922581,
+   "label": "finger",
+   "prob": 0.629436789187655,
+   "stability_mean": 0.32279139003973495,
+   "stability_min": 0.0003163974324706942,
+   "frac_still_>=0.5": 0.2916666666666667
+  },
+  {
+   "index": 47432,
+   "label": "backpack",
+   "prob": 0.6218409331904117,
+   "stability_mean": 0.16068855728144626,
+   "stability_min": 4.289410208002664e-05,
+   "frac_still_>=0.5": 0.041666666666666664
+  },
+  {
+   "index": 350577,
+   "label": "hot air balloon",
+   "prob": 0.620826746842032,
+   "stability_mean": 0.4089608203588189,
+   "stability_min": 0.00028547036345116794,
+   "frac_still_>=0.5": 0.375
+  },
+  {
+   "index": 986435,
+   "label": "peas",
+   "prob": 0.6199600489289356,
+   "stability_mean": 0.2987325821498719,
+   "stability_min": 0.004781636875122786,
+   "frac_still_>=0.5": 0.25
+  },
+  {
+   "index": 828380,
+   "label": "teddy-bear",
+   "prob": 0.6163990043956253,
+   "stability_mean": 0.23592534457566217,
+   "stability_min": 0.002413013018667698,
+   "frac_still_>=0.5": 0.20833333333333334
+  },
+  {
+   "index": 314975,
+   "label": "bread",
+   "prob": 0.6159325798597338,
+   "stability_mean": 0.499720928647245,
+   "stability_min": 0.014876099303364754,
+   "frac_still_>=0.5": 0.5416666666666666
+  },
+  {
+   "index": 728583,
+   "label": "oven",
+   "prob": 0.6124381804830769,
+   "stability_mean": 0.29182517490213894,
+   "stability_min": 0.00040242320392280817,
+   "frac_still_>=0.5": 0.08333333333333333
+  },
+  {
+   "index": 485205,
+   "label": "submarine",
+   "prob": 0.6122231357342642,
+   "stability_mean": 0.13041912237288975,
+   "stability_min": 0.0006203602533787489,
+   "frac_still_>=0.5": 0.08333333333333333
+  },
+  {
+   "index": 479021,
+   "label": "scissors",
+   "prob": 0.6094570829226916,
+   "stability_mean": 0.22263751907545762,
+   "stability_min": 0.0011457898654043674,
+   "frac_still_>=0.5": 0.16666666666666666
+  },
+  {
+   "index": 257405,
+   "label": "boomerang",
+   "prob": 0.5965284967164306,
+   "stability_mean": 0.325073938506345,
+   "stability_min": 0.04270896315574646,
+   "frac_still_>=0.5": 0.2916666666666667
+  },
+  {
+   "index": 835842,
+   "label": "cloud",
+   "prob": 0.5935824892651026,
+   "stability_mean": 0.2921214282202224,
+   "stability_min": 0.03848528489470482,
+   "frac_still_>=0.5": 0.20833333333333334
+  },
+  {
+   "index": 880959,
+   "label": "car",
+   "prob": 0.5708750597783837,
+   "stability_mean": 0.16903671693883857,
+   "stability_min": 0.00014982740685809404,
+   "frac_still_>=0.5": 0.041666666666666664
+  },
+  {
+   "index": 694750,
+   "label": "couch",
+   "prob": 0.5650226764356374,
+   "stability_mean": 0.12138729249515261,
+   "stability_min": 0.004416967276483774,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 394731,
+   "label": "compass",
+   "prob": 0.5455955438918226,
+   "stability_mean": 0.18691092694643885,
+   "stability_min": 0.004300078377127647,
+   "frac_still_>=0.5": 0.08333333333333333
+  },
+  {
+   "index": 403031,
+   "label": "lollipop",
+   "prob": 0.5448938555612296,
+   "stability_mean": 0.49577898407975834,
+   "stability_min": 0.1471271812915802,
+   "frac_still_>=0.5": 0.5416666666666666
+  },
+  {
+   "index": 812516,
+   "label": "pool",
+   "prob": 0.5419427542880186,
+   "stability_mean": 0.43816639281188446,
+   "stability_min": 0.02369154617190361,
+   "frac_still_>=0.5": 0.4166666666666667
+  },
+  {
+   "index": 531156,
+   "label": "flip flops",
+   "prob": 0.5363226512907219,
+   "stability_mean": 0.28492177673615515,
+   "stability_min": 0.01609647460281849,
+   "frac_still_>=0.5": 0.125
+  },
+  {
+   "index": 823315,
+   "label": "hot tub",
+   "prob": 0.5172592089961677,
+   "stability_mean": 0.23736374739867946,
+   "stability_min": 0.0004207554738968611,
+   "frac_still_>=0.5": 0.20833333333333334
+  },
+  {
+   "index": 455116,
+   "label": "panda",
+   "prob": 0.5086862060915481,
+   "stability_mean": 0.34145486960187554,
+   "stability_min": 0.044518839567899704,
+   "frac_still_>=0.5": 0.041666666666666664
+  },
+  {
+   "index": 159972,
+   "label": "mouth",
+   "prob": 0.5078990399555239,
+   "stability_mean": 0.1401618439607167,
+   "stability_min": 0.0021256913896650076,
+   "frac_still_>=0.5": 0.08333333333333333
+  },
+  {
+   "index": 53742,
+   "label": "truck",
+   "prob": 0.48529636168697715,
+   "stability_mean": 0.06677310092982225,
+   "stability_min": 9.765607683220878e-05,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 69387,
+   "label": "snowman",
+   "prob": 0.46848849270316917,
+   "stability_mean": 0.3687713615145185,
+   "stability_min": 0.0006064320332370698,
+   "frac_still_>=0.5": 0.3333333333333333
+  },
+  {
+   "index": 504673,
+   "label": "string bean",
+   "prob": 0.4399629717973582,
+   "stability_mean": 0.324206960319619,
+   "stability_min": 0.0036321489606052637,
+   "frac_still_>=0.5": 0.2916666666666667
+  },
+  {
+   "index": 492010,
+   "label": "snail",
+   "prob": 0.43936560535013175,
+   "stability_mean": 0.1576702922951275,
+   "stability_min": 0.00202384521253407,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 769583,
+   "label": "spider",
+   "prob": 0.4342917764379686,
+   "stability_mean": 0.259946943144314,
+   "stability_min": 0.013190475292503834,
+   "frac_still_>=0.5": 0.16666666666666666
+  },
+  {
+   "index": 616986,
+   "label": "purse",
+   "prob": 0.4303520481743236,
+   "stability_mean": 0.3141727424808778,
+   "stability_min": 0.0056536211632192135,
+   "frac_still_>=0.5": 0.16666666666666666
+  },
+  {
+   "index": 938201,
+   "label": "banana",
+   "prob": 0.4288865435006468,
+   "stability_mean": 0.5517610988269249,
+   "stability_min": 0.21753932535648346,
+   "frac_still_>=0.5": 0.625
+  },
+  {
+   "index": 262546,
+   "label": "moon",
+   "prob": 0.4260970251437879,
+   "stability_mean": 0.13736759747068086,
+   "stability_min": 0.01218838058412075,
+   "frac_still_>=0.5": 0.041666666666666664
+  },
+  {
+   "index": 752668,
+   "label": "ear",
+   "prob": 0.4182127446209514,
+   "stability_mean": 0.31631728425175726,
+   "stability_min": 0.00030107947532087564,
+   "frac_still_>=0.5": 0.2916666666666667
+  },
+  {
+   "index": 525602,
+   "label": "sun",
+   "prob": 0.415985201079685,
+   "stability_mean": 0.14996255638713288,
+   "stability_min": 0.0001731275988277048,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 531167,
+   "label": "bandage",
+   "prob": 0.4155847372126736,
+   "stability_mean": 0.24640604878853387,
+   "stability_min": 0.00587428780272603,
+   "frac_still_>=0.5": 0.16666666666666666
+  },
+  {
+   "index": 831959,
+   "label": "picture frame",
+   "prob": 0.4087179003554221,
+   "stability_mean": 0.2504217712363849,
+   "stability_min": 0.009289702400565147,
+   "frac_still_>=0.5": 0.041666666666666664
+  },
+  {
+   "index": 292296,
+   "label": "keyboard",
+   "prob": 0.3899490452709525,
+   "stability_mean": 0.057787095251114806,
+   "stability_min": 0.0002518946712370962,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 693250,
+   "label": "bucket",
+   "prob": 0.37795779211680747,
+   "stability_mean": 0.19666303864990672,
+   "stability_min": 0.005806833505630493,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 372785,
+   "label": "passport",
+   "prob": 0.3777672754598363,
+   "stability_mean": 0.3536129631878187,
+   "stability_min": 0.0079719889909029,
+   "frac_still_>=0.5": 0.2916666666666667
+  },
+  {
+   "index": 511445,
+   "label": "skull",
+   "prob": 0.3754956919221721,
+   "stability_mean": 0.23315458331489936,
+   "stability_min": 0.0018921340815722942,
+   "frac_still_>=0.5": 0.08333333333333333
+  },
+  {
+   "index": 132332,
+   "label": "pillow",
+   "prob": 0.3742913208971888,
+   "stability_mean": 0.15414566159112533,
+   "stability_min": 3.25744622386992e-05,
+   "frac_still_>=0.5": 0.08333333333333333
+  },
+  {
+   "index": 99373,
+   "label": "bathtub",
+   "prob": 0.3411216147080454,
+   "stability_mean": 0.13964309910079464,
+   "stability_min": 0.005407114513218403,
+   "frac_still_>=0.5": 0.08333333333333333
+  },
+  {
+   "index": 828755,
+   "label": "cake",
+   "prob": 0.2734508223228069,
+   "stability_mean": 0.11123735972311503,
+   "stability_min": 0.0003500180901028216,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 238598,
+   "label": "frying pan",
+   "prob": 0.2683187464443505,
+   "stability_mean": 0.03247792127513094,
+   "stability_min": 0.0006598872714675963,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 729411,
+   "label": "spoon",
+   "prob": 0.26762640673532967,
+   "stability_mean": 0.2211960416364794,
+   "stability_min": 0.005843144841492176,
+   "frac_still_>=0.5": 0.16666666666666666
+  },
+  {
+   "index": 530089,
+   "label": "flying saucer",
+   "prob": 0.2606990183801262,
+   "stability_mean": 0.1597690536485364,
+   "stability_min": 0.006060647778213024,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 429983,
+   "label": "skateboard",
+   "prob": 0.24924689847967338,
+   "stability_mean": 0.090008446801221,
+   "stability_min": 0.002433385932818055,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 799290,
+   "label": "steak",
+   "prob": 0.24449439402923281,
+   "stability_mean": 0.02483249778742902,
+   "stability_min": 0.0023693451657891273,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 583703,
+   "label": "birthday cake",
+   "prob": 0.23018225471843076,
+   "stability_mean": 0.12475316011114046,
+   "stability_min": 0.002505348529666662,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 692324,
+   "label": "calculator",
+   "prob": 0.2199930504956216,
+   "stability_mean": 0.13827427375751236,
+   "stability_min": 0.010262697003781796,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 91889,
+   "label": "calendar",
+   "prob": 0.21716127746299185,
+   "stability_mean": 0.09990410625565953,
+   "stability_min": 0.0011768672848120332,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 582560,
+   "label": "rainbow",
+   "prob": 0.2138977483171619,
+   "stability_mean": 0.1016436938662082,
+   "stability_min": 0.010525508783757687,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 628361,
+   "label": "power outlet",
+   "prob": 0.19146019759715252,
+   "stability_mean": 0.10378225124441087,
+   "stability_min": 0.023194773122668266,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 509444,
+   "label": "face",
+   "prob": 0.18221815613489417,
+   "stability_mean": 0.09322321484796703,
+   "stability_min": 0.0158613882958889,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 925426,
+   "label": "camera",
+   "prob": 0.17666933689804795,
+   "stability_mean": 0.08854576729936525,
+   "stability_min": 0.006167404819279909,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 567974,
+   "label": "blueberry",
+   "prob": 0.16263059674800281,
+   "stability_mean": 0.08257599553326145,
+   "stability_min": 0.0028315256349742413,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 502496,
+   "label": "washing machine",
+   "prob": 0.1545362077612217,
+   "stability_mean": 0.061100105522200465,
+   "stability_min": 0.00867074728012085,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 73000,
+   "label": "helmet",
+   "prob": 0.14587731150774474,
+   "stability_mean": 0.04933933008578606,
+   "stability_min": 0.002250704215839505,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 743396,
+   "label": "watermelon",
+   "prob": 0.13641613028849714,
+   "stability_mean": 0.11161514301784337,
+   "stability_min": 0.006953228265047073,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 474379,
+   "label": "jail",
+   "prob": 0.08785595633778298,
+   "stability_mean": 0.024440465470737156,
+   "stability_min": 0.001229283632710576,
+   "frac_still_>=0.5": 0.0
+  },
+  {
+   "index": 734445,
+   "label": "pond",
+   "prob": 0.08465407649827598,
+   "stability_mean": 0.08346565409253041,
+   "stability_min": 0.005448389798402786,
+   "frac_still_>=0.5": 0.0
+  }
+ ]
+}

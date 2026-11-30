@@ -1,0 +1,154 @@
+{
+ "clip_model": "ViT-B-16/laion2b_s34b_b88k",
+ "templates": [
+  "a doodle of a {}.",
+  "a simple line drawing of a {}.",
+  "a black and white sketch of a {}.",
+  "a quick pen sketch of a {}.",
+  "a child's drawing of a {}."
+ ],
+ "real_sketches": {
+  "n": 6900,
+  "top1": 0.22695652173913045,
+  "top5": 0.4339130434782609,
+  "median_rank_true": 9.0
+ },
+ "top_all": {
+  "n": 2000,
+  "clip_top1_agrees": 0.0295,
+  "clip_top5_agrees": 0.0835,
+  "median_rank": 69.0,
+  "chance_top5_label_shuffle": 0.017,
+  "chance_top5_uniform": 0.014492753623188406,
+  "cnn_prob_range": [
+   0.995023250579834,
+   0.9998764991760254
+  ],
+  "clip_favourite_labels": [
+   [
+    "zigzag",
+    749
+   ],
+   [
+    "paper clip",
+    378
+   ],
+   [
+    "scorpion",
+    305
+   ],
+   [
+    "see saw",
+    136
+   ],
+   [
+    "squiggle",
+    66
+   ],
+   [
+    "boomerang",
+    44
+   ],
+   [
+    "stairs",
+    39
+   ],
+   [
+    "triangle",
+    31
+   ]
+  ]
+ },
+ "top_concrete": {
+  "n": 2000,
+  "clip_top1_agrees": 0.029,
+  "clip_top5_agrees": 0.083,
+  "median_rank": 70.0,
+  "chance_top5_label_shuffle": 0.0175,
+  "chance_top5_uniform": 0.014492753623188406,
+  "cnn_prob_range": [
+   0.9950212836265564,
+   0.9998764991760254
+  ],
+  "clip_favourite_labels": [
+   [
+    "zigzag",
+    748
+   ],
+   [
+    "paper clip",
+    378
+   ],
+   [
+    "scorpion",
+    305
+   ],
+   [
+    "see saw",
+    137
+   ],
+   [
+    "squiggle",
+    66
+   ],
+   [
+    "boomerang",
+    44
+   ],
+   [
+    "stairs",
+    39
+   ],
+   [
+    "triangle",
+    31
+   ]
+  ]
+ },
+ "random": {
+  "n": 2000,
+  "clip_top1_agrees": 0.0235,
+  "clip_top5_agrees": 0.0775,
+  "median_rank": 96.0,
+  "chance_top5_label_shuffle": 0.0315,
+  "chance_top5_uniform": 0.014492753623188406,
+  "cnn_prob_range": [
+   0.044430769979953766,
+   0.9987671375274658
+  ],
+  "clip_favourite_labels": [
+   [
+    "zigzag",
+    479
+   ],
+   [
+    "paper clip",
+    413
+   ],
+   [
+    "see saw",
+    262
+   ],
+   [
+    "scorpion",
+    257
+   ],
+   [
+    "squiggle",
+    116
+   ],
+   [
+    "boomerang",
+    88
+   ],
+   [
+    "triangle",
+    49
+   ],
+   [
+    "stairs",
+    28
+   ]
+  ]
+ }
+}

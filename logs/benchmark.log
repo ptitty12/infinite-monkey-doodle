@@ -1,0 +1,4 @@
+baseline {"generate_walks_per_s": 1472719, "render_walks_per_s": 121205, "score_walks_per_s": 31144, "end_to_end_walks_per_s": 24367, "mean_points_per_walk": 261}
+short {"generate_walks_per_s": 8692515, "render_walks_per_s": 259488, "score_walks_per_s": 31397, "end_to_end_walks_per_s": 27918, "mean_points_per_walk": 33}
+persistent {"generate_walks_per_s": 1612030, "render_walks_per_s": 161630, "score_walks_per_s": 31398, "end_to_end_walks_per_s": 25869, "mean_points_per_walk": 261}
+smooth {"generate_walks_per_s": 878392, "render_walks_per_s": 147640, "score_walks_per_s": 31400, "end_to_end_walks_per_s": 25152, "mean_points_per_walk": 261}

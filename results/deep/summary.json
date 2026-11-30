@@ -1,0 +1,20 @@
+{
+ "strokes_straight": {
+  "searched": 1000000,
+  "coverage": {
+   "target": [
+    0,
+    1000000
+   ],
+   "classes": [
+    0,
+    1000000
+   ]
+  },
+  "scored_by_clip": 58212,
+  "agree": 3214,
+  "agree_concrete": 2321,
+  "categories_with_agreement": 62,
+  "new_this_pass": 58212
+ }
+}

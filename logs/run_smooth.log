@@ -1,0 +1,21 @@
+[smooth]    50,000/1,000,000  gen 0.05s render 0.33s score 1.65s  best so far p=0.999794
+[smooth]   100,000/1,000,000  gen 0.07s render 0.31s score 1.59s  best so far p=0.999657
+[smooth]   150,000/1,000,000  gen 0.07s render 0.32s score 1.59s  best so far p=0.999695
+[smooth]   200,000/1,000,000  gen 0.06s render 0.36s score 1.59s  best so far p=0.999703
+[smooth]   250,000/1,000,000  gen 0.06s render 0.32s score 1.59s  best so far p=0.999832
+[smooth]   300,000/1,000,000  gen 0.07s render 0.35s score 1.59s  best so far p=0.999794
+[smooth]   350,000/1,000,000  gen 0.07s render 0.33s score 1.59s  best so far p=0.999536
+[smooth]   400,000/1,000,000  gen 0.07s render 0.32s score 1.59s  best so far p=0.999542
+[smooth]   450,000/1,000,000  gen 0.06s render 0.34s score 1.59s  best so far p=0.999744
+[smooth]   500,000/1,000,000  gen 0.07s render 0.38s score 1.66s  best so far p=0.999857
+[smooth]   550,000/1,000,000  gen 0.04s render 0.34s score 1.60s  best so far p=0.999797
+[smooth]   600,000/1,000,000  gen 0.07s render 0.33s score 1.60s  best so far p=0.999821
+[smooth]   650,000/1,000,000  gen 0.07s render 0.34s score 1.59s  best so far p=0.999728
+[smooth]   700,000/1,000,000  gen 0.07s render 0.34s score 1.59s  best so far p=0.999790
+[smooth]   750,000/1,000,000  gen 0.07s render 0.33s score 1.59s  best so far p=0.999699
+[smooth]   800,000/1,000,000  gen 0.07s render 0.36s score 1.59s  best so far p=0.999643
+[smooth]   850,000/1,000,000  gen 0.07s render 0.34s score 1.59s  best so far p=0.999689
+[smooth]   900,000/1,000,000  gen 0.04s render 0.33s score 1.59s  best so far p=0.999929
+[smooth]   950,000/1,000,000  gen 0.07s render 0.32s score 1.59s  best so far p=0.999648
+[smooth] 1,000,000/1,000,000  gen 0.07s render 0.32s score 1.59s  best so far p=0.999655
+{"gen_s": 1.3420379161834717, "render_s": 6.712552785873413, "score_s": 31.974772214889526, "total_pipeline": 40.02936291694641, "walks_per_s": 24981.66163860306}

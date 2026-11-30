@@ -1,0 +1,30 @@
+{
+ "all": {
+  "n": 20000,
+  "mean_stability": 0.7058744108188856,
+  "median_stability": 0.8430167100547502,
+  "quantiles_stability": {
+   "0.1": 0.1520271611205923,
+   "0.25": 0.5104701636325142,
+   "0.5": 0.8430167100547502,
+   "0.75": 0.9630298856645823,
+   "0.9": 0.9868251902361711
+  },
+  "frac_perturbations_still_>=0.5_mean": 0.7322604166666666,
+  "note": "random held-out real sketches, stability of their TRUE label"
+ },
+ "confident": {
+  "n": 11522,
+  "mean_stability": 0.916216171840511,
+  "median_stability": 0.9522274294868112,
+  "quantiles_stability": {
+   "0.1": 0.7873138522574057,
+   "0.25": 0.8863106987749536,
+   "0.5": 0.9522274294868112,
+   "0.75": 0.982442008331418,
+   "0.9": 0.9905689433217049
+  },
+  "frac_perturbations_still_>=0.5_mean": 0.9553535265868195,
+  "note": "held-out real sketches whose unperturbed true-label prob >= 0.9 (selection-matched reference for high-scoring walks)"
+ }
+}

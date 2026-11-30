@@ -1,0 +1,5 @@
+[baseline] scored 38,243 walks in 40s; CLIP top-1 agrees 1.148%, top-3 4.338%
+[short] scored 82,642 walks in 83s; CLIP top-1 agrees 2.052%, top-3 4.765%
+[persistent] scored 80,113 walks in 84s; CLIP top-1 agrees 1.649%, top-3 3.555%
+[smooth] scored 164,523 walks in 173s; CLIP top-1 agrees 0.427%, top-3 5.535%
+17,551 two-model agreement candidates

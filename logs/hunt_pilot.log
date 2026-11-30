@@ -1,0 +1,9 @@
+[baseline]     1,000,000 drawings  24,962/s  best monkey p=0.899872  >=0.9: 0  >=0.99: 0  top-1 monkey: 279
+[short]     1,000,000 drawings  27,771/s  best monkey p=0.964626  >=0.9: 5  >=0.99: 0  top-1 monkey: 719
+[persistent]     1,000,000 drawings  26,255/s  best monkey p=0.845778  >=0.9: 0  >=0.99: 0  top-1 monkey: 74
+[smooth]     1,000,000 drawings  25,728/s  best monkey p=0.998946  >=0.9: 814  >=0.99: 26  top-1 monkey: 16,392
+[lift]     1,000,000 drawings  27,435/s  best monkey p=0.993999  >=0.9: 1  >=0.99: 1  top-1 monkey: 134
+[strokes_smooth]     1,000,000 drawings  27,961/s  best monkey p=0.998541  >=0.9: 345  >=0.99: 13  top-1 monkey: 8,039
+[strokes_straight]     1,000,000 drawings  26,781/s  best monkey p=0.010111  >=0.9: 0  >=0.99: 0  top-1 monkey: 0
+[primitives]     1,000,000 drawings  27,083/s  best monkey p=0.998233  >=0.9: 109  >=0.99: 4  top-1 monkey: 4,022
+[primitives_mirror]     1,000,000 drawings  26,974/s  best monkey p=0.998600  >=0.9: 298  >=0.99: 25  top-1 monkey: 5,386

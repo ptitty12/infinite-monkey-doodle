@@ -1,0 +1,3 @@
+real-sketch top1 0.8212 top3 0.9498 ECE 0.0212
+precision_at {"0.5": {"coverage": 0.9086405797101449, "precision": 0.8683444929676759}, "0.9": {"coverage": 0.5966811594202899, "precision": 0.9673629496490248}, "0.99": {"coverage": 0.17050724637681158, "precision": 0.9954781130471738}}
+worst classes [('marker', 0.4345), ('garden hose', 0.4355), ('cup', 0.446), ('pool', 0.455), ('bear', 0.458), ('hurricane', 0.47), ('truck', 0.494), ('oven', 0.506)]

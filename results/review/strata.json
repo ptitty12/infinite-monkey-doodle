@@ -1,0 +1,18 @@
+{
+ "baseline": {
+  "n_walks": 1000000,
+  "n_p90_concrete": 38243
+ },
+ "short": {
+  "n_walks": 1000000,
+  "n_p90_concrete": 82642
+ },
+ "persistent": {
+  "n_walks": 1000000,
+  "n_p90_concrete": 80113
+ },
+ "smooth": {
+  "n_walks": 1000000,
+  "n_p90_concrete": 164523
+ }
+}

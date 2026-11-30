@@ -1,0 +1,395 @@
+{
+ "run": "baseline",
+ "config": {
+  "name": "baseline",
+  "canvas": 128.0,
+  "min_steps": 20,
+  "max_steps": 500,
+  "step_len": 4.0,
+  "mode": "lattice",
+  "n_dirs": 8,
+  "p_keep": 0.0,
+  "turn_std_deg": 30.0,
+  "boundary": "resample",
+  "master_seed": 20261129
+ },
+ "n_walks": 1000000,
+ "counts": {
+  "generated": 1000000,
+  "scored": 1000000,
+  "rejected": 0
+ },
+ "timing_s": {
+  "gen_s": 0.7128889560699463,
+  "render_s": 8.185579299926758,
+  "score_s": 31.8888680934906,
+  "total_pipeline": 40.787336349487305,
+  "walks_per_s": 24517.4137244824
+ },
+ "hardware": {
+  "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "os": "Windows-11-10.0.26200-SP0"
+ },
+ "versions": {
+  "python": "3.12.10",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.5.4",
+  "numba": "0.68.1"
+ },
+ "p1_quantiles": {
+  "0.5": 0.4953495021309915,
+  "0.9": 0.8137573667503689,
+  "0.99": 0.9587838782928706,
+  "0.999": 0.9900588257284982,
+  "0.9999": 0.9970985463418942
+ },
+ "p1_max": 0.9997444805883478,
+ "thresholds": {
+  "0.5": {
+   "any_class": {
+    "count": 492550,
+    "per_million": 492550.0,
+    "ci95_per_million": [
+     491570.13929250016,
+     493529.91794711986
+    ]
+   },
+   "concrete_only": {
+    "count": 492005,
+    "per_million": 492005.0,
+    "ci95_per_million": [
+     491025.15788638865,
+     492984.90354055923
+    ]
+   }
+  },
+  "0.9": {
+   "any_class": {
+    "count": 38264,
+    "per_million": 38264.0,
+    "ci95_per_million": [
+     37889.777827922844,
+     38641.76976848391
+    ]
+   },
+   "concrete_only": {
+    "count": 38243,
+    "per_million": 38243.0,
+    "ci95_per_million": [
+     37868.876993102494,
+     38620.67076465083
+    ]
+   }
+  },
+  "0.99": {
+   "any_class": {
+    "count": 1008,
+    "per_million": 1008.0,
+    "ci95_per_million": [
+     947.6908067246569,
+     1072.1430338816608
+    ]
+   },
+   "concrete_only": {
+    "count": 1008,
+    "per_million": 1008.0,
+    "ci95_per_million": [
+     947.6908067246569,
+     1072.1430338816608
+    ]
+   }
+  },
+  "0.999": {
+   "any_class": {
+    "count": 11,
+    "per_million": 11.0,
+    "ci95_per_million": [
+     6.142383687855642,
+     19.69911703943516
+    ]
+   },
+   "concrete_only": {
+    "count": 11,
+    "per_million": 11.0,
+    "ci95_per_million": [
+     6.142383687855642,
+     19.69911703943516
+    ]
+   }
+  },
+  "real_pctl>=0.5 & concrete": {
+   "count": 228304,
+   "per_million": 228304.0,
+   "ci95_per_million": [
+    227482.35515805642,
+    229127.73232863142
+   ]
+  },
+  "p>=0.9 & real_pctl>=0.5 & concrete": {
+   "count": 31360,
+   "per_million": 31360.0,
+   "ci95_per_million": [
+    31020.19038376938,
+    31703.410257246393
+   ]
+  }
+ },
+ "n_classes_ever_top1": 270,
+ "top_predicted_classes": [
+  [
+   "camouflage",
+   446866
+  ],
+  [
+   "tornado",
+   131291
+  ],
+  [
+   "blackberry",
+   86911
+  ],
+  [
+   "dragon",
+   49991
+  ],
+  [
+   "garden",
+   28079
+  ],
+  [
+   "hurricane",
+   25452
+  ],
+  [
+   "campfire",
+   24931
+  ],
+  [
+   "grapes",
+   24046
+  ],
+  [
+   "bush",
+   19632
+  ],
+  [
+   "scorpion",
+   14883
+  ],
+  [
+   "hedgehog",
+   13530
+  ],
+  [
+   "beard",
+   12582
+  ],
+  [
+   "snowflake",
+   9142
+  ],
+  [
+   "raccoon",
+   9038
+  ],
+  [
+   "necklace",
+   8275
+  ],
+  [
+   "bracelet",
+   6966
+  ],
+  [
+   "telephone",
+   6008
+  ],
+  [
+   "lightning",
+   5609
+  ],
+  [
+   "lobster",
+   5377
+  ],
+  [
+   "squirrel",
+   5306
+  ]
+ ],
+ "top_classes_at_p>=0.9": [
+  [
+   "camouflage",
+   23035
+  ],
+  [
+   "dragon",
+   4640
+  ],
+  [
+   "campfire",
+   2178
+  ],
+  [
+   "garden",
+   1505
+  ],
+  [
+   "blackberry",
+   896
+  ],
+  [
+   "hedgehog",
+   823
+  ],
+  [
+   "scorpion",
+   713
+  ],
+  [
+   "beard",
+   593
+  ],
+  [
+   "lightning",
+   533
+  ],
+  [
+   "kangaroo",
+   494
+  ],
+  [
+   "mermaid",
+   368
+  ],
+  [
+   "windmill",
+   283
+  ],
+  [
+   "snowflake",
+   270
+  ],
+  [
+   "necklace",
+   234
+  ],
+  [
+   "grapes",
+   151
+  ],
+  [
+   "grass",
+   138
+  ],
+  [
+   "telephone",
+   123
+  ],
+  [
+   "feather",
+   116
+  ],
+  [
+   "bulldozer",
+   105
+  ],
+  [
+   "tornado",
+   98
+  ]
+ ],
+ "by_steps": [
+  {
+   "steps": [
+    20,
+    49
+   ],
+   "n": 62304,
+   "mean_p1": 0.4780368033602915,
+   "rate_p>=0.9_per_million": 74730.35439137134,
+   "rate_concrete_p>=0.9_per_million": 74393.29738058551,
+   "mean_ink": 0.1613022055329576
+  },
+  {
+   "steps": [
+    50,
+    99
+   ],
+   "n": 103766,
+   "mean_p1": 0.5057368176440703,
+   "rate_p>=0.9_per_million": 66543.95466723204,
+   "rate_concrete_p>=0.9_per_million": 66543.95466723204,
+   "mean_ink": 0.199517440288576
+  },
+  {
+   "steps": [
+    100,
+    199
+   ],
+   "n": 208593,
+   "mean_p1": 0.5086441422709194,
+   "rate_p>=0.9_per_million": 45260.38745307848,
+   "rate_concrete_p>=0.9_per_million": 45260.38745307848,
+   "mean_ink": 0.23270950419428474
+  },
+  {
+   "steps": [
+    200,
+    299
+   ],
+   "n": 207629,
+   "mean_p1": 0.5150542936235433,
+   "rate_p>=0.9_per_million": 31965.669535565845,
+   "rate_concrete_p>=0.9_per_million": 31965.669535565845,
+   "mean_ink": 0.2575260137715777
+  },
+  {
+   "steps": [
+    300,
+    399
+   ],
+   "n": 207873,
+   "mean_p1": 0.522341509414093,
+   "rate_p>=0.9_per_million": 26054.36973536727,
+   "rate_concrete_p>=0.9_per_million": 26054.36973536727,
+   "mean_ink": 0.2740360340442617
+  },
+  {
+   "steps": [
+    400,
+    500
+   ],
+   "n": 209835,
+   "mean_p1": 0.5310457956208608,
+   "rate_p>=0.9_per_million": 24824.266685729264,
+   "rate_concrete_p>=0.9_per_million": 24824.266685729264,
+   "mean_ink": 0.2871812393261558
+  }
+ ],
+ "winner_overall": {
+  "index": 263468,
+  "label": "dragon",
+  "prob": 0.9997444805883478,
+  "real_sketch_percentile": 0.996,
+  "steps": 42,
+  "seed64": "10252306537689416785"
+ },
+ "winner_concrete": {
+  "index": 263468,
+  "label": "dragon",
+  "prob": 0.9997444805883478,
+  "real_sketch_percentile": 0.996,
+  "steps": 42,
+  "seed64": "10252306537689416785"
+ },
+ "winner_concrete_by_real_pctl": {
+  "index": 127348,
+  "label": "tornado",
+  "prob": 0.9479386827184103,
+  "real_sketch_percentile": 0.9985,
+  "steps": 210,
+  "seed64": "5662552574856727757"
+ }
+}

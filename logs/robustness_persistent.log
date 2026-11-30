@@ -1,0 +1,5 @@
+real sketches: {"all": {"n": 20000, "median_stability": 0.8430167100547502}, "confident": {"n": 11522, "median_stability": 0.9522274294868112}}
+top100 median stability 0.987 (confident real sketches 0.952, all real 0.843); share >= confident-real median: 0.89
+top100_concrete median stability 0.987 (confident real sketches 0.952, all real 0.843); share >= confident-real median: 0.89
+top100_concrete_by_real_pctl median stability 0.976 (confident real sketches 0.952, all real 0.843); share >= confident-real median: 0.68
+best_per_class median stability 0.741 (confident real sketches 0.952, all real 0.843); share >= confident-real median: 0.15

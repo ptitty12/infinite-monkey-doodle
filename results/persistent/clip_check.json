@@ -1,0 +1,154 @@
+{
+ "clip_model": "ViT-B-16/laion2b_s34b_b88k",
+ "templates": [
+  "a doodle of a {}.",
+  "a simple line drawing of a {}.",
+  "a black and white sketch of a {}.",
+  "a quick pen sketch of a {}.",
+  "a child's drawing of a {}."
+ ],
+ "real_sketches": {
+  "n": 6900,
+  "top1": 0.22695652173913045,
+  "top5": 0.4339130434782609,
+  "median_rank_true": 9.0
+ },
+ "top_all": {
+  "n": 2000,
+  "clip_top1_agrees": 0.016,
+  "clip_top5_agrees": 0.0525,
+  "median_rank": 79.0,
+  "chance_top5_label_shuffle": 0.007,
+  "chance_top5_uniform": 0.014492753623188406,
+  "cnn_prob_range": [
+   0.9948495030403137,
+   0.9997527003288269
+  ],
+  "clip_favourite_labels": [
+   [
+    "paper clip",
+    470
+   ],
+   [
+    "see saw",
+    371
+   ],
+   [
+    "ladder",
+    223
+   ],
+   [
+    "square",
+    200
+   ],
+   [
+    "zigzag",
+    177
+   ],
+   [
+    "scorpion",
+    65
+   ],
+   [
+    "map",
+    54
+   ],
+   [
+    "rifle",
+    40
+   ]
+  ]
+ },
+ "top_concrete": {
+  "n": 2000,
+  "clip_top1_agrees": 0.016,
+  "clip_top5_agrees": 0.0525,
+  "median_rank": 79.0,
+  "chance_top5_label_shuffle": 0.006,
+  "chance_top5_uniform": 0.014492753623188406,
+  "cnn_prob_range": [
+   0.9948495030403137,
+   0.9997527003288269
+  ],
+  "clip_favourite_labels": [
+   [
+    "paper clip",
+    470
+   ],
+   [
+    "see saw",
+    371
+   ],
+   [
+    "ladder",
+    223
+   ],
+   [
+    "square",
+    200
+   ],
+   [
+    "zigzag",
+    177
+   ],
+   [
+    "scorpion",
+    65
+   ],
+   [
+    "map",
+    54
+   ],
+   [
+    "rifle",
+    40
+   ]
+  ]
+ },
+ "random": {
+  "n": 2000,
+  "clip_top1_agrees": 0.015,
+  "clip_top5_agrees": 0.052,
+  "median_rank": 106.0,
+  "chance_top5_label_shuffle": 0.0165,
+  "chance_top5_uniform": 0.014492753623188406,
+  "cnn_prob_range": [
+   0.06404747813940048,
+   0.9972468018531799
+  ],
+  "clip_favourite_labels": [
+   [
+    "see saw",
+    828
+   ],
+   [
+    "paper clip",
+    349
+   ],
+   [
+    "ladder",
+    126
+   ],
+   [
+    "zigzag",
+    91
+   ],
+   [
+    "rifle",
+    45
+   ],
+   [
+    "square",
+    45
+   ],
+   [
+    "scorpion",
+    37
+   ],
+   [
+    "saw",
+    34
+   ]
+  ]
+ }
+}

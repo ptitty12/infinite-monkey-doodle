@@ -1,0 +1,132 @@
+{
+ "p1_max": 0.999761042494754,
+ "p1_quantiles": {
+  "0.5": 0.4717403732677059,
+  "0.9": 0.8958008234307545,
+  "0.99": 0.9864937434479214,
+  "0.999": 0.996280017649267,
+  "0.9999": 0.9986328729111876
+ },
+ "winner_overall": {
+  "index": 976398,
+  "label": "frog",
+  "prob": 0.999761042494754,
+  "real_sketch_percentile": 0.9945,
+  "steps": 187,
+  "seed64": "743770383030425722"
+ },
+ "winner_concrete": {
+  "index": 976398,
+  "label": "frog",
+  "prob": 0.999761042494754,
+  "real_sketch_percentile": 0.9945,
+  "steps": 187,
+  "seed64": "743770383030425722"
+ },
+ "winner_concrete_by_real_pctl": {
+  "index": 125528,
+  "label": "drums",
+  "prob": 0.9997243449227158,
+  "real_sketch_percentile": 1.0,
+  "steps": 325,
+  "seed64": "13014193129088821505"
+ },
+ "n_classes_ever_top1": 326
+}
+{
+ "0.5": {
+  "any_class": {
+   "count": 465481,
+   "per_million": 465481.0,
+   "ci95_per_million": [
+    464503.47272633837,
+    466458.7924890235
+   ]
+  },
+  "concrete_only": {
+   "count": 408378,
+   "per_million": 408378.0,
+   "ci95_per_million": [
+    407414.94764636457,
+    409341.7563010815
+   ]
+  }
+ },
+ "0.9": {
+  "any_class": {
+   "count": 96508,
+   "per_million": 96508.0,
+   "ci95_per_million": [
+    95930.78725002357,
+    97088.31284780146
+   ]
+  },
+  "concrete_only": {
+   "count": 93837,
+   "per_million": 93837.0,
+   "ci95_per_million": [
+    93267.01972399505,
+    94410.10089557838
+   ]
+  }
+ },
+ "0.99": {
+  "any_class": {
+   "count": 6262,
+   "per_million": 6262.0,
+   "ci95_per_million": [
+    6109.271493908806,
+    6418.521979319786
+   ]
+  },
+  "concrete_only": {
+   "count": 6259,
+   "per_million": 6259.0,
+   "ci95_per_million": [
+    6106.308309790025,
+    6415.4851864880775
+   ]
+  }
+ },
+ "0.999": {
+  "any_class": {
+   "count": 39,
+   "per_million": 39.0,
+   "ci95_per_million": [
+    28.53093537108785,
+    53.310350227429375
+   ]
+  },
+  "concrete_only": {
+   "count": 39,
+   "per_million": 39.0,
+   "ci95_per_million": [
+    28.53093537108785,
+    53.310350227429375
+   ]
+  }
+ },
+ "real_pctl>=0.5 & concrete": {
+  "count": 92879,
+  "per_million": 92879.0,
+  "ci95_per_million": [
+   92311.64785078754,
+   93449.48012926319
+  ]
+ },
+ "p>=0.9 & real_pctl>=0.5 & concrete": {
+  "count": 55488,
+  "per_million": 55488.0,
+  "ci95_per_million": [
+   55041.001856967276,
+   55938.41340451105
+  ]
+ }
+}
+targets: {"monkey": {"max": 0.998599704652822, "argmax": 337024, "rate_per_million": {"0.5": 2133.0, "0.9": 298.0, "0.99": 25.0, "0.999": 0.0}, "top1_rate_per_million": 5386.0, "real_pctl_of_best": 0.995}}
+top predicted: [['bracelet', 72130], ['circle', 58759], ['blueberry', 52046], ['peas', 48103], ['drums', 34649], ['squiggle', 34301], ['dumbbell', 30547], ['line', 28429], ['moustache', 24947], ['motorbike', 23492]]
+top at p>=0.9: [['bracelet', 17325], ['peas', 7450], ['scissors', 4690], ['moustache', 4413], ['necklace', 4259], ['alarm clock', 4223], ['drums', 3708], ['blueberry', 2881], ['eye', 2837], ['smiley face', 2585]]
+{'steps': [2, 2], 'bin_by': 'strokes', 'n': 250006, 'mean_p1': 0.5331587125585975, 'rate_p>=0.9_per_million': 100413.59007383822, 'rate_concrete_p>=0.9_per_million': 91953.79310896539, 'mean_ink': 0.09012955451154134}
+{'steps': [4, 4], 'bin_by': 'strokes', 'n': 249643, 'mean_p1': 0.5175004008079195, 'rate_p>=0.9_per_million': 110297.5048369071, 'rate_concrete_p>=0.9_per_million': 109360.1663175014, 'mean_ink': 0.1343801021833788}
+{'steps': [6, 6], 'bin_by': 'strokes', 'n': 250720, 'mean_p1': 0.5068122461266746, 'rate_p>=0.9_per_million': 96099.23420548819, 'rate_concrete_p>=0.9_per_million': 95273.61199744735, 'mean_ink': 0.17763410147086936}
+{'steps': [8, 8], 'bin_by': 'strokes', 'n': 249631, 'mean_p1': 0.48919992496363274, 'rate_p>=0.9_per_million': 79216.92418008982, 'rate_concrete_p>=0.9_per_million': 78756.2442164635, 'mean_ink': 0.2173347369995457}

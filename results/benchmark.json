@@ -1,0 +1,37 @@
+{
+ "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+ "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+ "numba_threads": 28,
+ "n": 200000,
+ "chunk": 50000,
+ "configs": {
+  "baseline": {
+   "generate_walks_per_s": 1472719.3485671417,
+   "render_walks_per_s": 121204.97380382316,
+   "score_walks_per_s": 31143.87869288452,
+   "end_to_end_walks_per_s": 24367.33801115193,
+   "mean_points_per_walk": 260.725905
+  },
+  "short": {
+   "generate_walks_per_s": 8692515.224945033,
+   "render_walks_per_s": 259488.3201297139,
+   "score_walks_per_s": 31396.636026212105,
+   "end_to_end_walks_per_s": 27917.890300581217,
+   "mean_points_per_walk": 33.468835
+  },
+  "persistent": {
+   "generate_walks_per_s": 1612029.6112915114,
+   "render_walks_per_s": 161630.3328366926,
+   "score_walks_per_s": 31397.855444884248,
+   "end_to_end_walks_per_s": 25868.802102095662,
+   "mean_points_per_walk": 260.725905
+  },
+  "smooth": {
+   "generate_walks_per_s": 878391.5247215631,
+   "render_walks_per_s": 147640.2438295165,
+   "score_walks_per_s": 31399.93173005565,
+   "end_to_end_walks_per_s": 25151.62120348089,
+   "mean_points_per_walk": 260.725905
+  }
+ }
+}

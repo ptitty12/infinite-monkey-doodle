@@ -1,0 +1,134 @@
+{
+ "p1_max": 0.9993719233304448,
+ "p1_quantiles": {
+  "0.5": 0.4675422783581739,
+  "0.9": 0.8970993707164948,
+  "0.99": 0.981208115916867,
+  "0.999": 0.9939215007860515,
+  "0.9999": 0.9972711382192089
+ },
+ "winner_overall": {
+  "index": 895018,
+  "label": "waterslide",
+  "prob": 0.9993719233304448,
+  "real_sketch_percentile": 0.998,
+  "steps": 10,
+  "seed64": "12662104824837370346"
+ },
+ "winner_concrete": {
+  "index": 895018,
+  "label": "waterslide",
+  "prob": 0.9993719233304448,
+  "real_sketch_percentile": 0.998,
+  "steps": 10,
+  "seed64": "12662104824837370346"
+ },
+ "winner_concrete_by_real_pctl": {
+  "index": 28060,
+  "label": "nail",
+  "prob": 0.9992030063421558,
+  "real_sketch_percentile": 0.9995,
+  "steps": 8,
+  "seed64": "739993373205961429"
+ },
+ "n_classes_ever_top1": 248
+}
+{
+ "0.5": {
+  "any_class": {
+   "count": 461698,
+   "per_million": 461698.0,
+   "ci95_per_million": [
+    460721.028641612,
+    462675.26563918387
+   ]
+  },
+  "concrete_only": {
+   "count": 368227,
+   "per_million": 368227.0,
+   "ci95_per_million": [
+    367282.1540044865,
+    369172.85842993774
+   ]
+  }
+ },
+ "0.9": {
+  "any_class": {
+   "count": 97170,
+   "per_million": 97170.0,
+   "ci95_per_million": [
+    96591.0158953528,
+    97752.0791162134
+   ]
+  },
+  "concrete_only": {
+   "count": 65757,
+   "per_million": 65757.0,
+   "ci95_per_million": [
+    65272.86682895976,
+    66244.46953404085
+   ]
+  }
+ },
+ "0.99": {
+  "any_class": {
+   "count": 3176,
+   "per_million": 3176.0,
+   "ci95_per_million": [
+    3067.6100537985,
+    3288.207129694208
+   ]
+  },
+  "concrete_only": {
+   "count": 2758,
+   "per_million": 2758.0,
+   "ci95_per_million": [
+    2657.102028162499,
+    2862.7183668954704
+   ]
+  }
+ },
+ "0.999": {
+  "any_class": {
+   "count": 4,
+   "per_million": 4.0,
+   "ci95_per_million": [
+    1.5554977945430997,
+    10.286056714941093
+   ]
+  },
+  "concrete_only": {
+   "count": 4,
+   "per_million": 4.0,
+   "ci95_per_million": [
+    1.5554977945430997,
+    10.286056714941093
+   ]
+  }
+ },
+ "real_pctl>=0.5 & concrete": {
+  "count": 20450,
+  "per_million": 20450.0,
+  "ci95_per_million": [
+   20174.43053189168,
+   20729.25393251407
+  ]
+ },
+ "p>=0.9 & real_pctl>=0.5 & concrete": {
+  "count": 13824,
+  "per_million": 13824.0,
+  "ci95_per_million": [
+   13597.010909787941,
+   14054.724463305445
+  ]
+ }
+}
+targets: {"monkey": {"max": 0.010111210816358407, "argmax": 362164, "rate_per_million": {"0.5": 0.0, "0.9": 0.0, "0.99": 0.0, "0.999": 0.0}, "top1_rate_per_million": 0.0, "real_pctl_of_best": 0.0255}}
+top predicted: [['star', 157516], ['snowflake', 126213], ['windmill', 69193], ['line', 65143], ['zigzag', 64116], ['campfire', 44032], ['lightning', 31235], ['stitches', 25965], ['elbow', 22557], ['tent', 22205]]
+top at p>=0.9: [['line', 21527], ['star', 16700], ['windmill', 10644], ['snowflake', 9159], ['zigzag', 8107], ['campfire', 2875], ['lightning', 2603], ['elbow', 2061], ['tent', 1803], ['stitches', 1760]]
+{'steps': [1, 1], 'bin_by': 'strokes', 'n': 166443, 'mean_p1': 0.5994614545763484, 'rate_p>=0.9_per_million': 202027.12039557085, 'rate_concrete_p>=0.9_per_million': 46508.41429197983, 'mean_ink': 0.07668439202147563}
+{'steps': [2, 2], 'bin_by': 'strokes', 'n': 167153, 'mean_p1': 0.5083083715471222, 'rate_p>=0.9_per_million': 95206.18834241683, 'rate_concrete_p>=0.9_per_million': 72681.91417443899, 'mean_ink': 0.11936810695959503}
+{'steps': [3, 3], 'bin_by': 'strokes', 'n': 166053, 'mean_p1': 0.4926948060999569, 'rate_p>=0.9_per_million': 87333.56217593179, 'rate_concrete_p>=0.9_per_million': 79342.13775119992, 'mean_ink': 0.16087900612824976}
+{'steps': [4, 4], 'bin_by': 'strokes', 'n': 167354, 'mean_p1': 0.4762366190846462, 'rate_p>=0.9_per_million': 69959.48707530145, 'rate_concrete_p>=0.9_per_million': 67945.7915556246, 'mean_ink': 0.19933282858167722}
+{'steps': [5, 5], 'bin_by': 'strokes', 'n': 166701, 'mean_p1': 0.4684715889637107, 'rate_p>=0.9_per_million': 62507.123532552294, 'rate_concrete_p>=0.9_per_million': 62009.22609942352, 'mean_ink': 0.23445078217939838}
+{'steps': [6, 6], 'bin_by': 'strokes', 'n': 166296, 'mean_p1': 0.4763414059592296, 'rate_p>=0.9_per_million': 66147.11117525377, 'rate_concrete_p>=0.9_per_million': 66050.89719536249, 'mean_ink': 0.2663143464610215}

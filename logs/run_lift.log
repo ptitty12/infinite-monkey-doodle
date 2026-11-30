@@ -1,0 +1,21 @@
+[lift]    50,000/1,000,000  gen 0.01s render 0.22s score 1.66s  best p=0.999528 best monkey p=0.569076
+[lift]   100,000/1,000,000  gen 0.03s render 0.25s score 1.59s  best p=0.999540 best monkey p=0.371175
+[lift]   150,000/1,000,000  gen 0.02s render 0.24s score 1.58s  best p=0.997475 best monkey p=0.817567
+[lift]   200,000/1,000,000  gen 0.02s render 0.24s score 1.59s  best p=0.999630 best monkey p=0.443720
+[lift]   250,000/1,000,000  gen 0.02s render 0.24s score 1.59s  best p=0.997480 best monkey p=0.381999
+[lift]   300,000/1,000,000  gen 0.02s render 0.25s score 1.80s  best p=0.998554 best monkey p=0.565460
+[lift]   350,000/1,000,000  gen 0.03s render 0.25s score 2.66s  best p=0.996514 best monkey p=0.603078
+[lift]   400,000/1,000,000  gen 0.02s render 0.25s score 2.89s  best p=0.997280 best monkey p=0.324751
+[lift]   450,000/1,000,000  gen 0.03s render 0.31s score 3.33s  best p=0.999565 best monkey p=0.568405
+[lift]   500,000/1,000,000  gen 0.03s render 0.28s score 3.16s  best p=0.996651 best monkey p=0.462615
+[lift]   550,000/1,000,000  gen 0.02s render 0.29s score 3.51s  best p=0.997552 best monkey p=0.630318
+[lift]   600,000/1,000,000  gen 0.03s render 0.28s score 3.11s  best p=0.998241 best monkey p=0.600422
+[lift]   650,000/1,000,000  gen 0.02s render 0.28s score 3.18s  best p=0.998179 best monkey p=0.800644
+[lift]   700,000/1,000,000  gen 0.03s render 0.27s score 3.79s  best p=0.999172 best monkey p=0.993999
+[lift]   750,000/1,000,000  gen 0.02s render 0.27s score 2.87s  best p=0.997266 best monkey p=0.726662
+[lift]   800,000/1,000,000  gen 0.02s render 0.30s score 3.20s  best p=0.998745 best monkey p=0.419858
+[lift]   850,000/1,000,000  gen 0.02s render 0.30s score 3.78s  best p=0.997769 best monkey p=0.592083
+[lift]   900,000/1,000,000  gen 0.02s render 0.26s score 2.99s  best p=0.999748 best monkey p=0.796630
+[lift]   950,000/1,000,000  gen 0.02s render 0.27s score 3.29s  best p=0.998478 best monkey p=0.401209
+[lift] 1,000,000/1,000,000  gen 0.02s render 0.29s score 3.60s  best p=0.998271 best monkey p=0.435203
+{"gen_s": 0.4751095771789551, "render_s": 5.329030990600586, "score_s": 55.18157172203064, "total_pipeline": 60.98571228981018, "walks_per_s": 16397.28327264426}

@@ -1,0 +1,6 @@
+[lift] scored 16,474 walks in 42s; CLIP top-1 agrees 2.634%, top-3 9.858%
+[strokes_smooth] scored 64,953 walks in 162s; CLIP top-1 agrees 2.005%, top-3 9.966%
+[strokes_straight] scored 65,757 walks in 164s; CLIP top-1 agrees 9.529%, top-3 20.200%
+[primitives] scored 53,974 walks in 135s; CLIP top-1 agrees 8.693%, top-3 22.138%
+[primitives_mirror] scored 93,837 walks in 235s; CLIP top-1 agrees 14.975%, top-3 36.003%
+84,664 two-model agreement candidates

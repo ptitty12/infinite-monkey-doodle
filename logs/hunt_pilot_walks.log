@@ -1,0 +1,12 @@
+[curl]     1,000,000 drawings  25,397/s  best monkey p=0.997979  >=0.9: 767  >=0.99: 30  top-1 monkey: 18,856
+[curl_lift]     1,000,000 drawings  25,847/s  best monkey p=0.996633  >=0.9: 1,234  >=0.99: 51  top-1 monkey: 24,994
+[rorschach]     1,000,000 drawings  25,559/s  best monkey p=0.999220  >=0.9: 1,389  >=0.99: 96  top-1 monkey: 14,173
+[rorschach_lift]     1,000,000 drawings  24,884/s  best monkey p=0.998903  >=0.9: 955  >=0.99: 61  top-1 monkey: 11,014
+[curl] searched 1,000,000; top 2000 candidates: CLIP ranks monkey #1 for 53, top-5 for 417; best CNN p 0.9980
+[curl_lift] searched 1,000,000; top 2000 candidates: CLIP ranks monkey #1 for 77, top-5 for 509; best CNN p 0.9966
+[rorschach] searched 1,000,000; top 2000 candidates: CLIP ranks monkey #1 for 100, top-5 for 333; best CNN p 0.9992
+[rorschach_lift] searched 1,000,000; top 2000 candidates: CLIP ranks monkey #1 for 106, top-5 for 320; best CNN p 0.9989
+[smooth] searched 1,000,000; top 2000 candidates: CLIP ranks monkey #1 for 2, top-5 for 52; best CNN p 0.9989
+[strokes_smooth] searched 1,000,000; top 2000 candidates: CLIP ranks monkey #1 for 1, top-5 for 78; best CNN p 0.9985
+[lift] searched 1,000,000; top 2000 candidates: CLIP ranks monkey #1 for 1, top-5 for 3; best CNN p 0.9940
+14000 candidates; shortlist sheet of 80 -> results/monkey/shortlist.png
