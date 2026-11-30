@@ -5,6 +5,8 @@ drawings (hunt.py, which resumes from its checkpoint). After each pen's slice:
   mine.py          CLIP on the pen's per-category leaderboards (results/deep/)
   monkey_check.py  CLIP + stability on the pen's monkey leaderboard (results/monkey/)
   build_gallery.py, build_site.py   so site/ data is always current
+Every --live-every seconds a thread rebuilds the live status page (scripts/live.py) and pushes it
+to the `live` branch on GitHub, so progress can be followed from any browser.
 The plan is re-read before every slice, so pens, weights and rounds can be changed
 while it runs. Stop: create runs/STOP (the running hunt checkpoints and exits, then
 the marathon exits), or simply kill it: every checkpoint is atomic, at most ~30 s is lost.
@@ -13,14 +15,17 @@ Usage: python scripts/marathon.py
 Plan: runs/marathon/plan.json (written with the defaults below on first run)
 Progress: runs/marathon/progress.jsonl (one record per finished slice)
 """
+import argparse
 import json
 import subprocess
+import threading
 import sys
 import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "scripts"))
 from drawwalk.configs import CONFIGS  # noqa: E402
 
 DEFAULT = {
@@ -32,6 +37,8 @@ DEFAULT = {
     "monkey_top": 20000,
 }
 MD = ROOT / "runs" / "marathon"
+ACTIVITY = {"step": "site"}
+LIVE_LOCK = threading.Lock()
 STOP = ROOT / "runs" / "STOP"
 PY = sys.executable
 
@@ -76,10 +83,42 @@ def stay_awake():
         ctypes.windll.kernel32.SetThreadExecutionState(0x80000000 | 0x00000001)  # ES_CONTINUOUS | ES_SYSTEM_REQUIRED
 
 
+def report(running=True):
+    """Rebuild and push the live status page; never lets a failure stop the hunt."""
+    try:
+        import live
+        with LIVE_LOCK:
+            live.build(dict(ACTIVITY), running=running)
+            if not live.publish():
+                print("[marathon] live status push failed (will retry)", flush=True)
+    except Exception as e:  # noqa: BLE001
+        print(f"[marathon] live status failed: {type(e).__name__} (will retry)", flush=True)
+
+
+def reporter(every):
+    while True:
+        report()
+        time.sleep(every)
+
+
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--live-every", type=float, default=600, help="seconds between live status pushes; 0 = off")
+    args = ap.parse_args()
     if STOP.exists():
         STOP.unlink()
     stay_awake()
+    if args.live_every > 0:
+        threading.Thread(target=reporter, args=(args.live_every,), daemon=True).start()
+    try:
+        hunt_loop()
+    finally:
+        if args.live_every > 0:
+            ACTIVITY.clear()
+            report(running=False)
+
+
+def hunt_loop():
     print(f"[marathon] start; {total_done():,} drawings already scored across all pens", flush=True)
     r = 0
     while True:
@@ -95,12 +134,16 @@ def main():
             target = int(base * P["weights"].get(pen, 1))
             if not needs(pen, target):
                 continue
+            ACTIVITY.update(step="hunt", pen=pen, target=target)
             code, secs = run(["scripts/hunt.py", "--pen", pen, "--n", str(target)], f"hunt {pen}")
             if code == 3 or STOP.exists():
                 print("[marathon] stopped (runs/STOP)", flush=True)
                 return
+            ACTIVITY.update(step="mine")
             run(["scripts/mine.py", "--pens", pen], f"mine {pen}")
+            ACTIVITY.update(step="monkey")
             run(["scripts/monkey_check.py", "--pens", pen, "--top", str(P["monkey_top"])], f"monkey_check {pen}")
+            ACTIVITY.update(step="site")
             run(["scripts/build_gallery.py"], "build_gallery")
             run(["scripts/build_site.py"], "build_site")
             st = state(pen)

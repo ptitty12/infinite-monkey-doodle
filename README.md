@@ -61,6 +61,10 @@ It resumes wherever it stopped. To stop it cleanly, create an empty file `runs/S
 checkpoints and exits); killing it is also safe and loses at most ~30 seconds. While it runs, Windows is
 asked not to idle-sleep. Pens, weights and round sizes in `runs/marathon/plan.json` can be edited while it runs.
 
+Live progress (status, time left, every pen, best monkeys and best drawing per category so far) is pushed
+every 10 minutes to the [`live` branch](https://github.com/ptitty12/draw_walk/blob/live/README.md) by
+`scripts/live.py`, as a single replaced commit so the branch never grows a history.
+
 ## The walk (baseline, pre-registered in the brief)
 
 * 128 x 128 square, positions continuous in [0, 128]^2, uniform random start
