@@ -139,6 +139,11 @@ def hunt_loop():
             if code == 3 or STOP.exists():
                 print("[marathon] stopped (runs/STOP)", flush=True)
                 return
+            if code != 0:
+                # e.g. Windows shutting down for an update: every child then fails at once, and carrying on
+                # would mark every remaining slice done. Stop; rerunning resumes from the checkpoints.
+                print("[marathon] stopped: the hunt failed; run marathon.py again to resume", flush=True)
+                return
             ACTIVITY.update(step="mine")
             run(["scripts/mine.py", "--pens", pen], f"mine {pen}")
             ACTIVITY.update(step="monkey")

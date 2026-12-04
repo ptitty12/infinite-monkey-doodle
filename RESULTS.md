@@ -65,7 +65,7 @@ with index and seed, is in `results/monkey/candidates_*.json` and regenerates ex
 `drawwalk.pens.generate_one(PENS[pen], index)`. Whether "anyone would say certainly a monkey" still needs people
 who haven't been told what to look for.
 
-*The deep hunt (started 2026-11-29, running).* Every pen, the shape pens included, now runs in rounds
+*The deep hunt (2026-11-29 to 2026-12-02, finished).* Every pen, the shape pens included, now runs in rounds
 (`scripts/marathon.py`): 50M, 200M, 500M, 1B, 2B ... drawings each, double for the mirrored pens, which make the best
 monkeys. Two new pens joined, fixed in [PENS.md](PENS.md) before being scored: `sprout` and `sprout_mirror`, curl walks whose
 pen lifts restart on ink already drawn, so extra strokes branch off the drawing like limbs and tails instead of floating free.
@@ -74,6 +74,13 @@ categories; CLIP scores every drawing that ever reaches one of those lists (`scr
 agreements go to `results/deep/` and the gallery's "Deep hunt" tier. Hunts that predate the category lists backfill them
 from index 0 so every count covers all drawings. Scoring runs at about 33,000 drawings/s on one RTX 4070 SUPER, the
 GPU being the limit (folding BatchNorm and fp16 gave no gain), so 1B drawings take about 8.5 hours per pen.
+
+It ended at **6.3 billion drawings**: rounds 1 and 2 for every pen, then round 3 for the six pens that make the
+most monkeys (1B each for `rorschach_lift`, `sprout_mirror` and `rorschach`; 500M each for `curl_lift`, `sprout` and
+`curl`; 200M for the other nine). A Windows update then restarted the machine and the hunt was left there.
+CLIP picks the classifier's own label first for 271,841 drawings that reached the per-category lists, 247,815 of
+them things rather than shapes such as line or circle.
+The finished tables, the best monkeys and the best drawing per category are on [results/README.md](results/README.md).
 
 ## Setup actually run
 

@@ -6,10 +6,11 @@ probability. Candidates are then ordered by the product of the two models'
 probabilities (both must agree for a drawing to rise).
 
 Usage: python scripts/monkey_check.py --pens primitives_mirror primitives short
-Writes results/<target>/candidates.json (pens not listed keep their earlier entries unless --replace)
+Writes results/<target>/candidates.json.gz (pens not listed keep their earlier entries unless --replace)
 and results/<target>/shortlist.png
 """
 import argparse
+import gzip
 import json
 import sys
 from pathlib import Path
@@ -24,6 +25,16 @@ from drawwalk import gallery, pens  # noqa: E402
 from drawwalk.configs import CONFIGS  # noqa: E402
 from drawwalk.model import load  # noqa: E402
 from robustness import perturbations, stability  # noqa: E402
+
+
+def read_candidates(out):
+    """Candidates in results/<target>/: candidates.json.gz (gzip, since 300k candidates are ~77 MB as plain JSON),
+    or candidates.json as older runs wrote it."""
+    for f, opener in ((out / "candidates.json.gz", gzip.open), (out / "candidates.json", open)):
+        if f.exists():
+            with opener(f, "rt", encoding="utf-8") as fh:
+                return json.load(fh)
+    return []
 
 
 def main():
@@ -62,10 +73,12 @@ def main():
               f"{int((r == 1).sum())}, top-5 for {int((r <= 5).sum())}; best CNN p {np.exp(lp[0]):.4f}", flush=True)
     for c in allc:
         c["joint"] = c["cnn_p"] * c["clip_p"]
-    if (out / "candidates.json").exists() and not args.replace:  # keep other pens' candidates
-        allc += [c for c in json.loads((out / "candidates.json").read_text()) if c["pen"] not in args.pens]
+    if not args.replace:  # keep other pens' candidates
+        allc += [c for c in read_candidates(out) if c["pen"] not in args.pens]
     allc.sort(key=lambda c: -c["joint"])
-    (out / "candidates.json").write_text(json.dumps(allc))
+    with gzip.open(out / "candidates.json.gz", "wt", encoding="utf-8") as fh:
+        json.dump(allc, fh)
+    (out / "candidates.json").unlink(missing_ok=True)
     sel = allc[: args.sheet]
     tiles = [gallery.tiles(CONFIGS[c["pen"]], [c["index"]], size=150)[0] for c in sel]
     caps = [f"{k + 1} {c['pen'][:12]}\ncnn {c['cnn_p']:.2f} clip #{c['clip_rank']}" for k, c in enumerate(sel)]

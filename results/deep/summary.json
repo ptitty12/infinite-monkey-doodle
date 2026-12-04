@@ -1,20 +1,272 @@
 {
  "strokes_straight": {
-  "searched": 1000000,
+  "searched": 200000000,
   "coverage": {
    "target": [
     0,
-    1000000
+    200000000
    ],
    "classes": [
     0,
-    1000000
+    200000000
    ]
   },
-  "scored_by_clip": 58212,
-  "agree": 3214,
-  "agree_concrete": 2321,
-  "categories_with_agreement": 62,
-  "new_this_pass": 58212
+  "scored_by_clip": 254879,
+  "agree": 13228,
+  "agree_concrete": 10430,
+  "categories_with_agreement": 100,
+  "new_this_pass": 92142
+ },
+ "rorschach_lift": {
+  "searched": 1000000000,
+  "coverage": {
+   "target": [
+    0,
+    1000000000
+   ],
+   "classes": [
+    0,
+    1000000000
+   ]
+  },
+  "scored_by_clip": 383167,
+  "agree": 29944,
+  "agree_concrete": 28875,
+  "categories_with_agreement": 224,
+  "new_this_pass": 101394
+ },
+ "sprout_mirror": {
+  "searched": 1000000000,
+  "coverage": {
+   "target": [
+    0,
+    1000000000
+   ],
+   "classes": [
+    0,
+    1000000000
+   ]
+  },
+  "scored_by_clip": 384884,
+  "agree": 29142,
+  "agree_concrete": 28155,
+  "categories_with_agreement": 219,
+  "new_this_pass": 101553
+ },
+ "rorschach": {
+  "searched": 1000000000,
+  "coverage": {
+   "target": [
+    0,
+    1000000000
+   ],
+   "classes": [
+    0,
+    1000000000
+   ]
+  },
+  "scored_by_clip": 391665,
+  "agree": 33143,
+  "agree_concrete": 31633,
+  "categories_with_agreement": 227,
+  "new_this_pass": 102253
+ },
+ "curl_lift": {
+  "searched": 500000000,
+  "coverage": {
+   "target": [
+    0,
+    500000000
+   ],
+   "classes": [
+    0,
+    500000000
+   ]
+  },
+  "scored_by_clip": 337047,
+  "agree": 20844,
+  "agree_concrete": 19376,
+  "categories_with_agreement": 223,
+  "new_this_pass": 99940
+ },
+ "sprout": {
+  "searched": 500000000,
+  "coverage": {
+   "target": [
+    0,
+    500000000
+   ],
+   "classes": [
+    0,
+    500000000
+   ]
+  },
+  "scored_by_clip": 379918,
+  "agree": 23811,
+  "agree_concrete": 22332,
+  "categories_with_agreement": 229,
+  "new_this_pass": 101359
+ },
+ "curl": {
+  "searched": 500000000,
+  "coverage": {
+   "target": [
+    0,
+    500000000
+   ],
+   "classes": [
+    0,
+    500000000
+   ]
+  },
+  "scored_by_clip": 372841,
+  "agree": 24234,
+  "agree_concrete": 22638,
+  "categories_with_agreement": 230,
+  "new_this_pass": 99608
+ },
+ "primitives_mirror": {
+  "searched": 200000000,
+  "coverage": {
+   "target": [
+    0,
+    200000000
+   ],
+   "classes": [
+    0,
+    200000000
+   ]
+  },
+  "scored_by_clip": 273141,
+  "agree": 24694,
+  "agree_concrete": 21683,
+  "categories_with_agreement": 209,
+  "new_this_pass": 121689
+ },
+ "smooth": {
+  "searched": 200000000,
+  "coverage": {
+   "target": [
+    0,
+    200000000
+   ],
+   "classes": [
+    0,
+    200000000
+   ]
+  },
+  "scored_by_clip": 237653,
+  "agree": 9333,
+  "agree_concrete": 8545,
+  "categories_with_agreement": 168,
+  "new_this_pass": 108408
+ },
+ "lift": {
+  "searched": 200000000,
+  "coverage": {
+   "target": [
+    0,
+    200000000
+   ],
+   "classes": [
+    0,
+    200000000
+   ]
+  },
+  "scored_by_clip": 203932,
+  "agree": 4988,
+  "agree_concrete": 4258,
+  "categories_with_agreement": 151,
+  "new_this_pass": 96676
+ },
+ "strokes_smooth": {
+  "searched": 200000000,
+  "coverage": {
+   "target": [
+    0,
+    200000000
+   ],
+   "classes": [
+    0,
+    200000000
+   ]
+  },
+  "scored_by_clip": 243359,
+  "agree": 9754,
+  "agree_concrete": 8594,
+  "categories_with_agreement": 158,
+  "new_this_pass": 110297
+ },
+ "short": {
+  "searched": 200000000,
+  "coverage": {
+   "target": [
+    0,
+    200000000
+   ],
+   "classes": [
+    0,
+    200000000
+   ]
+  },
+  "scored_by_clip": 264293,
+  "agree": 12779,
+  "agree_concrete": 10450,
+  "categories_with_agreement": 156,
+  "new_this_pass": 116707
+ },
+ "baseline": {
+  "searched": 200000000,
+  "coverage": {
+   "target": [
+    0,
+    200000000
+   ],
+   "classes": [
+    0,
+    200000000
+   ]
+  },
+  "scored_by_clip": 204968,
+  "agree": 5304,
+  "agree_concrete": 4529,
+  "categories_with_agreement": 140,
+  "new_this_pass": 96039
+ },
+ "persistent": {
+  "searched": 200000000,
+  "coverage": {
+   "target": [
+    0,
+    200000000
+   ],
+   "classes": [
+    0,
+    200000000
+   ]
+  },
+  "scored_by_clip": 272163,
+  "agree": 13643,
+  "agree_concrete": 11377,
+  "categories_with_agreement": 159,
+  "new_this_pass": 120673
+ },
+ "primitives": {
+  "searched": 200000000,
+  "coverage": {
+   "target": [
+    0,
+    200000000
+   ],
+   "classes": [
+    0,
+    200000000
+   ]
+  },
+  "scored_by_clip": 253200,
+  "agree": 17000,
+  "agree_concrete": 14940,
+  "categories_with_agreement": 189,
+  "new_this_pass": 112912
  }
 }
